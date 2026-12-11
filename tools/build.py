@@ -128,14 +128,17 @@ def bullets(items):
 def index_page(code):
     t, c = T["index"], T["common"]
     links = [("#mods", c["nav_mods"]), ("#pricing", c["nav_pricing"]), ("#updates", c["nav_updates"]), ("#support", c["nav_support"])]
-    cards = [
-        f'<div class="card"><h3>Better AI</h3><p>{esc(t["better_ai_intro"])}</p>'
-        f'{bullets(t["better_ai_items"])}<p class="more">{esc(t["better_ai_more"])}</p></div>'
-    ]
+    def card(name, intro, body):
+        """A mod card that shows its name and intro and expands to the full feature list on click."""
+        return (f'<details class="card mod"><summary><h3>{name}</h3><p>{intro}</p>'
+                f'<span class="chev" aria-hidden="true"></span></summary><div class="body">{body}</div></details>')
+
+    cards = [card("Better AI", esc(t["better_ai_intro"]),
+                  f'{bullets(t["better_ai_items"])}<p class="more">{esc(t["better_ai_more"])}</p>')]
     for name, key in [("First XI", "first_xi"), ("Save My Time", "save_my_time"), ("Super Vacation", "super_vacation")]:
         groups = "".join(f'<div><h4>{esc(g["h"])}</h4>{bullets(g["items"])}</div>' for g in t[key + "_groups"])
-        cards.append(f'<div class="card"><h3>{name}</h3><p>{esc(t[key + "_intro"])}</p><div class="groups">{groups}</div></div>')
-    cards.append(f'<div class="card"><h3>Laur Mods Localizations</h3><p>{esc(t["localizations_p1"])}</p><p>{esc(t["localizations_p2"])}</p></div>')
+        cards.append(card(name, esc(t[key + "_intro"]), f'<div class="groups">{groups}</div>'))
+    cards.append(card("Laur Mods Localizations", esc(t["localizations_p1"]), f'<p>{esc(t["localizations_p2"])}</p>'))
     buy = (
         f'<a class="btn primary" href="{PATREON}">{esc(t["btn_patreon"])}<small>{esc(t["btn_patreon_small"])}</small></a>\n'
         f'      <a class="btn secondary" href="{POLAR}">{esc(t["btn_polar"])}<small>{esc(t["btn_polar_small"])}</small></a>'
