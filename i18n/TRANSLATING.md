@@ -1,0 +1,14 @@
+# Translating the site
+
+Source: `i18n/en.json`. Each language is `i18n/<code>.json` with exactly the same keys, list lengths and order.
+
+Rules:
+- Natural, native wording for a gaming product page, using Football Manager's own terms in that language. Check terms in `C:\dev\fm27\laur-mods-localizations\glossary\<code>.json` (no Romanian file; for Romanian grep `translations\ro\*.po`). For plugin feature wording, Grep `C:\dev\fm27\laur-mods-localizations\translations\<code>\*.po` for a specific English phrase (e.g. `TransferRoom`, `team selection`, `Meta Score`, `mentoring`); never read whole .po files, they are huge.
+- Keep in English: plugin names (Better AI, First XI, Save My Time, Super Vacation, Laur Mods Localizations), Laur's Mods, Patreon, Polar, BepInEx 6, TransferRoom (unless FM's glossary localizes it), Kakao Pay, Naver Pay, Alt+C, GitHub Pages, GDPR/AEPD may use the local acronym (RGPD, DSGVO, ...).
+- Keep prices, `₩14,900`, URLs, the email address and HTML tags/attributes exactly as they are; translate only text. Keep `href` values unchanged.
+- Translate "Not affiliated with SEGA or Sports Interactive." naturally inside body texts.
+- `common.updated`: "Last updated: 11 December 2026" with the local date format.
+- `common.english_prevails` (empty in English): one sentence in the language, meaning "This is a translation. If it differs from the English version, the English version prevails."
+- Legal pages: keep the meaning precise; do not add or drop obligations. Section numbers stay.
+- Output valid UTF-8 JSON (no BOM), 2-space indent. Escape `"` inside strings as `\"`.
+- Validate after writing: `python -c "import json,sys;json.load(open(sys.argv[1],encoding='utf-8'))" i18n/<code>.json`

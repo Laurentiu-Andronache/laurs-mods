@@ -1,0 +1,116 @@
+{
+  "common": {
+    "language": "Język",
+    "nav_mods": "Mody",
+    "nav_pricing": "Cennik",
+    "nav_updates": "Aktualizacje",
+    "nav_support": "Wsparcie",
+    "nav_home": "Strona główna",
+    "nav_terms": "Regulamin",
+    "nav_refunds": "Zwroty",
+    "nav_privacy": "Prywatność",
+    "footer_terms": "Regulamin usługi",
+    "footer_refunds": "Zasady zwrotów",
+    "footer_privacy": "Polityka prywatności",
+    "footer_contact": "Kontakt",
+    "updated": "Ostatnia aktualizacja: 11 grudnia 2026",
+    "english_prevails": "To jest tłumaczenie. W razie rozbieżności z wersją angielską obowiązuje wersja angielska."
+  },
+  "index": {
+    "title": "Laur's Mods: pluginy do Football Managera 27 (PC)",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation i Laur Mods Localizations, pluginy BepInEx 6 do Football Managera 27 na PC. Członkostwo za $10/miesiąc.",
+    "h1": "Pluginy, dzięki którym Football Manager 27 jest mądrzejszy i szybszy w grze",
+    "lead": "Laur's Mods to miesięczne członkostwo, które daje dostęp do najnowszych wersji pięciu pluginów BepInEx 6 do Football Managera 27 na PC: Better AI, First XI, Save My Time, Super Vacation i Laur Mods Localizations. Działają w karierach jednoosobowych oraz w karierach online dla wielu graczy w FM.",
+    "btn_patreon": "Dołącz na Patreonie",
+    "btn_patreon_small": "$10/miesiąc",
+    "btn_polar": "Kup przez Polar",
+    "btn_polar_small": "Karta, Kakao Pay, Naver Pay, karty koreańskie",
+    "mods_h": "Mody",
+    "better_ai_intro": "Sprawia, że rynek transferowy działa bardziej realistycznie dla menedżerów-graczy.",
+    "better_ai_items": [
+      "Oferty TransferRoom trafiają do maksymalnie 8 klubów, które mogą sobie na to pozwolić i składają oferty bezpośrednio, więc sprzedaż piłkarzy staje się niezawodna.",
+      "Twoi piłkarze są wyceniani tak, jak piłkarze klubu sterowanego przez AI; dodatkowe mnożniki cen FM dla kupujących-graczy zostają usunięte.",
+      "Zaakceptowane sprzedaże i wypożyczenia nie zawieszają się już na warunkach osobistych.",
+      "Jeden przełącznik Wł./Wył. na pasku tytułu, zapamiętywany osobno dla każdego klubu."
+    ],
+    "first_xi_intro": "Pokazuje, którzy piłkarze naprawdę są najlepsi, pozycja po pozycji.",
+    "first_xi_items": [
+      "Oceny meta dla każdej pozycji na ekranach składu, rekrutacji i profilu oraz oceny dopasowania do roli dla sztabu.",
+      "Najlepsza jedenastka na boisku dla Twojej taktyki lub jednego z 20 ustawień, z paskami szerokości kadry dla każdej pozycji.",
+      "Zapisuje wybory składu od 1 do 3, a Alt+C wstawia do Twojej taktyki najlepszą dostępną jedenastkę i ławkę.",
+      "Opcjonalne przydomki oparte na pozycji dla piłkarzy wyjściowego składu."
+    ],
+    "save_my_time_intro": "Zajmuje się powtarzalnym zarządzaniem klubem dla wszystkich składów naraz.",
+    "save_my_time_items": [
+      "Stosuje tygodniowe plany treningowe, w tym dołączone gotowe zestawy od społeczności, dla jednego składu lub wszystkich.",
+      "Ustawia intensywność treningu, zadania trenerów, trening indywidualny i grupy mentoringowe dla wszystkich zespołów.",
+      "Stosuje kompletne zestawy obowiązków sztabu jednym kliknięciem."
+    ],
+    "super_vacation_intro": "Znacznie rozszerza tryb urlopu z FM.",
+    "super_vacation_items": [
+      "Działa do wybranej liczby meczów, do końca sezonu lub do następnego okna transferowego.",
+      "Wybierz, jak dobierane są składy: Twój obecny skład, najlepsza dostępna jedenastka z First XI, asystent lub rotacja zapisanych wyborów.",
+      "Zajmuje się prośbami o kontrakt, problemami piłkarzy, przedłużeniami i naborem juniorów, gdy Cię nie ma.",
+      "Szczegółowe raporty z tego, co wydarzyło się podczas działania."
+    ],
+    "localizations_p1": "Wszystkie cztery mody w 12 językach: angielskim, chińskim (uproszczonym), tureckim, francuskim, koreańskim, niemieckim, hiszpańskim, włoskim, portugalskim (Brazylia), polskim, rumuńskim i rosyjskim.",
+    "localizations_p2": "Mały przycisk języka na pasku tytułu przełącza wszystkie mody naraz, a mody mogą też korzystać z języka samego FM.",
+    "pricing_h": "Cennik",
+    "per_month": "/ miesiąc",
+    "krw_note": "₩14,900 / miesiąc dla koreańskich kupujących na Polar.",
+    "pricing_p": "Dopóki Twoje członkostwo jest aktywne, możesz pobierać najnowszą wersję każdego moda. Możesz zrezygnować w dowolnym momencie; dostęp trwa do końca opłaconego miesiąca.",
+    "requirements_h": "Wymagania",
+    "requirements_items": [
+      "Własna kopia Football Managera 27 na PC.",
+      "BepInEx 6 zainstalowany w grze.",
+      "Połączenie z internetem co najmniej raz na 5 dni (patrz niżej)."
+    ],
+    "multiplayer_note": "Działa w karierach jednoosobowych oraz w karierach online dla wielu graczy w FM.",
+    "updates_h": "Jak działają aktualizacje",
+    "updates_p": "Mody są regularnie aktualizowane. Na razie starsza wersja działa jeszcze przez 5 dni po opublikowaniu nowszej, a każdy mod musi połączyć się z internetem co najmniej raz na 5 dni. Gdy aktualizacja jest wymagana, etykieta moda zmienia kolor na czerwony; pobierz nową wersję z Patreona lub ze swojego portalu klienta Polar.",
+    "updates_privacy": "Sprawdzanie aktualizacji pobiera przez HTTPS wyłącznie niewielką, anonimową, publiczną listę wersji. Mody nie zbierają danych osobowych. Zobacz <a href=\"privacy.html\">politykę prywatności</a>.",
+    "support_h": "Wsparcie",
+    "support_p": "Pytania, problemy lub prośby o zwrot:",
+    "support_note": "Laur's Mods to niezależny projekt. Nie jest powiązany z SEGA ani Sports Interactive. Football Manager jest znakiem towarowym swoich właścicieli."
+  },
+  "terms": {
+    "title": "Regulamin usługi",
+    "body": [
+      ["", "<p>Niniejszy regulamin dotyczy członkostwa w Laur's Mods oraz modów pobieranych w jego ramach. Laur's Mods prowadzi osoba fizyczna z siedzibą w Hiszpanii („my”, „nas”). Kupując członkostwo lub korzystając z modów, akceptujesz ten regulamin.</p>"],
+      ["1. Co otrzymujesz", "<p>Miesięczne członkostwo daje dostęp do najnowszych wersji Better AI, First XI, Save My Time, Super Vacation i Laur Mods Localizations, pluginów do Football Managera 27 na PC, działających na BepInEx 6. Zestaw modów i ich funkcje mogą się zmieniać w miarę rozwoju.</p>"],
+      ["2. Gdzie kupujesz", "<p>Członkostwa są sprzedawane przez Patreon i przez Polar. W przypadku Polar pełni on rolę merchant of record: przetwarza Twoją płatność, rozlicza podatek od sprzedaży i VAT oraz wystawia potwierdzenia. W przypadku Patreona płatność przetwarza Patreon na podstawie własnych warunków. Do płatności stosuje się także warunki platformy, przez którą kupujesz.</p>"],
+      ["3. Cena i rozliczenia", "<p>Członkostwo kosztuje $10 miesięcznie (₩14,900 miesięcznie dla koreańskich kupujących na Polar), plus ewentualne podatki naliczane przez platformę. Odnawia się automatycznie co miesiąc, dopóki go nie anulujesz. O zmianach cen będziemy informować z wyprzedzeniem; obowiązują one od następnego okresu rozliczeniowego.</p>"],
+      ["4. Anulowanie", "<p>Możesz zrezygnować w dowolnym momencie ze swojego konta Patreon lub Polar. Po rezygnacji zachowujesz dostęp do końca okresu, który został już opłacony. Zwroty reguluje nasza <a href=\"refunds.html\">polityka zwrotów</a>.</p>"],
+      ["5. Licencja", "<p>Dopóki Twoje członkostwo jest aktywne, możesz pobierać mody i używać ich na własnych komputerach w swoich grach Football Manager 27, w tym w karierach jednoosobowych i karierach online dla wielu graczy w FM. Nie wolno Ci odsprzedawać, redystrybuować ani ponownie przesyłać modów ani obchodzić ich sprawdzania aktualizacji. Pobrane kopie podlegają własnym zasadom aktualizacji opisanym poniżej.</p>"],
+      ["6. Aktualizacje i kontrole online", "<p>Mody są regularnie aktualizowane. Na razie starsza wersja działa jeszcze przez 5 dni po opublikowaniu nowszej, a każdy mod musi połączyć się z internetem co najmniej raz na 5 dni, aby sprawdzić aktualizacje. Gdy aktualizacja jest wymagana, etykieta moda zmienia kolor na czerwony i musisz pobrać nową wersję. Zasady te mogą się zmieniać w miarę rozwoju projektu.</p>"],
+      ["7. Wymagania", "<p>Potrzebujesz własnej, legalnej kopii Football Managera 27 na PC oraz BepInEx 6. Aktualizacje gry od Sports Interactive mogą tymczasowo zepsuć mody, dopóki nie wydamy zgodnej wersji.</p>"],
+      ["8. Brak gwarancji", "<p>Mody są udostępniane w stanie „takim, jakim są”. Dbamy o ich stabilność, ale nie możemy zagwarantować, że są wolne od błędów ani że działają z każdą wersją gry lub innym modem. Twórz kopie zapasowe swoich zapisów gry. W zakresie dozwolonym przez prawo nie odpowiadamy za utracone zapisy gry, utratę danych ani szkody pośrednie wynikające z korzystania z modów. Żadne postanowienie tego regulaminu nie ogranicza praw przysługujących Ci na mocy przepisów o ochronie konsumentów, których nie można wyłączyć.</p>"],
+      ["9. Brak powiązań", "<p>Laur's Mods to niezależny projekt. Nie jest powiązany z SEGA ani Sports Interactive. Football Manager jest znakiem towarowym swoich właścicieli.</p>"],
+      ["10. Zmiany regulaminu", "<p>Możemy aktualizować ten regulamin. Data u góry tej strony wskazuje najnowszą wersję. Kontynuowanie członkostwa po zmianie oznacza akceptację zaktualizowanego regulaminu.</p>"],
+      ["11. Kontakt", "<p>Napisz na adres <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"]
+    ]
+  },
+  "refunds": {
+    "title": "Zasady zwrotów",
+    "body": [
+      ["", "<p>Chcemy, abyś był zadowolony ze swojego członkostwa. Te zasady wyjaśniają, jak działają rezygnacje i zwroty.</p>"],
+      ["Rezygnacja w dowolnym momencie", "<p>Możesz zrezygnować z członkostwa w dowolnym momencie ze swojego konta Patreon lub Polar. Kolejne płatności nie są pobierane, a dostęp zachowujesz do końca miesiąca, który już opłaciłeś.</p>"],
+      ["Zwroty", "<p>Jeśli mody u Ciebie nie działają, na przykład nie uruchamiają się na Twojej kopii Football Managera 27, a my nie potrafimy tego naprawić, napisz do nas w ciągu 14 dni od płatności, a zwrócimy tę płatność. Zwracamy też zdublowane lub przypadkowe obciążenia. Ponieważ mody są pobieranymi plikami cyfrowymi, dostępnymi od razu, zazwyczaj nie zwracamy okresu, z którego korzystałeś bez problemów, ale każdą prośbę rozpatrujemy indywidualnie.</p>"],
+      ["Jak przebiegają zwroty", "<ul>\n<li><strong>Zakupy przez Polar:</strong> Polar jest merchant of record i zajmuje się płatnościami, podatkami oraz zwrotami. Skontaktuj się z nami lub z pomocą techniczną Polar; zatwierdzone zwroty wracają przez Polar na pierwotną metodę płatności.</li>\n<li><strong>Zakupy przez Patreon:</strong> zwroty są realizowane przez Patreon zgodnie z jego zasadami. Skontaktuj się z nami, a pomożemy.</li>\n</ul>\n<p>Zasady te nie wpływają na Twoje ustawowe prawa jako konsumenta.</p>"],
+      ["Kontakt", "<p>Napisz na adres <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>, podając adres e-mail użyty przy zakupie i datę płatności.</p>"]
+    ]
+  },
+  "privacy": {
+    "title": "Polityka prywatności",
+    "body": [
+      ["", "<p>Laur's Mods prowadzi osoba fizyczna z siedzibą w Hiszpanii. Ta polityka wyjaśnia, jakie dane są przetwarzane, gdy korzystasz z tej strony, kupujesz członkostwo lub uruchamiasz mody.</p>"],
+      ["Mody", "<p>Mody nie zbierają danych osobowych. Aby sprawdzić aktualizacje, pobierają przez HTTPS wyłącznie anonimowy, publiczny manifest wersji. Nie wysyłają danych konta, danych z gry, plików zapisu ani identyfikatorów Ciebie lub Twojego komputera. Jak każde żądanie sieciowe, to pobranie trafia do serwera hostującego manifest, który może widzieć Twój adres IP w swoich zwykłych logach; nie używamy go do Twojej identyfikacji. Ustawienia są przechowywane wyłącznie w plikach konfiguracyjnych na Twoim komputerze.</p>"],
+      ["Zakupy", "<p>Płatności obsługuje Patreon lub Polar. Zbierają one dane potrzebne do przetworzenia płatności (takie jak imię i nazwisko, adres e-mail, kraj i dane płatnicze) zgodnie z własnymi politykami prywatności. W przypadku zakupów przez Polar merchant of record jest Polar. Nie otrzymujemy ani nie przechowujemy danych Twojej karty. Widzimy informacje, które platformy udostępniają sprzedawcom, takie jak Twoje imię i nazwisko lub nazwa użytkownika, adres e-mail i status członkostwa, i wykorzystujemy je wyłącznie do świadczenia członkostwa i wsparcia.</p>"],
+      ["Ta strona", "<p>Ta strona nie używa plików cookie, narzędzi analitycznych ani trackerów i nie ładuje skryptów ani czcionek firm trzecich. Jest hostowana na GitHub Pages; GitHub może rejestrować dane techniczne, takie jak adresy IP, ze względów bezpieczeństwa, zgodnie z oświadczeniem o prywatności GitHuba. Wybrany język jest przechowywany wyłącznie w lokalnej pamięci przeglądarki.</p>"],
+      ["E-mail", "<p>Jeśli napiszesz do nas e-mail, wykorzystamy Twoją wiadomość i adres e-mail wyłącznie do odpowiedzi i prowadzenia zapisu korespondencji.</p>"],
+      ["Twoje prawa", "<p>Na podstawie RODO możesz zażądać dostępu do danych osobowych, które o Tobie przechowujemy, ich sprostowania lub usunięcia albo wnieść sprzeciw wobec ich wykorzystywania. Napisz do nas, a odpowiemy w ciągu miesiąca. Możesz też złożyć skargę do hiszpańskiego organu ochrony danych (AEPD).</p>"],
+      ["Zmiany", "<p>Możemy aktualizować tę politykę; data u góry wskazuje najnowszą wersję.</p>"],
+      ["Kontakt", "<p>Napisz na adres <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"]
+    ]
+  }
+}

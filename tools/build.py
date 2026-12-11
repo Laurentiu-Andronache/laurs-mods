@@ -1,0 +1,238 @@
+"""Generate the Laur's Mods site from i18n/<lang>.json.
+
+Run from anywhere:  python tools/build.py
+English goes to the site root, every other language to <code>/.
+Commit the generated HTML; GitHub Pages serves it as is.
+"""
+import html
+import json
+import pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+BASE_URL = "https://laurentiu-andronache.github.io/laurs-mods/"
+PATREON = "https://www.patreon.com/LaurMods"
+POLAR = "https://buy.polar.sh/polar_cl_rU31DsLG0XD5K8KkWP06vA6AJAah1IXu6US501orlyj"
+EMAIL = "@@EMAIL@@"
+DISCLAIMER = "Not affiliated with SEGA or Sports Interactive."
+
+# Code, native name, flag file (flags/<file>.svg). Order matches the mods' selector.
+LANGS = [
+    ("en", "English", "gb"),
+    ("zh-Hans", "简体中文", "cn"),
+    ("tr", "Türkçe", "tr"),
+    ("fr", "Français", "fr"),
+    ("ko", "한국어", "kr"),
+    ("de", "Deutsch", "de"),
+    ("es", "Español", "es"),
+    ("it", "Italiano", "it"),
+    ("pt-BR", "Português (Brasil)", "br"),
+    ("pl", "Polski", "pl"),
+    ("ro", "Română", "ro"),
+    ("ru", "Русский", "ru"),
+]
+PAGES = ["index.html", "terms.html", "refunds.html", "privacy.html"]
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def page_url(code, page):
+    """Path of a page relative to the site root."""
+    d = "" if code == "en" else code + "/"
+    return d if page == "index.html" else d + page
+
+
+def rel(from_code, to_code, page):
+    up = "" if from_code == "en" else "../"
+    return up + (page_url(to_code, page) or "./")
+
+
+def selector(code, page):
+    cur = next(l for l in LANGS if l[0] == code)
+    up = "" if code == "en" else "../"
+    items = []
+    for c, name, flag in LANGS:
+        attrs = ' aria-current="true"' if c == code else ""
+        items.append(
+            f'<li><a href="{rel(code, c, page)}" hreflang="{c}" lang="{c}" data-lang="{c}"{attrs}>'
+            f'<img src="{up}flags/{flag}.svg" alt="" width="20" height="14"> {esc(name)}</a></li>'
+        )
+    return (
+        f'<details class="lang"><summary aria-label="{esc(T["common"]["language"])}">'
+        f'<img src="{up}flags/{cur[2]}.svg" alt="" width="20" height="14"> {esc(cur[1])}</summary>'
+        f'<ul>{"".join(items)}</ul></details>'
+    )
+
+
+def head(code, page, title, description=""):
+    up = "" if code == "en" else "../"
+    alts = "".join(
+        f'\n<link rel="alternate" hreflang="{c}" href="{BASE_URL}{page_url(c, page)}">' for c, _, _ in LANGS
+    )
+    alts += f'\n<link rel="alternate" hreflang="x-default" href="{BASE_URL}{page_url("en", page)}">'
+    desc = f'\n<meta name="description" content="{esc(description)}">' if description else ""
+    return f"""<!DOCTYPE html>
+<html lang="{code}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>{desc}
+<link rel="canonical" href="{BASE_URL}{page_url(code, page)}">{alts}
+<link rel="stylesheet" href="{up}style.css">
+<script src="{up}lang.js"></script>
+</head>
+<body>
+"""
+
+
+def header(code, page, links):
+    nav = "".join(f'<a href="{h}">{esc(t)}</a>' for h, t in links)
+    home = rel(code, code, "index.html")
+    return f"""<header class="site">
+  <div class="wrap">
+    <a class="brand" href="{home}">Laur's <span>Mods</span></a>
+    <nav>{nav}</nav>
+    {selector(code, page)}
+  </div>
+</header>
+"""
+
+
+def footer(code):
+    c = T["common"]
+    return f"""<footer class="site">
+  <div class="wrap">
+    <p><a href="terms.html">{esc(c["footer_terms"])}</a> · <a href="refunds.html">{esc(c["footer_refunds"])}</a> · <a href="privacy.html">{esc(c["footer_privacy"])}</a> · <a href="mailto:{EMAIL}">{esc(c["footer_contact"])}</a></p>
+    <p>© 2026 Laur's Mods. {DISCLAIMER}</p>
+  </div>
+</footer>
+</body>
+</html>
+"""
+
+
+def ul(items):
+    return "<ul>" + "".join(f"<li>{esc(i)}</li>" for i in items) + "</ul>"
+
+
+def index_page(code):
+    t, c = T["index"], T["common"]
+    links = [("#mods", c["nav_mods"]), ("#pricing", c["nav_pricing"]), ("#updates", c["nav_updates"]), ("#support", c["nav_support"])]
+    cards = []
+    for name, key in [("Better AI", "better_ai"), ("First XI", "first_xi"), ("Save My Time", "save_my_time"), ("Super Vacation", "super_vacation")]:
+        cards.append(f'<div class="card"><h3>{name}</h3><p>{esc(t[key + "_intro"])}</p>{ul(t[key + "_items"])}</div>')
+    cards.append(f'<div class="card"><h3>Laur Mods Localizations</h3><p>{esc(t["localizations_p1"])}</p><p>{esc(t["localizations_p2"])}</p></div>')
+    buy = (
+        f'<a class="btn primary" href="{PATREON}">{esc(t["btn_patreon"])}<small>{esc(t["btn_patreon_small"])}</small></a>\n'
+        f'      <a class="btn secondary" href="{POLAR}">{esc(t["btn_polar"])}<small>{esc(t["btn_polar_small"])}</small></a>'
+    )
+    buy_short = f'<a class="btn primary" href="{PATREON}">{esc(t["btn_patreon"])}</a> <a class="btn secondary" href="{POLAR}">{esc(t["btn_polar"])}</a>'
+    return (
+        head(code, "index.html", t["title"], t["description"])
+        + header(code, "index.html", links)
+        + f"""
+<main class="wrap">
+  <section class="hero">
+    <h1>{esc(t["h1"])}</h1>
+    <p class="lead">{esc(t["lead"])}</p>
+    <div class="buttons">
+      {buy}
+    </div>
+  </section>
+
+  <section id="mods">
+    <h2>{esc(t["mods_h"])}</h2>
+    <div class="grid">
+      {"".join(cards)}
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>{esc(t["pricing_h"])}</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="price">$10 <span>{esc(t["per_month"])}</span></p>
+        <p class="muted">{esc(t["krw_note"])}</p>
+        <p>{esc(t["pricing_p"])}</p>
+        <div class="buttons">{buy_short}</div>
+      </div>
+      <div class="card">
+        <h3>{esc(t["requirements_h"])}</h3>
+        {ul(t["requirements_items"])}
+        <p class="muted">{esc(t["multiplayer_note"])}</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="updates">
+    <h2>{esc(t["updates_h"])}</h2>
+    <div class="card">
+      <p>{esc(t["updates_p"])}</p>
+      <p class="muted">{t["updates_privacy"]}</p>
+    </div>
+  </section>
+
+  <section id="support">
+    <h2>{esc(t["support_h"])}</h2>
+    <div class="card">
+      <p>{esc(t["support_p"])} <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+      <p class="muted">{esc(t["support_note"])}</p>
+    </div>
+  </section>
+</main>
+
+"""
+        + footer(code)
+    )
+
+
+def legal_page(code, page):
+    key = page[:-5]
+    t, c = T[key], T["common"]
+    home = rel(code, code, "index.html")
+    links = [(home, c["nav_home"]), ("terms.html", c["nav_terms"]), ("refunds.html", c["nav_refunds"]), ("privacy.html", c["nav_privacy"])]
+    body = "\n".join((f"<h2>{esc(h)}</h2>\n" if h else "") + b for h, b in t["body"])
+    prevails = f'<p class="prevails">{esc(c["english_prevails"])}</p>\n' if c.get("english_prevails") else ""
+    return (
+        head(code, page, f"{t['title']} | Laur's Mods")
+        + header(code, page, links)
+        + f"""
+<main class="wrap">
+  <article class="legal">
+    <h1>{esc(t["title"])}</h1>
+    <p class="updated">{esc(c["updated"])}</p>
+{prevails}{body}
+  </article>
+</main>
+
+"""
+        + footer(code)
+    )
+
+
+def check(en, other, path=""):
+    """Every language file must have the same keys and list lengths as English."""
+    if isinstance(en, dict):
+        for k in en:
+            if k not in other:
+                raise SystemExit(f"missing key {path}{k}")
+            check(en[k], other[k], f"{path}{k}.")
+    elif isinstance(en, list):
+        if not isinstance(other, list) or len(other) != len(en):
+            raise SystemExit(f"list length differs at {path}")
+        for i, (a, b) in enumerate(zip(en, other)):
+            check(a, b, f"{path}{i}.")
+
+
+if __name__ == "__main__":
+    en = json.loads((ROOT / "i18n" / "en.json").read_text(encoding="utf-8"))
+    for code, _, _ in LANGS:
+        T = json.loads((ROOT / "i18n" / f"{code}.json").read_text(encoding="utf-8"))
+        check(en, T, f"{code}:")
+        out = ROOT if code == "en" else ROOT / code
+        out.mkdir(exist_ok=True)
+        for page in PAGES:
+            text = index_page(code) if page == "index.html" else legal_page(code, page)
+            (out / page).write_text(text, encoding="utf-8", newline="\n")
+        print("built", code)

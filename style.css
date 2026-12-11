@@ -87,6 +87,31 @@ footer.site a { color: var(--muted); }
 footer.site a:hover { color: var(--text); }
 footer.site p { margin: 4px 0; }
 
+html:lang(zh-Hans) body { font-family: system-ui, "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+html:lang(ko) body { font-family: system-ui, "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; }
+
+.lang { position: relative; }
+.lang summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px;
+  padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px;
+  color: var(--text); font-size: 0.92rem; background: var(--panel);
+}
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary::after { content: "▾"; color: var(--muted); font-size: 0.8rem; }
+.lang img { display: block; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255,255,255,0.15); }
+.lang ul {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; min-width: 210px;
+  list-style: none; margin: 0; padding: 6px; background: var(--panel);
+  border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+}
+.lang li a {
+  display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 5px;
+  color: var(--text); text-decoration: none; font-size: 0.95rem;
+}
+.lang li a:hover, .lang li a:focus { background: var(--panel-2); }
+.lang li a[aria-current] { color: var(--accent); }
+.legal .prevails { font-size: 0.92rem; color: var(--muted); border-left: 3px solid var(--border); padding-left: 12px; }
+
 @media (max-width: 560px) {
   nav a { margin-left: 12px; }
   .btn { width: 100%; text-align: center; }
