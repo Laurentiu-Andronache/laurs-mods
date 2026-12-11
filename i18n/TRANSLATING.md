@@ -12,3 +12,11 @@ Rules:
 - Legal pages: keep the meaning precise; do not add or drop obligations. Section numbers stay.
 - Output valid UTF-8 JSON (no BOM), 2-space indent. Escape `"` inside strings as `\"`.
 - Validate after writing: `python -c "import json,sys;json.load(open(sys.argv[1],encoding='utf-8'))" i18n/<code>.json`
+
+## Updating changed text
+
+When `i18n/changed-en.json` exists, translate only that file into `i18n/changed-<code>.json` (same keys, list lengths and order; each item is a [bold lead, rest] pair, translate both). Same rules as above, plus:
+- Keep Zergos, Squirrel, ZaZ, DrLaser, BusttheNet Gaming, Troodon, Caiograco, HarvestGreen v2, The Micromanager, The Coach, Easy Talks, Alt+C, Alt+S, Ctrl+Alt+X, Space, "DC Doe" and YouTube as they are.
+- "Automatic work permits" must match Better AI's own label: Grep `msgid "Automatic work permits"` in `translations\<code>\better-ai.po` and use its msgstr (adapted to the sentence).
+- Other mod terms (meta score, team selection, squad depth, mentoring, In-Game Editor, Instant Result, board requests, youth intake, Player Database, Staff Database) should match the mods' own wording: Grep the relevant `translations\<code>\*.po` for the English phrase and reuse its msgstr.
+- Tone: short, punchy product-page bullets.

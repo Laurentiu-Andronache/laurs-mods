@@ -16,6 +16,7 @@ PATREON = "https://www.patreon.com/LaurMods"
 POLAR = "https://buy.polar.sh/polar_cl_rU31DsLG0XD5K8KkWP06vA6AJAah1IXu6US501orlyj"
 EMAIL_B64 = "bW9jLmxpYW1nQGVoY2Fub3JkbmEudWl0bmVydWFs"  # support address, reversed + base64 so the repo source has no plain address
 EMAIL = base64.b64decode(EMAIL_B64).decode()[::-1]
+VIDEO_ID = "uZjoiTYCtG0"  # presentation video of all the mods
 DISCLAIMER = "Not affiliated with SEGA or Sports Interactive."
 
 # Code, native name, flag file (flags/<file>.svg). Order matches the mods' selector.
@@ -119,12 +120,21 @@ def ul(items):
     return "<ul>" + "".join(f"<li>{esc(i)}</li>" for i in items) + "</ul>"
 
 
+def bullets(items):
+    """Bold-led bullets: each item is [lead, rest]."""
+    return '<ul class="feat">' + "".join(f"<li><strong>{esc(a)}:</strong> {esc(b)}</li>" for a, b in items) + "</ul>"
+
+
 def index_page(code):
     t, c = T["index"], T["common"]
     links = [("#mods", c["nav_mods"]), ("#pricing", c["nav_pricing"]), ("#updates", c["nav_updates"]), ("#support", c["nav_support"])]
-    cards = []
-    for name, key in [("Better AI", "better_ai"), ("First XI", "first_xi"), ("Save My Time", "save_my_time"), ("Super Vacation", "super_vacation")]:
-        cards.append(f'<div class="card"><h3>{name}</h3><p>{esc(t[key + "_intro"])}</p>{ul(t[key + "_items"])}</div>')
+    cards = [
+        f'<div class="card"><h3>Better AI</h3><p>{esc(t["better_ai_intro"])}</p>'
+        f'{bullets(t["better_ai_items"])}<p class="more">{esc(t["better_ai_more"])}</p></div>'
+    ]
+    for name, key in [("First XI", "first_xi"), ("Save My Time", "save_my_time"), ("Super Vacation", "super_vacation")]:
+        groups = "".join(f'<div><h4>{esc(g["h"])}</h4>{bullets(g["items"])}</div>' for g in t[key + "_groups"])
+        cards.append(f'<div class="card"><h3>{name}</h3><p>{esc(t[key + "_intro"])}</p><div class="groups">{groups}</div></div>')
     cards.append(f'<div class="card"><h3>Laur Mods Localizations</h3><p>{esc(t["localizations_p1"])}</p><p>{esc(t["localizations_p2"])}</p></div>')
     buy = (
         f'<a class="btn primary" href="{PATREON}">{esc(t["btn_patreon"])}<small>{esc(t["btn_patreon_small"])}</small></a>\n'
@@ -146,7 +156,8 @@ def index_page(code):
 
   <section id="mods">
     <h2>{esc(t["mods_h"])}</h2>
-    <div class="grid">
+    <p class="lead">{esc(t["mods_intro"])}</p>
+    <div class="stack">
       {"".join(cards)}
     </div>
   </section>
@@ -174,6 +185,12 @@ def index_page(code):
       <p>{esc(t["updates_p"])}</p>
       <p class="muted">{t["updates_privacy"]}</p>
     </div>
+  </section>
+
+  <section id="video">
+    <h2>{esc(t["video_h"])}</h2>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{VIDEO_ID}" title="{esc(t["video_title"])}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <p><a href="https://www.youtube.com/watch?v={VIDEO_ID}">{esc(t["video_link"])}</a></p>
   </section>
 
   <section id="support">

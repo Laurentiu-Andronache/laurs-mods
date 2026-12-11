@@ -27,35 +27,34 @@
     "btn_polar": "Acheter avec Polar",
     "btn_polar_small": "Carte, Kakao Pay, Naver Pay, cartes coréennes",
     "mods_h": "Les mods",
-    "better_ai_intro": "Rend le marché des transferts plus réaliste pour les managers humains.",
+    "better_ai_intro": "L'IA et le marché des transferts vous traitent comme n'importe quel autre club.",
     "better_ai_items": [
-      "Les offres TransferRoom touchent jusqu'à 8 clubs en mesure de payer, qui font des offres directes : vendre ses joueurs devient fiable.",
-      "Vos joueurs sont évalués comme ceux d'un club géré par l'IA ; les multiplicateurs de prix supplémentaires de FM pour les acheteurs humains sont supprimés.",
-      "Les ventes et prêts acceptés ne restent plus bloqués sur les conditions personnelles.",
-      "Un seul interrupteur On/Off dans la barre de titre, mémorisé pour chaque club."
+      [
+        "Offres TransferRoom plus réalistes",
+        "vendre des joueurs via TransferRoom fonctionne enfin."
+      ],
+      [
+        "Évaluations de joueurs à la manière de l'IA",
+        "vos joueurs sont évalués comme l'IA évalue les siens."
+      ],
+      [
+        "Moins de ventes et de prêts bloqués",
+        "les accords que vous acceptez aboutissent vraiment."
+      ],
+      [
+        "Permis de travail automatiques",
+        "un réglage optionnel par club qui simplifie tout ce qui touche aux permis de travail, pour que vos recrues en obtiennent bien plus souvent (FM 27.2)."
+      ],
+      [
+        "Un interrupteur par club",
+        "activez ou désactivez Better AI depuis la barre de titre de FM."
+      ]
     ],
-    "first_xi_intro": "Montre qui sont vraiment vos meilleurs joueurs, poste par poste.",
-    "first_xi_items": [
-      "Des Meta scores pour chaque poste dans les écrans d'effectif, de recrutement et de profil, ainsi que des scores d'adéquation au poste pour le staff.",
-      "Le meilleur XI sur un terrain pour votre tactique ou l'une des 20 formations, avec des barres de profondeur d'effectif pour chaque poste.",
-      "Enregistre les sélections d'équipe 1 à 3, et Alt+C place le meilleur onze disponible et le banc dans votre tactique.",
-      "Surnoms optionnels basés sur le poste pour les titulaires."
-    ],
-    "save_my_time_intro": "Gère les tâches répétitives du club pour tous vos effectifs à la fois.",
-    "save_my_time_items": [
-      "Applique des programmes d'entraînement hebdomadaires, y compris des préréglages de la communauté fournis, à un effectif ou à tous.",
-      "Règle l'intensité d'entraînement, les affectations des entraîneurs, l'entraînement individuel et les groupes d'encadrement pour toutes les équipes.",
-      "Applique des préréglages complets de responsabilités du staff en un clic."
-    ],
-    "super_vacation_intro": "Pousse le mode vacances de FM bien plus loin.",
-    "super_vacation_items": [
-      "Simulez jusqu'à un nombre de matchs donné, la fin de la saison ou la prochaine période des transferts.",
-      "Choisissez comment les équipes sont composées : votre composition actuelle, le meilleur onze disponible de First XI, l'adjoint, ou une rotation de sélections enregistrées.",
-      "Gère les demandes de contrat, les préoccupations des joueurs, les prolongations et les arrivées de jeunes pendant votre absence.",
-      "Des rapports détaillés de ce qui s'est passé pendant la simulation."
-    ],
-    "localizations_p1": "Les quatre mods en 12 langues : anglais, chinois (simplifié), turc, français, coréen, allemand, espagnol, italien, portugais (Brésil), polonais, roumain et russe.",
-    "localizations_p2": "Un petit bouton de langue dans la barre de titre change la langue de tous les mods à la fois, ou les mods peuvent suivre la langue de FM.",
+    "first_xi_intro": "Révèle qui sont vraiment vos meilleurs joueurs et membres du staff, poste par poste, et compose vos équipes à votre place.",
+    "save_my_time_intro": "Un seul bouton pour les tâches répétitives du club : tout ce qui suit peut être appliqué à tous les effectifs d'un coup.",
+    "super_vacation_intro": "Des vacances qui gèrent tout à votre place : jouez des saisons entières comme si vous étiez devant le PC à tout gérer vous-même.",
+    "localizations_p1": "Tous les mods en 12 langues : anglais, chinois (simplifié), turc, français, coréen, allemand, espagnol, italien, portugais (Brésil), polonais, roumain et russe.",
+    "localizations_p2": "Un bouton de langue dans la barre de titre de FM change la langue de tous les mods d'un coup, ou les mods suivent simplement la langue de FM.",
     "pricing_h": "Tarifs",
     "per_month": "/ mois",
     "krw_note": "₩14,900 / mois pour les acheteurs coréens sur Polar.",
@@ -72,46 +71,337 @@
     "updates_privacy": "La vérification des mises à jour télécharge uniquement une petite liste publique et anonyme des versions via HTTPS. Les mods ne collectent aucune donnée personnelle. Voir la <a href=\"privacy.html\">politique de confidentialité</a>.",
     "support_h": "Assistance",
     "support_p": "Questions, problèmes ou demandes de remboursement :",
-    "support_note": "Laur's Mods est un projet indépendant. Non affilié à SEGA ni à Sports Interactive. Football Manager est une marque déposée de ses propriétaires respectifs."
+    "support_note": "Laur's Mods est un projet indépendant. Non affilié à SEGA ni à Sports Interactive. Football Manager est une marque déposée de ses propriétaires respectifs.",
+    "mods_intro": "Tout est intégré à l'interface même de Football Manager : boutons dans la barre de titre de FM, raccourcis clavier, et chiffres et colonnes supplémentaires dans les écrans de FM. Aucun outil externe.",
+    "better_ai_more": "…et bien plus encore !",
+    "first_xi_groups": [
+      {
+        "h": "Des notes méta partout",
+        "items": [
+          [
+            "Scores méta des joueurs",
+            "une note par poste indiquant dans quelle mesure les attributs d'un joueur favorisent les résultats dans le moteur de match de FM27, affichée dans vos écrans d'effectif, de tactiques, d'entraînement et de sélection d'équipe."
+          ],
+          [
+            "Recrutement et Base de données des joueurs",
+            "les mêmes notes dans la Base de données des joueurs, les présélections, les rapports de recruteurs et les profils de joueurs ; en carrière solo, les recherches dans la Base de données des joueurs dépassent la limite de 10 000 joueurs de FM."
+          ],
+          [
+            "Notes du staff",
+            "une note d'adéquation de 1 à 20 pour 14 postes du staff dans la Base de données du staff, vos listes et profils du staff, ainsi que les postes qui conviendraient mieux à chacun."
+          ],
+          [
+            "Niveau exact",
+            "le Niveau actuel exact (et, si vous le souhaitez, le Niveau potentiel) à côté des étoiles de FM."
+          ],
+          [
+            "Deux modèles de notation",
+            "les pondérations de Caiograco, issues de dizaines de milliers de matchs simulés, ou HarvestGreen v2."
+          ],
+          [
+            "Options supplémentaires",
+            "notes projetées au plein potentiel, et notes des joueurs que vous n'avez pas encore repérés."
+          ]
+        ]
+      },
+      {
+        "h": "Trouvez les bonnes personnes rapidement",
+        "items": [
+          [
+            "Tri par note méta",
+            "Alt+clic sur la colonne Poste pour classer n'importe quelle liste de joueurs, y compris toute la Base de données des joueurs avec les filtres de FM ; Ctrl+Alt+clic pour classer selon un seul poste."
+          ],
+          [
+            "Tri du staff par fonction",
+            "classez la Base de données du staff selon l'adéquation de chacun à une fonction avant d'embaucher."
+          ],
+          [
+            "Coup d'œil rapide",
+            "Ctrl+Alt+X affiche toutes les notes méta pendant une minute."
+          ]
+        ]
+      },
+      {
+        "h": "Meilleur onze et profondeur de l'effectif",
+        "items": [
+          [
+            "Meilleur onze par poste",
+            "votre meilleur onze sur un terrain pour votre tactique ou l'une des 20 formations standard, avec la moyenne de l'équipe."
+          ],
+          [
+            "Profondeur de l'effectif",
+            "les remplaçants pour chaque poste, avec des barres qui montrent qui est assez proche du titulaire."
+          ],
+          [
+            "Placement des côtés plus intelligent",
+            "les joueurs axiaux vont du côté où ils peuvent réellement jouer."
+          ],
+          [
+            "Sélections d'équipe 1, 2 et 3",
+            "vos premier, deuxième et troisième onzes avec banc complet, sauvegardés en un clic."
+          ],
+          [
+            "Surnoms selon le poste",
+            "les titulaires sont renommés comme « DC Doe » pour lire votre composition d'un coup d'œil ; restaurez-les ou supprimez-les à tout moment."
+          ],
+          [
+            "Meilleure composition avant un match",
+            "Alt+C place le meilleur onze et le meilleur banc disponibles dans votre tactique, sans les blessés ni les joueurs sur la liste des transferts ; Alt+1 à Alt+6 chargent les sélections sauvegardées."
+          ]
+        ]
+      }
+    ],
+    "save_my_time_groups": [
+      {
+        "h": "L'entraînement de chaque effectif",
+        "items": [
+          [
+            "Programmes d'entraînement",
+            "appliqués à chaque semaine modifiable, pour un effectif ou tous, avec une valeur par défaut adaptée aux équipes premières, jeunes, B, réserves et à temps partiel."
+          ],
+          [
+            "Programmes de la communauté inclus",
+            "Zergos, Squirrel, ZaZ, DrLaser, BusttheNet Gaming et Troodon, ou vos propres programmes et dossiers en rotation semaine après semaine."
+          ],
+          [
+            "Plans de saison selon votre calendrier",
+            "les plans BusttheNet et Troodon choisissent le programme de chaque semaine d'après les matchs de l'effectif."
+          ],
+          [
+            "Intensité, entraîneurs, entraînement individuel et encadrement",
+            "règles d'intensité de l'entraînement, affectation des entraîneurs, rôles individuels selon le poste et priorités pour chaque joueur, et groupes d'encadrement."
+          ],
+          [
+            "Un calendrier propre",
+            "supprime les séances de Récupération et de Développement individuel que FM ajoute tout seul."
+          ]
+        ]
+      },
+      {
+        "h": "La gestion du club",
+        "items": [
+          [
+            "Responsabilités du staff",
+            "des préréglages comme The Micromanager ou The Coach définissent chaque tâche du club en un clic et vérifient chacune ; vous pouvez aussi désactiver les rapports de routine qui encombrent la boîte de réception."
+          ],
+          [
+            "Les amicaux les plus rentables",
+            "vérifie chaque date libre et demande le match amical à domicile qui rapporte le plus après déduction des frais, pour chaque effectif ; peut d'abord annuler les amicaux existants."
+          ],
+          [
+            "Listes des transferts et des prêts",
+            "videz la liste des transferts ou des prêts en une seule étape confirmée, ou mettez fin à tous les prêts entrants ou sortants (avec l'éditeur en jeu de FM)."
+          ],
+          [
+            "Normaliser les contrats",
+            "fixe les salaires de l'équipe première selon une masse salariale de votre choix, répartie selon le niveau (avec l'éditeur en jeu de FM)."
+          ],
+          [
+            "Vues en ordre",
+            "supprime toutes vos vues personnalisées dans les écrans d'effectif, de base de données et de recrutement."
+          ]
+        ]
+      },
+      {
+        "h": "Sans vous gêner",
+        "items": [
+          [
+            "Fonctionne en arrière-plan",
+            "fermez la fenêtre et continuez à jouer sur vos autres écrans ; une petite boîte d'état affiche la progression."
+          ],
+          [
+            "Alt+S",
+            "ouvre Save My Time depuis n'importe où dans FM."
+          ]
+        ]
+      }
+    ],
+    "super_vacation_groups": [
+      {
+        "h": "Matchs",
+        "items": [
+          [
+            "Choisissez quand revenir",
+            "après un certain nombre de matchs, à la fin de la saison ou au début de la prochaine période de transferts."
+          ],
+          [
+            "Sélection d'équipe à votre façon",
+            "votre composition actuelle, celle de l'adjoint, le meilleur onze disponible de First XI, une rotation entre les sélections 1 et 2, selon la réputation de l'adversaire, ou une planification automatique qui garde votre meilleur onze pour les matchs les plus difficiles."
+          ],
+          [
+            "Rejouer les matchs (optionnel)",
+            "gardez le meilleur de plusieurs tentatives selon le score ou les xG, ou rejouez jusqu'à un nul, une victoire ou une victoire avec un écart donné."
+          ],
+          [
+            "Option Résultat direct",
+            "les matchs joués ainsi comptent dans vos statistiques d'entraîneur."
+          ],
+          [
+            "Test de tactiques",
+            "comparez un dossier de tactiques sur les mêmes matchs à partir d'une seule sauvegarde."
+          ]
+        ]
+      },
+      {
+        "h": "Joueurs et contrats",
+        "items": [
+          [
+            "Négociations de contrat et plaintes des joueurs",
+            "répond aux demandes de contrat, aux plaintes sur le temps de jeu et aux autres préoccupations, en essayant les réponses sur une copie sauvegardée et en ne gardant que celle qui fonctionne."
+          ],
+          [
+            "Prolongations",
+            "prolonge les joueurs clés avant qu'ils puissent partir libres, les joueurs mécontents qui veulent un nouveau contrat et ceux à qui un nouveau contrat a été promis (avec Save My Time)."
+          ],
+          [
+            "Arrivées jeunes",
+            "signe chaque espoir au-dessus du potentiel que vous fixez, ou s'arrête pour que vous décidiez."
+          ],
+          [
+            "Contrats moins chers",
+            "clic droit sur un joueur ou un membre du staff pour négocier les conditions les plus basses en sauvegardant et en rechargeant."
+          ]
+        ]
+      },
+      {
+        "h": "Dirigeants et boîte de réception",
+        "items": [
+          [
+            "Demandes aux dirigeants",
+            "envoyées automatiquement selon votre ordre de priorité : installations, recrutement des jeunes, stade, formation d'entraîneur et plus encore."
+          ],
+          [
+            "Tâches de routine",
+            "conférences de presse, blessures, code de conduite, primes collectives, numéros de maillot, tirages au sort, inscription aux compétitions, recours contre les suspensions et les permis de travail, transferts convenus, accueil des nouvelles recrues, et plus encore."
+          ],
+          [
+            "Une touche pour la boîte de réception",
+            "Space répond à tout ce que Super Vacation peut gérer et ne s'arrête que pour les vraies décisions ; Alt+Space joue le prochain match avec vos réglages."
+          ],
+          [
+            "Rapports détaillés",
+            "une fenêtre de progression en direct avec votre classement, plus des rapports complets de chaque match, décision et contrat."
+          ]
+        ]
+      }
+    ],
+    "video_h": "Les mods en action",
+    "video_title": "Vidéo de présentation de Laur's Mods",
+    "video_link": "Voir sur YouTube"
   },
   "terms": {
     "title": "Conditions d'utilisation",
     "body": [
-      ["", "<p>Les présentes conditions s'appliquent à l'abonnement Laur's Mods et aux mods que vous téléchargez grâce à celui-ci. Laur's Mods est exploité par un particulier établi en Espagne (« nous »). En achetant un abonnement ou en utilisant les mods, vous acceptez ces conditions.</p>"],
-      ["1. Ce que vous obtenez", "<p>Un abonnement mensuel vous donne accès aux dernières versions de Better AI, First XI, Save My Time, Super Vacation et Laur Mods Localizations, des plugins pour Football Manager 27 sur PC fonctionnant avec BepInEx 6. L'ensemble des mods et leurs fonctionnalités peuvent évoluer au fil de leur développement.</p>"],
-      ["2. Où acheter", "<p>Les abonnements sont vendus via Patreon et via Polar. Sur Polar, Polar agit en tant que marchand officiel (merchant of record) : il traite votre paiement, gère la taxe de vente et la TVA, et émet les reçus. Sur Patreon, Patreon traite votre paiement selon ses propres conditions. Les conditions de la plateforme par laquelle vous achetez s'appliquent également au paiement.</p>"],
-      ["3. Prix et facturation", "<p>L'abonnement coûte $10 par mois (₩14,900 par mois pour les acheteurs coréens sur Polar), plus toute taxe appliquée par la plateforme. Il se renouvelle automatiquement chaque mois jusqu'à ce que vous l'annuliez. Nous annoncerons les changements de prix à l'avance ; ils s'appliquent à partir de votre prochaine période de facturation.</p>"],
-      ["4. Annulation", "<p>Vous pouvez annuler à tout moment depuis votre compte Patreon ou Polar. Après l'annulation, vous conservez l'accès jusqu'à la fin de la période déjà payée. Les remboursements sont régis par notre <a href=\"refunds.html\">politique de remboursement</a>.</p>"],
-      ["5. Licence", "<p>Tant que votre abonnement est actif, vous pouvez télécharger les mods et les utiliser sur vos propres ordinateurs pour vos propres parties de Football Manager 27, y compris les carrières solo et les carrières multijoueur en ligne de FM. Vous ne pouvez pas revendre, redistribuer ou republier les mods, ni contourner leurs vérifications de mise à jour. Les copies que vous avez téléchargées conservent leurs propres règles de mise à jour décrites ci-dessous.</p>"],
-      ["6. Mises à jour et vérifications en ligne", "<p>Les mods sont mis à jour régulièrement. Pour l'instant, une ancienne version continue de fonctionner pendant 5 jours après la publication d'une version plus récente, et chaque mod doit se connecter à internet au moins une fois tous les 5 jours pour vérifier les mises à jour. Lorsqu'une mise à jour est due, l'étiquette du mod devient rouge et vous devez télécharger la nouvelle version. Ces règles peuvent évoluer au fil du développement du projet.</p>"],
-      ["7. Prérequis", "<p>Vous avez besoin de votre propre exemplaire légitime de Football Manager 27 pour PC et de BepInEx 6. Les mises à jour du jeu publiées par Sports Interactive peuvent temporairement casser les mods, jusqu'à ce que nous publiions une version compatible.</p>"],
-      ["8. Absence de garantie", "<p>Les mods sont fournis « en l'état ». Nous nous efforçons de les maintenir stables, mais nous ne pouvons garantir qu'ils soient exempts de bugs ni compatibles avec chaque version du jeu ou avec tout autre mod. Conservez des sauvegardes de vos parties. Dans la mesure permise par la loi, nous ne sommes pas responsables des parties perdues, des données perdues ni des dommages indirects résultant de l'utilisation des mods. Rien dans ces conditions ne limite les droits dont vous disposez en vertu du droit de la consommation et auxquels il ne peut être renoncé.</p>"],
-      ["9. Aucune affiliation", "<p>Laur's Mods est un projet indépendant. Non affilié à SEGA ni à Sports Interactive. Football Manager est une marque déposée de ses propriétaires respectifs.</p>"],
-      ["10. Modifications de ces conditions", "<p>Nous pouvons mettre à jour ces conditions. La date en haut de cette page indique la dernière version. Continuer votre abonnement après une modification vaut acceptation des conditions mises à jour.</p>"],
-      ["11. Contact", "<p>Écrivez à <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"]
+      [
+        "",
+        "<p>Les présentes conditions s'appliquent à l'abonnement Laur's Mods et aux mods que vous téléchargez grâce à celui-ci. Laur's Mods est exploité par un particulier établi en Espagne (« nous »). En achetant un abonnement ou en utilisant les mods, vous acceptez ces conditions.</p>"
+      ],
+      [
+        "1. Ce que vous obtenez",
+        "<p>Un abonnement mensuel vous donne accès aux dernières versions de Better AI, First XI, Save My Time, Super Vacation et Laur Mods Localizations, des plugins pour Football Manager 27 sur PC fonctionnant avec BepInEx 6. L'ensemble des mods et leurs fonctionnalités peuvent évoluer au fil de leur développement.</p>"
+      ],
+      [
+        "2. Où acheter",
+        "<p>Les abonnements sont vendus via Patreon et via Polar. Sur Polar, Polar agit en tant que marchand officiel (merchant of record) : il traite votre paiement, gère la taxe de vente et la TVA, et émet les reçus. Sur Patreon, Patreon traite votre paiement selon ses propres conditions. Les conditions de la plateforme par laquelle vous achetez s'appliquent également au paiement.</p>"
+      ],
+      [
+        "3. Prix et facturation",
+        "<p>L'abonnement coûte $10 par mois (₩14,900 par mois pour les acheteurs coréens sur Polar), plus toute taxe appliquée par la plateforme. Il se renouvelle automatiquement chaque mois jusqu'à ce que vous l'annuliez. Nous annoncerons les changements de prix à l'avance ; ils s'appliquent à partir de votre prochaine période de facturation.</p>"
+      ],
+      [
+        "4. Annulation",
+        "<p>Vous pouvez annuler à tout moment depuis votre compte Patreon ou Polar. Après l'annulation, vous conservez l'accès jusqu'à la fin de la période déjà payée. Les remboursements sont régis par notre <a href=\"refunds.html\">politique de remboursement</a>.</p>"
+      ],
+      [
+        "5. Licence",
+        "<p>Tant que votre abonnement est actif, vous pouvez télécharger les mods et les utiliser sur vos propres ordinateurs pour vos propres parties de Football Manager 27, y compris les carrières solo et les carrières multijoueur en ligne de FM. Vous ne pouvez pas revendre, redistribuer ou republier les mods, ni contourner leurs vérifications de mise à jour. Les copies que vous avez téléchargées conservent leurs propres règles de mise à jour décrites ci-dessous.</p>"
+      ],
+      [
+        "6. Mises à jour et vérifications en ligne",
+        "<p>Les mods sont mis à jour régulièrement. Pour l'instant, une ancienne version continue de fonctionner pendant 5 jours après la publication d'une version plus récente, et chaque mod doit se connecter à internet au moins une fois tous les 5 jours pour vérifier les mises à jour. Lorsqu'une mise à jour est due, l'étiquette du mod devient rouge et vous devez télécharger la nouvelle version. Ces règles peuvent évoluer au fil du développement du projet.</p>"
+      ],
+      [
+        "7. Prérequis",
+        "<p>Vous avez besoin de votre propre exemplaire légitime de Football Manager 27 pour PC et de BepInEx 6. Les mises à jour du jeu publiées par Sports Interactive peuvent temporairement casser les mods, jusqu'à ce que nous publiions une version compatible.</p>"
+      ],
+      [
+        "8. Absence de garantie",
+        "<p>Les mods sont fournis « en l'état ». Nous nous efforçons de les maintenir stables, mais nous ne pouvons garantir qu'ils soient exempts de bugs ni compatibles avec chaque version du jeu ou avec tout autre mod. Conservez des sauvegardes de vos parties. Dans la mesure permise par la loi, nous ne sommes pas responsables des parties perdues, des données perdues ni des dommages indirects résultant de l'utilisation des mods. Rien dans ces conditions ne limite les droits dont vous disposez en vertu du droit de la consommation et auxquels il ne peut être renoncé.</p>"
+      ],
+      [
+        "9. Aucune affiliation",
+        "<p>Laur's Mods est un projet indépendant. Non affilié à SEGA ni à Sports Interactive. Football Manager est une marque déposée de ses propriétaires respectifs.</p>"
+      ],
+      [
+        "10. Modifications de ces conditions",
+        "<p>Nous pouvons mettre à jour ces conditions. La date en haut de cette page indique la dernière version. Continuer votre abonnement après une modification vaut acceptation des conditions mises à jour.</p>"
+      ],
+      [
+        "11. Contact",
+        "<p>Écrivez à <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"
+      ]
     ]
   },
   "refunds": {
     "title": "Politique de remboursement",
     "body": [
-      ["", "<p>Nous voulons que votre abonnement vous satisfasse. Cette politique explique le fonctionnement des annulations et des remboursements.</p>"],
-      ["Annulation à tout moment", "<p>Vous pouvez annuler votre abonnement quand vous le souhaitez depuis votre compte Patreon ou Polar. Aucun nouveau paiement n'est prélevé, et vous conservez l'accès jusqu'à la fin du mois déjà payé.</p>"],
-      ["Remboursements", "<p>Si les mods ne fonctionnent pas pour vous, par exemple s'ils ne se lancent pas sur votre exemplaire de Football Manager 27 et que nous ne pouvons pas corriger le problème, écrivez-nous dans les 14 jours suivant le paiement et nous rembourserons ce paiement. Nous remboursons aussi les prélèvements en double ou accidentels. Les mods étant des téléchargements numériques disponibles immédiatement, nous ne remboursons normalement pas une période utilisée sans problème, mais nous examinons chaque demande individuellement.</p>"],
-      ["Traitement des remboursements", "<ul>\n<li><strong>Achats via Polar :</strong> Polar est le marchand officiel (merchant of record) et gère les paiements, les taxes et les remboursements. Contactez-nous ou le support de Polar ; les remboursements approuvés sont renvoyés vers votre moyen de paiement d'origine par Polar.</li>\n<li><strong>Achats via Patreon :</strong> les remboursements sont gérés par Patreon selon ses politiques. Contactez-nous et nous vous aiderons.</li>\n</ul>\n<p>Vos droits légaux en tant que consommateur ne sont pas affectés par cette politique.</p>"],
-      ["Contact", "<p>Écrivez à <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a> en indiquant l'adresse e-mail utilisée pour l'achat et la date du paiement.</p>"]
+      [
+        "",
+        "<p>Nous voulons que votre abonnement vous satisfasse. Cette politique explique le fonctionnement des annulations et des remboursements.</p>"
+      ],
+      [
+        "Annulation à tout moment",
+        "<p>Vous pouvez annuler votre abonnement quand vous le souhaitez depuis votre compte Patreon ou Polar. Aucun nouveau paiement n'est prélevé, et vous conservez l'accès jusqu'à la fin du mois déjà payé.</p>"
+      ],
+      [
+        "Remboursements",
+        "<p>Si les mods ne fonctionnent pas pour vous, par exemple s'ils ne se lancent pas sur votre exemplaire de Football Manager 27 et que nous ne pouvons pas corriger le problème, écrivez-nous dans les 14 jours suivant le paiement et nous rembourserons ce paiement. Nous remboursons aussi les prélèvements en double ou accidentels. Les mods étant des téléchargements numériques disponibles immédiatement, nous ne remboursons normalement pas une période utilisée sans problème, mais nous examinons chaque demande individuellement.</p>"
+      ],
+      [
+        "Traitement des remboursements",
+        "<ul>\n<li><strong>Achats via Polar :</strong> Polar est le marchand officiel (merchant of record) et gère les paiements, les taxes et les remboursements. Contactez-nous ou le support de Polar ; les remboursements approuvés sont renvoyés vers votre moyen de paiement d'origine par Polar.</li>\n<li><strong>Achats via Patreon :</strong> les remboursements sont gérés par Patreon selon ses politiques. Contactez-nous et nous vous aiderons.</li>\n</ul>\n<p>Vos droits légaux en tant que consommateur ne sont pas affectés par cette politique.</p>"
+      ],
+      [
+        "Contact",
+        "<p>Écrivez à <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a> en indiquant l'adresse e-mail utilisée pour l'achat et la date du paiement.</p>"
+      ]
     ]
   },
   "privacy": {
     "title": "Politique de confidentialité",
     "body": [
-      ["", "<p>Laur's Mods est exploité par un particulier établi en Espagne. Cette politique explique quelles données sont concernées lorsque vous utilisez ce site, achetez un abonnement ou utilisez les mods.</p>"],
-      ["Les mods", "<p>Les mods ne collectent aucune donnée personnelle. Pour vérifier les mises à jour, ils téléchargent uniquement un manifeste de versions public et anonyme via HTTPS. Ils n'envoient aucune information de compte, aucune donnée de jeu, aucun fichier de sauvegarde ni aucun identifiant vous concernant ou concernant votre ordinateur. Comme toute requête web, ce téléchargement atteint le serveur qui héberge le manifeste, lequel peut voir votre adresse IP dans ses journaux habituels ; nous ne l'utilisons pas pour vous identifier. Les paramètres sont stockés uniquement dans des fichiers de configuration sur votre propre ordinateur.</p>"],
-      ["Achats", "<p>Les paiements sont gérés par Patreon ou Polar. Ils collectent les informations nécessaires au traitement de votre paiement (comme votre nom, votre adresse e-mail, votre pays et vos données de paiement) selon leurs propres politiques de confidentialité. Polar est le marchand officiel (merchant of record) pour les achats via Polar. Nous ne recevons ni ne stockons les données de votre carte. Nous pouvons voir les informations que les plateformes fournissent aux vendeurs, comme votre nom ou pseudo, votre adresse e-mail et le statut de votre abonnement, et nous ne les utilisons que pour fournir votre abonnement et l'assistance.</p>"],
-      ["Ce site web", "<p>Ce site n'utilise aucun cookie, outil d'analyse ni traceur, et ne charge aucun script ni police tiers. Il est hébergé sur GitHub Pages ; GitHub peut enregistrer des données techniques telles que les adresses IP à des fins de sécurité, comme décrit dans la déclaration de confidentialité de GitHub. Votre choix de langue est conservé uniquement dans le stockage local de votre navigateur.</p>"],
-      ["E-mail", "<p>Si vous nous écrivez, nous utilisons votre message et votre adresse e-mail uniquement pour répondre et conserver une trace de la conversation.</p>"],
-      ["Vos droits", "<p>En vertu du RGPD, vous pouvez demander à accéder aux données personnelles que nous détenons sur vous, à les rectifier ou à les supprimer, ou vous opposer à leur utilisation. Écrivez-nous et nous répondrons dans un délai d'un mois. Vous pouvez également déposer une plainte auprès de l'autorité espagnole de protection des données (AEPD).</p>"],
-      ["Modifications", "<p>Nous pouvons mettre à jour cette politique ; la date en haut indique la dernière version.</p>"],
-      ["Contact", "<p>Écrivez à <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"]
+      [
+        "",
+        "<p>Laur's Mods est exploité par un particulier établi en Espagne. Cette politique explique quelles données sont concernées lorsque vous utilisez ce site, achetez un abonnement ou utilisez les mods.</p>"
+      ],
+      [
+        "Les mods",
+        "<p>Les mods ne collectent aucune donnée personnelle. Pour vérifier les mises à jour, ils téléchargent uniquement un manifeste de versions public et anonyme via HTTPS. Ils n'envoient aucune information de compte, aucune donnée de jeu, aucun fichier de sauvegarde ni aucun identifiant vous concernant ou concernant votre ordinateur. Comme toute requête web, ce téléchargement atteint le serveur qui héberge le manifeste, lequel peut voir votre adresse IP dans ses journaux habituels ; nous ne l'utilisons pas pour vous identifier. Les paramètres sont stockés uniquement dans des fichiers de configuration sur votre propre ordinateur.</p>"
+      ],
+      [
+        "Achats",
+        "<p>Les paiements sont gérés par Patreon ou Polar. Ils collectent les informations nécessaires au traitement de votre paiement (comme votre nom, votre adresse e-mail, votre pays et vos données de paiement) selon leurs propres politiques de confidentialité. Polar est le marchand officiel (merchant of record) pour les achats via Polar. Nous ne recevons ni ne stockons les données de votre carte. Nous pouvons voir les informations que les plateformes fournissent aux vendeurs, comme votre nom ou pseudo, votre adresse e-mail et le statut de votre abonnement, et nous ne les utilisons que pour fournir votre abonnement et l'assistance.</p>"
+      ],
+      [
+        "Ce site web",
+        "<p>Ce site n'utilise aucun cookie, outil d'analyse ni traceur, et ne charge aucun script ni police tiers. Il est hébergé sur GitHub Pages ; GitHub peut enregistrer des données techniques telles que les adresses IP à des fins de sécurité, comme décrit dans la déclaration de confidentialité de GitHub. Votre choix de langue est conservé uniquement dans le stockage local de votre navigateur.</p>"
+      ],
+      [
+        "E-mail",
+        "<p>Si vous nous écrivez, nous utilisons votre message et votre adresse e-mail uniquement pour répondre et conserver une trace de la conversation.</p>"
+      ],
+      [
+        "Vos droits",
+        "<p>En vertu du RGPD, vous pouvez demander à accéder aux données personnelles que nous détenons sur vous, à les rectifier ou à les supprimer, ou vous opposer à leur utilisation. Écrivez-nous et nous répondrons dans un délai d'un mois. Vous pouvez également déposer une plainte auprès de l'autorité espagnole de protection des données (AEPD).</p>"
+      ],
+      [
+        "Modifications",
+        "<p>Nous pouvons mettre à jour cette politique ; la date en haut indique la dernière version.</p>"
+      ],
+      [
+        "Contact",
+        "<p>Écrivez à <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"
+      ]
     ]
   }
 }

@@ -27,35 +27,34 @@
     "btn_polar": "Polar ile satın al",
     "btn_polar_small": "Kart, Kakao Pay, Naver Pay, Kore kartları",
     "mods_h": "Modlar",
-    "better_ai_intro": "Transfer piyasasını insan menajerler için daha gerçekçi hâle getirir.",
+    "better_ai_intro": "Yapay zekâ ve transfer piyasası size de diğer kulüpler gibi davranır.",
     "better_ai_items": [
-      "TransferRoom teklifleri doğrudan teklif veren, satın almaya muktedir 8 kulübe kadar ulaşır; böylece oyuncu satmak güvenilir hâle gelir.",
-      "Oyuncularınız, bir yapay zekâ kulübünün oyuncuları gibi değerlenir; FM'nin insan alıcılara uyguladığı ek fiyat çarpanları kaldırılır.",
-      "Kabul edilen satışlar ve kiralamalar artık kişisel şartlarda takılıp kalmaz.",
-      "Başlık çubuğunda, kulüp bazında hatırlanan tek bir Açık/Kapalı düğmesi."
+      [
+        "Daha gerçekçi TransferRoom teklifleri",
+        "TransferRoom üzerinden oyuncu satmak nihayet çalışıyor."
+      ],
+      [
+        "Yapay zekâ usulü oyuncu değerlemeleri",
+        "oyuncularınız, yapay zekânın kendi oyuncularını değerlediği gibi değerlenir."
+      ],
+      [
+        "Daha az takılan satış ve kiralama",
+        "kabul ettiğiniz anlaşmalar gerçekten tamamlanır."
+      ],
+      [
+        "Otomatik çalışma izinleri",
+        "çalışma izniyle ilgili her şeyi basitleştiren, kulüp bazında isteğe bağlı bir anahtar; transferleriniz izin alma ihtimali çok daha yüksek (FM 27.2)."
+      ],
+      [
+        "Kulüp başına tek anahtar",
+        "Better AI'ı FM'in başlık çubuğundan açıp kapatın."
+      ]
     ],
-    "first_xi_intro": "En iyi oyuncularınızın gerçekte kimler olduğunu mevki mevki gösterir.",
-    "first_xi_items": [
-      "Kadro, transfer ve profil ekranlarında her mevki için meta puanları; ayrıca teknik ekip için göreve uygunluk puanları.",
-      "Taktiğiniz veya 20 diziliş seçeneğinden biri için sahada En İyi 11 ve her slot için kadro derinliği çubukları.",
-      "1 ile 3 arasındaki takım seçimlerini kaydeder; Alt+C ise mevcut en iyi on biri ve yedekleri taktiğinize yerleştirir.",
-      "İlk 11'deki oyuncular için isteğe bağlı mevkiye dayalı lakaplar."
-    ],
-    "save_my_time_intro": "Tekrarlayan kulüp yönetimi işlerini tüm kadrolar için aynı anda halleder.",
-    "save_my_time_items": [
-      "Topluluk hazır ayarları dahil haftalık antrenman programlarını tek bir kadroya ya da hepsine uygular.",
-      "Tüm takımlar için antrenman yoğunluğunu, antrenör görevlendirmelerini, bireysel antrenmanı ve mentorluk gruplarını belirler.",
-      "Eksiksiz teknik ekip sorumluluğu hazır ayarlarını tek tıkla uygular."
-    ],
-    "super_vacation_intro": "FM'nin tatil modunu çok daha ileri taşır.",
-    "super_vacation_items": [
-      "Belirli bir maç sayısına, sezon sonuna veya bir sonraki transfer dönemine kadar çalıştırın.",
-      "Takımların nasıl seçileceğini belirleyin: mevcut diziliş, First XI'in en iyi on biri, asistan ya da dönüşümlü kayıtlı seçimler.",
-      "Siz yokken sözleşme taleplerini, oyuncu sorunlarını, yenilemeleri ve altyapıya oyuncu alımlarını halleder.",
-      "Çalışma sırasında olanların ayrıntılı raporları."
-    ],
-    "localizations_p1": "Dört modun tamamı 12 dilde: İngilizce, Çince (Basitleştirilmiş), Türkçe, Fransızca, Korece, Almanca, İspanyolca, İtalyanca, Portekizce (Brezilya), Lehçe, Romence ve Rusça.",
-    "localizations_p2": "Başlık çubuğundaki küçük bir dil düğmesi tüm modları aynı anda değiştirir; modlar isterse FM'nin kendi dilini de takip edebilir.",
+    "first_xi_intro": "En iyi oyuncularınızın ve personelinizin gerçekte kim olduğunu mevki mevki gösterir ve ilk 11'lerinizi sizin yerinize kurar.",
+    "save_my_time_intro": "Kulübün tekrarlayan işleri için tek bir düğme: aşağıdakilerin hepsi tüm kadrolara aynı anda uygulanabilir.",
+    "super_vacation_intro": "Her şeyi sizin yerinize halleden tatiller: sanki bilgisayar başında her ayrıntıyı kendiniz yönetiyormuşsunuz gibi tam sezonlar oynayın.",
+    "localizations_p1": "Her mod 12 dilde: İngilizce, Çince (Basitleştirilmiş), Türkçe, Fransızca, Korece, Almanca, İspanyolca, İtalyanca, Portekizce (Brezilya), Lehçe, Romence ve Rusça.",
+    "localizations_p2": "FM'in başlık çubuğundaki bir dil düğmesi tüm modların dilini aynı anda değiştirir; modlar isterse FM'in kendi dilini de takip eder.",
     "pricing_h": "Fiyatlandırma",
     "per_month": "/ ay",
     "krw_note": "Polar'daki Koreli alıcılar için ayda ₩14,900.",
@@ -72,46 +71,337 @@
     "updates_privacy": "Güncelleme kontrolü yalnızca küçük, anonim ve herkese açık bir sürüm listesini HTTPS üzerinden indirir. Modlar kişisel veri toplamaz. Bkz. <a href=\"privacy.html\">gizlilik politikası</a>.",
     "support_h": "Destek",
     "support_p": "Sorular, sorunlar veya iade talepleri için:",
-    "support_note": "Laur's Mods bağımsız bir projedir. SEGA veya Sports Interactive ile bağlantılı değildir. Football Manager, ilgili sahiplerinin ticari markasıdır."
+    "support_note": "Laur's Mods bağımsız bir projedir. SEGA veya Sports Interactive ile bağlantılı değildir. Football Manager, ilgili sahiplerinin ticari markasıdır.",
+    "mods_intro": "Her şey Football Manager'ın kendi arayüzüne entegre: FM'in başlık çubuğundaki düğmeler, klavye kısayolları ve FM'in kendi ekranlarındaki ek sayılar ve sütunlar. Harici araç yok.",
+    "better_ai_more": "…ve çok daha fazlası!",
+    "first_xi_groups": [
+      {
+        "h": "Her yerde meta puanları",
+        "items": [
+          [
+            "Oyuncu meta puanları",
+            "bir oyuncunun özelliklerinin FM27'nin maç motorunda sonuçlara ne kadar katkı yaptığını gösteren, mevki başına bir puan; kadro, taktik, antrenman ve takım seçimi ekranlarınızda görünür."
+          ],
+          [
+            "Gözlemcilik ve Oyuncu Veri Tabanı",
+            "aynı puanlar Oyuncu Veri Tabanı'nda, takip listelerinde, gözlemci raporlarında ve oyuncu profillerinde; tek oyunculu kariyerlerde Oyuncu Veri Tabanı aramaları FM'in 10.000 oyuncu sınırını aşar."
+          ],
+          [
+            "Personel puanları",
+            "Personel Veri Tabanı'nda, personel listelerinizde ve profillerde 14 görev için 1–20 arası görev uyumu puanı, ayrıca her kişinin yapabileceği daha uygun görevler."
+          ],
+          [
+            "Kesin yetenek",
+            "FM'in yıldızlarının yanında kesin Mevcut Yetenek (isterseniz Potansiyel Yetenek de)."
+          ],
+          [
+            "İki puanlama modeli",
+            "on binlerce simüle edilmiş maçtan çıkan Caiograco ağırlıkları veya HarvestGreen v2."
+          ],
+          [
+            "İsteğe bağlı ekstralar",
+            "tam potansiyelde öngörülen puanlar ve henüz gözlemlemediğiniz oyuncular için puanlar."
+          ]
+        ]
+      },
+      {
+        "h": "Doğru kişileri hızla bulun",
+        "items": [
+          [
+            "Meta puanına göre sırala",
+            "herhangi bir oyuncu listesini sıralamak için Mevki sütununa Alt+tıklayın; FM'in kendi filtreleriyle tüm Oyuncu Veri Tabanı dahil. Tek bir mevkiye göre sıralamak için Ctrl+Alt+tıklayın."
+          ],
+          [
+            "Personeli göreve göre sırala",
+            "işe almadan önce Personel Veri Tabanı'nı her kişinin bir göreve ne kadar uyduğuna göre sıralayın."
+          ],
+          [
+            "Hızlı bakış",
+            "Ctrl+Alt+X tüm meta puanlarını bir dakika boyunca gösterir."
+          ]
+        ]
+      },
+      {
+        "h": "En iyi 11 ve kadro derinliği",
+        "items": [
+          [
+            "Mevkiye göre en iyi 11",
+            "taktiğiniz veya 20 standart diziliştan biri için sahada en iyi on biriniz, takım ortalamasıyla birlikte."
+          ],
+          [
+            "Kadro derinliği",
+            "her mevki için yedekler; kimin ilk 11'deki oyuncuya yeterince yakın olduğunu gösteren çubuklarla."
+          ],
+          [
+            "Daha akıllı kanat yerleşimi",
+            "merkez oyuncular gerçekten oynayabildikleri tarafa yerleştirilir."
+          ],
+          [
+            "1, 2 ve 3 numaralı takım seçimleri",
+            "en iyi, ikinci ve üçüncü on bir; tam yedek kulübesiyle, tek tıkla kaydedilir."
+          ],
+          [
+            "Mevkiye göre lakaplar",
+            "ilk 11 oyuncuları \"DC Doe\" gibi yeniden adlandırılır, böylece kadronuzu bir bakışta okursunuz; istediğiniz zaman geri yükleyin veya kaldırın."
+          ],
+          [
+            "Maç öncesi en iyi kadro",
+            "Alt+C, sakat ve transfer listesindeki oyuncuları dışarıda bırakarak mevcut en iyi on biri ve yedekleri taktiğinize yerleştirir; Alt+1 ile Alt+6 arası kayıtlı seçimleri yükler."
+          ]
+        ]
+      }
+    ],
+    "save_my_time_groups": [
+      {
+        "h": "Her kadro için antrenman",
+        "items": [
+          [
+            "Antrenman programları",
+            "düzenlenebilir her haftaya, tek bir kadroya veya hepsine uygulanır; A takım, altyapı, B takım, rezerv ve yarı zamanlı kadrolar için uygun varsayılanlarla."
+          ],
+          [
+            "Hazır topluluk programları",
+            "Zergos, Squirrel, ZaZ, DrLaser, BusttheNet Gaming ve Troodon veya kendi programlarınız ve klasörleriniz hafta hafta dönerek."
+          ],
+          [
+            "Fikstürünüze göre sezon planları",
+            "BusttheNet ve Troodon planları, her haftanın programını kadronun kendi maçlarına göre seçer."
+          ],
+          [
+            "Yoğunluk, antrenörler, bireysel antrenman ve mentorluk",
+            "antrenman yoğunluğu kuralları, antrenör atamaları, her oyuncu için mevkiye duyarlı bireysel roller ve odak, ayrıca mentorluk grupları."
+          ],
+          [
+            "Temiz bir takvim",
+            "FM'in kendiliğinden eklediği Rejenerasyon ve Bireysel Gelişim seanslarını kaldırır."
+          ]
+        ]
+      },
+      {
+        "h": "Kulübü yönetmek",
+        "items": [
+          [
+            "Teknik ekip sorumlulukları",
+            "The Micromanager veya The Coach gibi hazır ayarlar tüm kulüp görevlerini tek tıkla belirler ve her birini kontrol eder; isteğe bağlı olarak gelen kutusunu dolduran rutin raporları kapatabilirsiniz."
+          ],
+          [
+            "En çok gelir getiren hazırlık maçları",
+            "her boş tarihi kontrol eder ve her kadro için ücret düşüldükten sonra en çok kazandıran iç saha hazırlık maçını ister; önce mevcut hazırlık maçlarını iptal edebilir."
+          ],
+          [
+            "Transfer ve kiralık listeleri",
+            "transfer veya kiralık listesini onaylı tek adımda temizleyin ya da gelen veya giden tüm kiralamaları sonlandırın (FM'in Oyun İçi Editörü ile)."
+          ],
+          [
+            "Sözleşmeleri normalleştir",
+            "A takım maaşlarını seçtiğiniz bir maaş bütçesine ayarlar ve yeteneğe göre paylaştırır (FM'in Oyun İçi Editörü ile)."
+          ],
+          [
+            "Düzenli görünümler",
+            "kadro, veri tabanı ve transfer ekranlarındaki tüm özel görünümlerinizi siler."
+          ]
+        ]
+      },
+      {
+        "h": "Yolunuzdan çekilir",
+        "items": [
+          [
+            "Arka planda çalışır",
+            "pencereyi kapatıp diğer ekranlarınızda oynamaya devam edin; küçük bir durum kutusu ilerlemeyi gösterir."
+          ],
+          [
+            "Alt+S",
+            "Save My Time'ı FM'in her yerinden açar."
+          ]
+        ]
+      }
+    ],
+    "super_vacation_groups": [
+      {
+        "h": "Maçlar",
+        "items": [
+          [
+            "Ne zaman döneceğinizi seçin",
+            "belirli sayıda maçtan sonra, sezon sonunda veya bir sonraki transfer döneminin başında."
+          ],
+          [
+            "Takım seçimi sizin istediğiniz gibi",
+            "mevcut kadronuz, yardımcı antrenörün kadrosu, First XI'ın mevcut en iyi on biri, 1 ve 2 numaralı seçimler arasında rotasyon, rakibin itibarına göre veya en iyi on biriniz zor maçlara saklayan otomatik planlama."
+          ],
+          [
+            "Maçları tekrar oyna (isteğe bağlı)",
+            "skora veya xG'ye göre birkaç denemenin en iyisini tutun ya da beraberlik, galibiyet veya belirli farkla galibiyet gelene kadar tekrarlayın."
+          ],
+          [
+            "Sonucu Göster seçeneği",
+            "bu şekilde oynanan maçlar menajer istatistiklerinize sayılır."
+          ],
+          [
+            "Taktik testi",
+            "tek bir kayıttan, aynı fikstürler üzerinde bir klasördeki taktikleri karşılaştırın."
+          ]
+        ]
+      },
+      {
+        "h": "Oyuncular ve sözleşmeler",
+        "items": [
+          [
+            "Sözleşme görüşmeleri ve oyuncu şikâyetleri",
+            "sözleşme taleplerini, oynama süresi şikâyetlerini ve diğer sorunları yanıtlar; yanıtları kayıtlı bir kopyada dener ve yalnızca işe yarayanı tutar."
+          ],
+          [
+            "Yenilemeler",
+            "kilit oyuncuları bedelsiz ayrılmadan önce, yeni sözleşme isteyen mutsuz oyuncuları ve yeni sözleşme sözü verilen oyuncuları yeniler (Save My Time ile)."
+          ],
+          [
+            "Altyapıya oyuncu alımı",
+            "belirlediğiniz potansiyelin üzerindeki her adayı imzalar veya karar verebilmeniz için durur."
+          ],
+          [
+            "Daha ucuz sözleşmeler",
+            "bir oyuncuya veya personele sağ tıklayarak kaydedip yeniden yükleyerek en düşük şartları pazarlık edin."
+          ]
+        ]
+      },
+      {
+        "h": "Yönetim ve gelen kutusu",
+        "items": [
+          [
+            "Yönetimden talepler",
+            "öncelik sıranıza göre otomatik gönderilir: tesisler, altyapı oyuncu alımı, stadyum, antrenörlük kursu ve daha fazlası."
+          ],
+          [
+            "Rutin işler",
+            "basın toplantıları, sakatlıklar, davranış kuralları, toplu primler, forma numaraları, kura çekimleri, müsabaka kaydı, ceza ve çalışma izni itirazları, anlaşılan transferler, yeni transferleri karşılama ve daha fazlası."
+          ],
+          [
+            "Gelen kutusu için tek tuş",
+            "Space, Super Vacation'ın halledebildiği her şeyi yanıtlar ve yalnızca gerçek kararlarda durur; Alt+Space bir sonraki maçı sizin ayarlarınızla oynar."
+          ],
+          [
+            "Ayrıntılı raporlar",
+            "puan durumunuzun da olduğu canlı bir ilerleme penceresi, ayrıca her maç, karar ve sözleşme için tam raporlar."
+          ]
+        ]
+      }
+    ],
+    "video_h": "Modları iş başında görün",
+    "video_title": "Laur's Mods tanıtım videosu",
+    "video_link": "YouTube'da izle"
   },
   "terms": {
     "title": "Hizmet şartları",
     "body": [
-      ["", "<p>Bu şartlar Laur's Mods üyeliği ve onunla indirdiğiniz modlar için geçerlidir. Laur's Mods, İspanya'da yerleşik bir birey tarafından işletilmektedir (\"biz\"). Üyelik satın alarak veya modları kullanarak bu şartları kabul etmiş olursunuz.</p>"],
-      ["1. Neler elde edersiniz", "<p>Aylık üyelik, PC'de BepInEx 6 üzerinde çalışan Football Manager 27 pluginleri olan Better AI, First XI, Save My Time, Super Vacation ve Laur Mods Localizations'ın en güncel sürümlerine erişim sağlar. Modların kapsamı ve özellikleri geliştirildikçe değişebilir.</p>"],
-      ["2. Nereden satın alırsınız", "<p>Üyelikler Patreon ve Polar üzerinden satılır. Polar'da, Polar kayıtlı satıcı (merchant of record) olarak hareket eder: ödemenizi işler, satış vergisi ve KDV'yi yönetir ve makbuz düzenler. Patreon'da ödemenizi Patreon kendi şartları uyarınca işler. Satın aldığınız platformun şartları da ödeme için geçerlidir.</p>"],
-      ["3. Fiyat ve faturalandırma", "<p>Üyelik ayda $10'dır (Polar'daki Koreli alıcılar için ayda ₩14,900); platformun uyguladığı vergiler buna eklenir. Siz iptal edene kadar her ay otomatik olarak yenilenir. Fiyat değişikliklerini önceden duyururuz; bunlar bir sonraki faturalandırma döneminizden itibaren geçerli olur.</p>"],
-      ["4. İptal", "<p>Patreon veya Polar hesabınızdan istediğiniz zaman iptal edebilirsiniz. İptalden sonra, ödemesini yaptığınız dönemin sonuna kadar erişiminiz devam eder. İadeler <a href=\"refunds.html\">iade politikamız</a> kapsamındadır.</p>"],
-      ["5. Lisans", "<p>Üyeliğiniz etkin olduğu sürece modları indirebilir ve kendi bilgisayarlarınızda, tek oyunculu kariyerler ve FM'nin çevrimiçi çok oyunculu kariyerleri dahil kendi Football Manager 27 oyunlarınız için kullanabilirsiniz. Modları yeniden satamaz, dağıtamaz, yeniden yükleyemez veya güncelleme kontrollerini atlayamazsınız. İndirdiğiniz kopyalar, aşağıda açıklanan kendi güncelleme kurallarına tabi olmaya devam eder.</p>"],
-      ["6. Güncellemeler ve çevrimiçi kontroller", "<p>Modlar düzenli olarak güncellenir. Şimdilik eski bir sürüm, daha yeni bir sürüm yayımlandıktan sonra 5 gün boyunca çalışmaya devam eder ve her modun güncellemeleri kontrol etmek için en az 5 günde bir çevrimiçi olması gerekir. Güncelleme zamanı geldiğinde modun etiketi kırmızıya döner ve yeni sürümü indirmeniz gerekir. Bu kurallar proje geliştikçe değişebilir.</p>"],
-      ["7. Gereksinimler", "<p>PC için kendi yasal Football Manager 27 kopyanıza ve BepInEx 6'ya ihtiyacınız vardır. Sports Interactive'in oyun güncellemeleri, biz uyumlu bir sürüm yayımlayana kadar modları geçici olarak bozabilir.</p>"],
-      ["8. Garanti verilmemesi", "<p>Modlar \"olduğu gibi\" sunulur. Kararlı kalmaları için çalışırız ancak hatasız olduklarını ya da her oyun sürümüyle veya diğer modlarla uyumlu olduklarını garanti edemeyiz. Kayıt dosyalarınızın yedeğini alın. Yasaların izin verdiği ölçüde, modların kullanımından kaynaklanan kayıp oyun kayıtlarından, veri kaybından veya dolaylı zararlardan sorumlu değiliz. Bu şartlardaki hiçbir hüküm, tüketici koruma mevzuatı kapsamında sahip olduğunuz ve hariç tutulamayan haklarınızı sınırlamaz.</p>"],
-      ["9. Bağlantı yoktur", "<p>Laur's Mods bağımsız bir projedir. SEGA veya Sports Interactive ile bağlantılı değildir. Football Manager, ilgili sahiplerinin ticari markasıdır.</p>"],
-      ["10. Bu şartlardaki değişiklikler", "<p>Bu şartları güncelleyebiliriz. Bu sayfanın üstündeki tarih en son sürümü gösterir. Bir değişiklikten sonra üyeliğinizi sürdürmeniz, güncellenmiş şartları kabul ettiğiniz anlamına gelir.</p>"],
-      ["11. İletişim", "<p>E-posta: <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"]
+      [
+        "",
+        "<p>Bu şartlar Laur's Mods üyeliği ve onunla indirdiğiniz modlar için geçerlidir. Laur's Mods, İspanya'da yerleşik bir birey tarafından işletilmektedir (\"biz\"). Üyelik satın alarak veya modları kullanarak bu şartları kabul etmiş olursunuz.</p>"
+      ],
+      [
+        "1. Neler elde edersiniz",
+        "<p>Aylık üyelik, PC'de BepInEx 6 üzerinde çalışan Football Manager 27 pluginleri olan Better AI, First XI, Save My Time, Super Vacation ve Laur Mods Localizations'ın en güncel sürümlerine erişim sağlar. Modların kapsamı ve özellikleri geliştirildikçe değişebilir.</p>"
+      ],
+      [
+        "2. Nereden satın alırsınız",
+        "<p>Üyelikler Patreon ve Polar üzerinden satılır. Polar'da, Polar kayıtlı satıcı (merchant of record) olarak hareket eder: ödemenizi işler, satış vergisi ve KDV'yi yönetir ve makbuz düzenler. Patreon'da ödemenizi Patreon kendi şartları uyarınca işler. Satın aldığınız platformun şartları da ödeme için geçerlidir.</p>"
+      ],
+      [
+        "3. Fiyat ve faturalandırma",
+        "<p>Üyelik ayda $10'dır (Polar'daki Koreli alıcılar için ayda ₩14,900); platformun uyguladığı vergiler buna eklenir. Siz iptal edene kadar her ay otomatik olarak yenilenir. Fiyat değişikliklerini önceden duyururuz; bunlar bir sonraki faturalandırma döneminizden itibaren geçerli olur.</p>"
+      ],
+      [
+        "4. İptal",
+        "<p>Patreon veya Polar hesabınızdan istediğiniz zaman iptal edebilirsiniz. İptalden sonra, ödemesini yaptığınız dönemin sonuna kadar erişiminiz devam eder. İadeler <a href=\"refunds.html\">iade politikamız</a> kapsamındadır.</p>"
+      ],
+      [
+        "5. Lisans",
+        "<p>Üyeliğiniz etkin olduğu sürece modları indirebilir ve kendi bilgisayarlarınızda, tek oyunculu kariyerler ve FM'nin çevrimiçi çok oyunculu kariyerleri dahil kendi Football Manager 27 oyunlarınız için kullanabilirsiniz. Modları yeniden satamaz, dağıtamaz, yeniden yükleyemez veya güncelleme kontrollerini atlayamazsınız. İndirdiğiniz kopyalar, aşağıda açıklanan kendi güncelleme kurallarına tabi olmaya devam eder.</p>"
+      ],
+      [
+        "6. Güncellemeler ve çevrimiçi kontroller",
+        "<p>Modlar düzenli olarak güncellenir. Şimdilik eski bir sürüm, daha yeni bir sürüm yayımlandıktan sonra 5 gün boyunca çalışmaya devam eder ve her modun güncellemeleri kontrol etmek için en az 5 günde bir çevrimiçi olması gerekir. Güncelleme zamanı geldiğinde modun etiketi kırmızıya döner ve yeni sürümü indirmeniz gerekir. Bu kurallar proje geliştikçe değişebilir.</p>"
+      ],
+      [
+        "7. Gereksinimler",
+        "<p>PC için kendi yasal Football Manager 27 kopyanıza ve BepInEx 6'ya ihtiyacınız vardır. Sports Interactive'in oyun güncellemeleri, biz uyumlu bir sürüm yayımlayana kadar modları geçici olarak bozabilir.</p>"
+      ],
+      [
+        "8. Garanti verilmemesi",
+        "<p>Modlar \"olduğu gibi\" sunulur. Kararlı kalmaları için çalışırız ancak hatasız olduklarını ya da her oyun sürümüyle veya diğer modlarla uyumlu olduklarını garanti edemeyiz. Kayıt dosyalarınızın yedeğini alın. Yasaların izin verdiği ölçüde, modların kullanımından kaynaklanan kayıp oyun kayıtlarından, veri kaybından veya dolaylı zararlardan sorumlu değiliz. Bu şartlardaki hiçbir hüküm, tüketici koruma mevzuatı kapsamında sahip olduğunuz ve hariç tutulamayan haklarınızı sınırlamaz.</p>"
+      ],
+      [
+        "9. Bağlantı yoktur",
+        "<p>Laur's Mods bağımsız bir projedir. SEGA veya Sports Interactive ile bağlantılı değildir. Football Manager, ilgili sahiplerinin ticari markasıdır.</p>"
+      ],
+      [
+        "10. Bu şartlardaki değişiklikler",
+        "<p>Bu şartları güncelleyebiliriz. Bu sayfanın üstündeki tarih en son sürümü gösterir. Bir değişiklikten sonra üyeliğinizi sürdürmeniz, güncellenmiş şartları kabul ettiğiniz anlamına gelir.</p>"
+      ],
+      [
+        "11. İletişim",
+        "<p>E-posta: <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"
+      ]
     ]
   },
   "refunds": {
     "title": "İade politikası",
     "body": [
-      ["", "<p>Üyeliğinizden memnun kalmanızı istiyoruz. Bu politika, iptallerin ve iadelerin nasıl işlediğini açıklar.</p>"],
-      ["İstediğiniz zaman iptal edin", "<p>Üyeliğinizi Patreon veya Polar hesabınızdan istediğiniz zaman iptal edebilirsiniz. Başka ödeme alınmaz ve ödemesini yaptığınız ayın sonuna kadar erişiminiz devam eder.</p>"],
-      ["İadeler", "<p>Modlar sizin için çalışmıyorsa, örneğin Football Manager 27 kopyanızda çalışmıyor ve biz de bunu çözemiyorsak, ödemeden sonraki 14 gün içinde bize e-posta gönderin; o ödemeyi iade edelim. Mükerrer veya yanlışlıkla yapılan tahsilatları da iade ederiz. Modlar anında erişilebilen dijital indirmeler olduğundan, sorunsuz kullandığınız bir dönemi normalde iade etmeyiz, ancak her talebi ayrı ayrı değerlendiririz.</p>"],
-      ["İadeler nasıl işlenir", "<ul>\n<li><strong>Polar satın alımları:</strong> Polar kayıtlı satıcıdır (merchant of record); ödemeleri, vergiyi ve iadeleri o yönetir. Bizimle veya Polar desteğiyle iletişime geçin; onaylanan iadeler Polar aracılığıyla özgün ödeme yönteminize geri gönderilir.</li>\n<li><strong>Patreon satın alımları:</strong> iadeler, Patreon'un politikaları uyarınca Patreon üzerinden yürütülür. Bizimle iletişime geçin, size yardımcı olalım.</li>\n</ul>\n<p>Tüketici olarak sahip olduğunuz yasal haklar bu politikadan etkilenmez.</p>"],
-      ["İletişim", "<p>Satın alırken kullandığınız e-posta adresini ve ödeme tarihini belirterek <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a> adresine e-posta gönderin.</p>"]
+      [
+        "",
+        "<p>Üyeliğinizden memnun kalmanızı istiyoruz. Bu politika, iptallerin ve iadelerin nasıl işlediğini açıklar.</p>"
+      ],
+      [
+        "İstediğiniz zaman iptal edin",
+        "<p>Üyeliğinizi Patreon veya Polar hesabınızdan istediğiniz zaman iptal edebilirsiniz. Başka ödeme alınmaz ve ödemesini yaptığınız ayın sonuna kadar erişiminiz devam eder.</p>"
+      ],
+      [
+        "İadeler",
+        "<p>Modlar sizin için çalışmıyorsa, örneğin Football Manager 27 kopyanızda çalışmıyor ve biz de bunu çözemiyorsak, ödemeden sonraki 14 gün içinde bize e-posta gönderin; o ödemeyi iade edelim. Mükerrer veya yanlışlıkla yapılan tahsilatları da iade ederiz. Modlar anında erişilebilen dijital indirmeler olduğundan, sorunsuz kullandığınız bir dönemi normalde iade etmeyiz, ancak her talebi ayrı ayrı değerlendiririz.</p>"
+      ],
+      [
+        "İadeler nasıl işlenir",
+        "<ul>\n<li><strong>Polar satın alımları:</strong> Polar kayıtlı satıcıdır (merchant of record); ödemeleri, vergiyi ve iadeleri o yönetir. Bizimle veya Polar desteğiyle iletişime geçin; onaylanan iadeler Polar aracılığıyla özgün ödeme yönteminize geri gönderilir.</li>\n<li><strong>Patreon satın alımları:</strong> iadeler, Patreon'un politikaları uyarınca Patreon üzerinden yürütülür. Bizimle iletişime geçin, size yardımcı olalım.</li>\n</ul>\n<p>Tüketici olarak sahip olduğunuz yasal haklar bu politikadan etkilenmez.</p>"
+      ],
+      [
+        "İletişim",
+        "<p>Satın alırken kullandığınız e-posta adresini ve ödeme tarihini belirterek <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a> adresine e-posta gönderin.</p>"
+      ]
     ]
   },
   "privacy": {
     "title": "Gizlilik politikası",
     "body": [
-      ["", "<p>Laur's Mods, İspanya'da yerleşik bir birey tarafından işletilmektedir. Bu politika, bu web sitesini kullandığınızda, üyelik satın aldığınızda veya modları çalıştırdığınızda hangi verilerin söz konusu olduğunu açıklar.</p>"],
-      ["Modlar", "<p>Modlar kişisel veri toplamaz. Güncellemeleri kontrol etmek için yalnızca anonim, herkese açık bir sürüm manifestosunu HTTPS üzerinden indirirler. Hesap bilgilerinizi, oyun verilerinizi, kayıt dosyalarınızı veya sizin ya da bilgisayarınızın herhangi bir tanımlayıcısını göndermezler. Her web isteğinde olduğu gibi bu indirme de manifestoyu barındıran sunucuya ulaşır; sunucu, olağan günlüklerinde IP adresinizi görebilir. Bunu sizi tanımlamak için kullanmıyoruz. Ayarlar yalnızca kendi bilgisayarınızdaki yapılandırma dosyalarında saklanır.</p>"],
-      ["Satın alımlar", "<p>Ödemeleri Patreon veya Polar yönetir. Ödemenizi işlemek için gereken bilgileri (adınız, e-posta adresiniz, ülkeniz ve ödeme bilgileriniz gibi) kendi gizlilik politikaları uyarınca toplarlar. Polar satın alımlarında kayıtlı satıcı Polar'dır. Kart bilgilerinizi almayız ve saklamayız. Platformların satıcılara sağladığı bilgileri, örneğin adınızı veya kullanıcı adınızı, e-posta adresinizi ve üyelik durumunuzu görebiliriz ve bunları yalnızca üyeliğinizi sağlamak ve destek vermek için kullanırız.</p>"],
-      ["Bu web sitesi", "<p>Bu web sitesi çerez, analiz aracı veya izleyici kullanmaz; üçüncü taraf betikleri veya yazı tipleri yüklemez. GitHub Pages üzerinde barındırılır; GitHub, gizlilik bildiriminde açıklandığı üzere güvenlik amacıyla IP adresleri gibi teknik verileri günlüğe kaydedebilir. Dil seçiminiz yalnızca tarayıcınızın yerel depolama alanında tutulur.</p>"],
-      ["E-posta", "<p>Bize e-posta gönderirseniz, mesajınızı ve e-posta adresinizi yalnızca yanıt vermek ve görüşmenin kaydını tutmak için kullanırız.</p>"],
-      ["Haklarınız", "<p>GDPR kapsamında, hakkınızda tuttuğumuz kişisel verilere erişmeyi, bunları düzeltmeyi veya silmeyi talep edebilir ya da kullanımına itiraz edebilirsiniz. Bize e-posta gönderin; bir ay içinde yanıt vereceğiz. Ayrıca İspanya veri koruma otoritesine (AEPD) şikâyette de bulunabilirsiniz.</p>"],
-      ["Değişiklikler", "<p>Bu politikayı güncelleyebiliriz; en üstteki tarih en son sürümü gösterir.</p>"],
-      ["İletişim", "<p>E-posta: <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"]
+      [
+        "",
+        "<p>Laur's Mods, İspanya'da yerleşik bir birey tarafından işletilmektedir. Bu politika, bu web sitesini kullandığınızda, üyelik satın aldığınızda veya modları çalıştırdığınızda hangi verilerin söz konusu olduğunu açıklar.</p>"
+      ],
+      [
+        "Modlar",
+        "<p>Modlar kişisel veri toplamaz. Güncellemeleri kontrol etmek için yalnızca anonim, herkese açık bir sürüm manifestosunu HTTPS üzerinden indirirler. Hesap bilgilerinizi, oyun verilerinizi, kayıt dosyalarınızı veya sizin ya da bilgisayarınızın herhangi bir tanımlayıcısını göndermezler. Her web isteğinde olduğu gibi bu indirme de manifestoyu barındıran sunucuya ulaşır; sunucu, olağan günlüklerinde IP adresinizi görebilir. Bunu sizi tanımlamak için kullanmıyoruz. Ayarlar yalnızca kendi bilgisayarınızdaki yapılandırma dosyalarında saklanır.</p>"
+      ],
+      [
+        "Satın alımlar",
+        "<p>Ödemeleri Patreon veya Polar yönetir. Ödemenizi işlemek için gereken bilgileri (adınız, e-posta adresiniz, ülkeniz ve ödeme bilgileriniz gibi) kendi gizlilik politikaları uyarınca toplarlar. Polar satın alımlarında kayıtlı satıcı Polar'dır. Kart bilgilerinizi almayız ve saklamayız. Platformların satıcılara sağladığı bilgileri, örneğin adınızı veya kullanıcı adınızı, e-posta adresinizi ve üyelik durumunuzu görebiliriz ve bunları yalnızca üyeliğinizi sağlamak ve destek vermek için kullanırız.</p>"
+      ],
+      [
+        "Bu web sitesi",
+        "<p>Bu web sitesi çerez, analiz aracı veya izleyici kullanmaz; üçüncü taraf betikleri veya yazı tipleri yüklemez. GitHub Pages üzerinde barındırılır; GitHub, gizlilik bildiriminde açıklandığı üzere güvenlik amacıyla IP adresleri gibi teknik verileri günlüğe kaydedebilir. Dil seçiminiz yalnızca tarayıcınızın yerel depolama alanında tutulur.</p>"
+      ],
+      [
+        "E-posta",
+        "<p>Bize e-posta gönderirseniz, mesajınızı ve e-posta adresinizi yalnızca yanıt vermek ve görüşmenin kaydını tutmak için kullanırız.</p>"
+      ],
+      [
+        "Haklarınız",
+        "<p>GDPR kapsamında, hakkınızda tuttuğumuz kişisel verilere erişmeyi, bunları düzeltmeyi veya silmeyi talep edebilir ya da kullanımına itiraz edebilirsiniz. Bize e-posta gönderin; bir ay içinde yanıt vereceğiz. Ayrıca İspanya veri koruma otoritesine (AEPD) şikâyette de bulunabilirsiniz.</p>"
+      ],
+      [
+        "Değişiklikler",
+        "<p>Bu politikayı güncelleyebiliriz; en üstteki tarih en son sürümü gösterir.</p>"
+      ],
+      [
+        "İletişim",
+        "<p>E-posta: <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"
+      ]
     ]
   }
 }
