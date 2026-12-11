@@ -1,0 +1,93 @@
+:root {
+  --bg: #0f1418;
+  --panel: #182028;
+  --panel-2: #1e2933;
+  --text: #e6edf3;
+  --muted: #9fb0bf;
+  --accent: #2fd27a;
+  --accent-2: #19a35b;
+  --border: #2a3744;
+  --link: #6cc4ff;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+a { color: var(--link); }
+a:hover { color: #9fd8ff; }
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+header.site {
+  border-bottom: 1px solid var(--border);
+  background: #0b0f12;
+}
+header.site .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px; padding-top: 14px; padding-bottom: 14px;
+}
+.brand { font-weight: 700; font-size: 1.15rem; color: var(--text); text-decoration: none; }
+.brand span { color: var(--accent); }
+nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 0.95rem; }
+nav a:first-child { margin-left: 0; }
+nav a:hover { color: var(--text); }
+
+.hero { padding: 56px 0 40px; }
+.hero h1 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); line-height: 1.2; margin: 0 0 14px; }
+.hero p.lead { color: var(--muted); font-size: 1.15rem; max-width: 720px; margin: 0 0 26px; }
+
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn {
+  display: inline-block; padding: 12px 22px; border-radius: 8px;
+  font-weight: 600; text-decoration: none; border: 1px solid var(--border);
+}
+.btn.primary { background: var(--accent); color: #06140c; border-color: var(--accent); }
+.btn.primary:hover { background: var(--accent-2); color: #fff; }
+.btn.secondary { background: var(--panel-2); color: var(--text); }
+.btn.secondary:hover { background: var(--border); color: var(--text); }
+.btn small { display: block; font-weight: 400; font-size: 0.8rem; opacity: 0.85; }
+
+section { padding: 30px 0; }
+section h2 { font-size: 1.6rem; margin: 0 0 16px; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; }
+.card {
+  background: var(--panel); border: 1px solid var(--border);
+  border-radius: 10px; padding: 20px 22px;
+}
+.card h3 { margin: 0 0 8px; font-size: 1.2rem; color: var(--accent); }
+.card p { margin: 0 0 10px; }
+.card ul { margin: 0; padding-left: 20px; }
+.card li { margin-bottom: 4px; }
+
+.price { font-size: 2.4rem; font-weight: 700; margin: 0; }
+.price span { font-size: 1rem; font-weight: 400; color: var(--muted); }
+.muted { color: var(--muted); }
+
+.legal { padding: 40px 0; max-width: 760px; }
+.legal h1 { font-size: 2rem; margin: 0 0 6px; }
+.legal h2 { font-size: 1.25rem; margin: 28px 0 8px; }
+.legal .updated { color: var(--muted); margin: 0 0 24px; }
+
+footer.site {
+  border-top: 1px solid var(--border); margin-top: 30px; padding: 26px 0 40px;
+  color: var(--muted); font-size: 0.92rem;
+}
+footer.site a { color: var(--muted); }
+footer.site a:hover { color: var(--text); }
+footer.site p { margin: 4px 0; }
+
+@media (max-width: 560px) {
+  nav a { margin-left: 12px; }
+  .btn { width: 100%; text-align: center; }
+}
