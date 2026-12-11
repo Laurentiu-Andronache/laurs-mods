@@ -104,7 +104,7 @@ def footer(code):
     return f"""<footer class="site">
   <div class="wrap">
     <p><a href="terms.html">{esc(c["footer_terms"])}</a> · <a href="refunds.html">{esc(c["footer_refunds"])}</a> · <a href="privacy.html">{esc(c["footer_privacy"])}</a> · <a href="mailto:{EMAIL}">{esc(c["footer_contact"])}</a></p>
-    <p>© 2026 Laur's Mods. {DISCLAIMER}</p>
+    <p>© 2026 Laur's Mods. {esc(c["disclaimer"])}</p>
   </div>
 </footer>
 </body>
