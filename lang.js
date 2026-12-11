@@ -55,3 +55,20 @@
     if (a) save(a.getAttribute("data-lang"));
   });
 })();
+
+// Support email: stored reversed and base64-encoded so harvesters don't see it.
+(function () {
+  function fill() {
+    var links = document.querySelectorAll("a.eml[data-e]");
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i];
+      try {
+        var addr = atob(a.getAttribute("data-e")).split("").reverse().join("");
+        a.href = "mailto:" + addr;
+        if (a.getAttribute("data-show")) a.textContent = addr;
+      } catch (e) {}
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fill);
+  else fill();
+})();

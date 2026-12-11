@@ -4,15 +4,18 @@ Run from anywhere:  python tools/build.py
 English goes to the site root, every other language to <code>/.
 Commit the generated HTML; GitHub Pages serves it as is.
 """
+import base64
 import html
 import json
+import re
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE_URL = "https://laurentiu-andronache.github.io/laurs-mods/"
 PATREON = "https://www.patreon.com/LaurMods"
 POLAR = "https://buy.polar.sh/polar_cl_rU31DsLG0XD5K8KkWP06vA6AJAah1IXu6US501orlyj"
-EMAIL = "@@EMAIL@@"
+EMAIL_B64 = "bW9jLmxpYW1nQGVoY2Fub3JkbmEudWl0bmVydWFs"  # support address, reversed + base64 so the repo source has no plain address
+EMAIL = base64.b64decode(EMAIL_B64).decode()[::-1]
 DISCLAIMER = "Not affiliated with SEGA or Sports Interactive."
 
 # Code, native name, flag file (flags/<file>.svg). Order matches the mods' selector.
@@ -225,14 +228,30 @@ def check(en, other, path=""):
             check(a, b, f"{path}{i}.")
 
 
+def hide_email(html, label):
+    """Keep the support address out of the HTML: lang.js rebuilds it in the browser."""
+    import base64
+    enc = base64.b64encode(EMAIL[::-1].encode()).decode()
+    def repl(m):
+        shown = m.group(1) == EMAIL
+        text = esc(label) if shown else m.group(1)
+        show = ' data-show="1"' if shown else ""
+        return f'<a class="eml" href="#contact" data-e="{enc}"{show}>{text}</a>'
+    html = re.sub(r'<a href="mailto:' + re.escape(EMAIL) + r'">([^<]*)</a>', repl, html)
+    if EMAIL in html or EMAIL.split("@")[0] + "@" in html:
+        raise SystemExit("email address left in page")
+    return html
+
+
 if __name__ == "__main__":
     en = json.loads((ROOT / "i18n" / "en.json").read_text(encoding="utf-8"))
     for code, _, _ in LANGS:
-        T = json.loads((ROOT / "i18n" / f"{code}.json").read_text(encoding="utf-8"))
+        T = json.loads((ROOT / "i18n" / f"{code}.json").read_text(encoding="utf-8").replace("@@EMAIL@@", EMAIL))
         check(en, T, f"{code}:")
         out = ROOT if code == "en" else ROOT / code
         out.mkdir(exist_ok=True)
         for page in PAGES:
             text = index_page(code) if page == "index.html" else legal_page(code, page)
+            text = hide_email(text, T["common"]["footer_contact"])
             (out / page).write_text(text, encoding="utf-8", newline="\n")
         print("built", code)
