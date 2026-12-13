@@ -14,6 +14,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE_URL = "https://laurentiu-andronache.github.io/laurs-mods/"
 PATREON = "https://www.patreon.com/LaurMods"
 POLAR = "https://buy.polar.sh/polar_cl_rU31DsLG0XD5K8KkWP06vA6AJAah1IXu6US501orlyj"
+DISCORD = "https://discord.gg/cGh8Tpk8Xj"  # permanent invite; lands in #start-here (free channels; member channels need a role)
 EMAIL_B64 = "bW9jLmxpYW1nQGVoY2Fub3JkbmEudWl0bmVydWFs"  # support address, reversed + base64 so the repo source has no plain address
 EMAIL = base64.b64decode(EMAIL_B64).decode()[::-1]
 VIDEO_ID = "uZjoiTYCtG0"  # presentation video of all the mods
@@ -186,7 +187,7 @@ def skin_guide():
 
 def index_page(code):
     t, c = T["index"], T["common"]
-    links = [("#mods", c["nav_mods"]), ("#pricing", c["nav_pricing"]), ("#skins", T["skins"]["nav"]), ("#updates", c["nav_updates"]), ("#support", c["nav_support"])]
+    links = [("#mods", c["nav_mods"]), ("#pricing", c["nav_pricing"]), ("#skins", T["skins"]["nav"]), ("#updates", c["nav_updates"]), ("#support", c["nav_support"]), (DISCORD, "Discord")]
     def card(name, intro, body):
         """A mod card that shows its name and intro and expands to the full feature list on click."""
         return (f'<details class="card mod"><summary><h3>{name}</h3><p>{intro}</p>'
