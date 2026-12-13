@@ -403,5 +403,41 @@
         "<p>Écrivez à <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"
       ]
     ]
+  },
+  "skins": {
+    "nav": "Skins",
+    "title": "Compatibilité des skins FM27",
+    "default": "Je recommande toujours le skin par défaut de FM27. Il est superbe, Super Vacation tourne plus vite avec lui et je n’ai rencontré aucun bug lié au skin.",
+    "scope": "La prise en charge couvre les versions et les dispositions ci-dessous. D’autres variantes peuvent se comporter différemment.",
+    "columns": [
+      "Skin",
+      "Compatibilité",
+      "Configuration et problèmes connus"
+    ],
+    "states": [
+      "Pris en charge",
+      "Prise en charge limitée",
+      "Non pris en charge"
+    ],
+    "notes": {
+      "jonukas": "Utilisez Dark Paper. Si les libellés de la barre d’outils disparaissent après un changement de skin, redémarrez FM.",
+      "golden-boy": "Choisissez Gold. Club Colours n’est pas pris en charge.",
+      "fmu": "Utilisez le pack Manual couvrant tous les écrans, en English/Classic. Laissez l’association d’images facultative désactivée.",
+      "priisek": "Choisissez Top Bar. Sidebar n’est pas pris en charge.",
+      "kuvaaia": "Utilisez Standard avec le tableau des scores à trois lettres. Laissez désactivée la modification facultative de l’exécutable du jeu.",
+      "fm27-light": "Utilisez Super Vacation 2.3.5 ou une version ultérieure. Pour améliorer le contraste des notes de First XI, essayez Préférences → Détaillé → Affichage → Couleurs personnalisées → Préréglage 1. Certaines notes élevées peuvent rester blanches.",
+      "kojuro": "Ouvrez Super Vacation avec Alt+V ou son bouton dans la barre d’outils. Le palmier ouvre la fenêtre de vacances de FM.",
+      "calmdark": "Choisissez Lite pour afficher les valeurs exactes de niveau de First XI. Full les masque même dans Vue d’ensemble. En mode Full, sélectionnez FM Table sur l’écran Effectif pour les contrats de Super Vacation. Calm List affiche l’action, mais peut empêcher le mod de rouvrir le profil du joueur sélectionné.",
+      "hardcore-light": "FM rejette 11 des 12 bundles, dont ceux de préchargement de l’interface principale, de disposition et de définition des tableaux.",
+      "ctrl": "FM rejette 13 des 18 bundles, dont ceux de préchargement de l’interface générale et de l’interface de jeu. Companion 0.2.2 utilise les mêmes fichiers que le téléchargement manuel.",
+      "hardcore": "FM rejette 12 des 13 bundles, dont la scène de démarrage, l’interface de jeu et les tableaux.",
+      "heffem": "FM rejette les 12 bundles d’interface dans les deux versions. La barre latérale peut s’afficher même si le reste du skin ne se charge pas."
+    },
+    "creators": "Pour les créateurs de skins",
+    "guidance": [
+      "Pour les quatre skins non pris en charge, FM signale des erreurs de somme de contrôle. Comparez les bundles de remplacement au catalogue de ressources de cette version précise du jeu. Quittez complètement FM, relancez-le et recherchez les erreurs de CRC ou de somme de contrôle dans le fichier Player.log d’Unity.",
+      "Conservez le tableau d’effectif natif de FM et les liens vers les joueurs. Super Vacation doit pouvoir rouvrir le profil du même joueur après une action sur son contrat. Pour First XI, conservez les champs de niveau natifs sur les profils et vérifiez les couleurs des notes sur fond clair et sur fond sombre.",
+      "Je privilégie les skins populaires compatibles avec les contrôles standard de FM. Je ne maintiendrai pas de correctifs propres à chaque skin pour les menus, les identifiants de boutons ou les hooks qui changent à chaque version du skin."
+    ]
   }
 }

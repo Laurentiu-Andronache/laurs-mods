@@ -125,9 +125,68 @@ def bullets(items):
     return '<ul class="feat">' + "".join(f"<li><strong>{esc(a)}:</strong> {esc(b)}</li>" for a, b in items) + "</ul>"
 
 
+# Shared across locales. Each group corresponds to a translated support label.
+SKINS = {
+    "supported": [
+        ("jonukas", "Jonukas Enhanced Experimental", "0.7.x", "https://skin.jonukas.de/"),
+        ("golden-boy", "Golden Boy", "1.0.10", "https://sortitoutsi.net/content/78125/golden-boy-skin-for-fm27-by-bifi93"),
+        ("fmu", "FMU", "2.0.3", "https://sortitoutsi.net/content/78103/fm27-fmu-skin-02-early-access"),
+        ("priisek", "Priisek Retro 27", "v3.1", "https://sortitoutsi.net/content/78063/priisek-retro-27-skin"),
+        ("kuvaaia", "Kuvaaia27", "3.4", "https://sortitoutsi.net/content/78077/kuvaaia27-darktheme"),
+        ("fm27-light", "FM27 Light", "2.0.3 · Power", "https://sortitoutsi.net/content/78147/fm27-light-skin"),
+        ("kojuro", "Kojuro", "1.4.0", "https://sortitoutsi.net/content/78383/kojuro-skin-for-fm27-101"),
+    ],
+    "limited": [
+        ("calmdark", "CalmDark", "0.30.0", "https://sortitoutsi.net/content/78225/calmdark-0271-a-calm-dark-fm27-skin-windows-mac"),
+    ],
+    "unsupported": [
+        ("hardcore-light", "Hardcore Light", "1.6.1", "https://sortitoutsi.net/content/78110/fm27-hardcore-light-mod-10-more-data-more-stats-and-pizza-charts"),
+        ("ctrl", "CTRL 27", "1.2.0", "https://github.com/matt-wadsworth/ctrl-fm/releases/tag/v1.2.0"),
+        ("hardcore", "Hardcore Mod", "1.6.1 · Full Realism", "https://sortitoutsi.net/content/78327/fm27-hardcore-mod-no-potential-attributes-as-words-more-data-pizza-charts-max-realism"),
+        ("heffem", "Heffem", "2.0.6 · 2.0.9", "https://github.com/christophersemard/heffem-mods"),
+    ],
+}
+
+
+def skin_guide():
+    t = T["skins"]
+    log_path = r"%USERPROFILE%\AppData\LocalLow\Sports Interactive\Football Manager 27\Player.log"
+    columns = "".join(f'<th scope="col">{esc(label)}</th>' for label in t["columns"])
+    jumps, groups = [], []
+    for (status, skins), label in zip(SKINS.items(), t["states"], strict=True):
+        jumps.append(f'<a href="#skins-{status}"><b>{len(skins)}</b> {esc(label)}</a>')
+        rows = []
+        for key, name, version, url in skins:
+            rows.append(
+                f'<tr id="skin-{key}"><th scope="row"><a href="{esc(url)}">{esc(name)}</a>'
+                f'<small>{esc(version)}</small></th>'
+                f'<td><span class="badge">{esc(label)}</span></td>'
+                f'<td>{esc(t["notes"][key])}</td></tr>'
+            )
+        groups.append(f'<tbody id="skins-{status}">' + "\n".join(rows) + '</tbody>')
+    return f"""
+  <section id="skins" aria-labelledby="skins-title">
+    <h2 id="skins-title">{esc(t["title"])}</h2>
+    <p class="recommendation">{esc(t["default"])}</p>
+    <p class="muted"><strong>FM27 27.2.0+2531741 · Windows Steam · 27154886</strong><br>{esc(t["scope"])}</p>
+    <div class="skin-links">{"".join(jumps)}<a href="#skin-creators">{esc(t["creators"])} ↓</a></div>
+    <table aria-labelledby="skins-title">
+      <thead><tr>{columns}</tr></thead>
+      {"".join(groups)}
+    </table>
+    <div class="card" id="skin-creators">
+      <h3>{esc(t["creators"])}</h3>
+      <p>{esc(t["guidance"][0])}</p>
+      <code>{log_path}</code>
+      {ul(t["guidance"][1:])}
+    </div>
+  </section>
+"""
+
+
 def index_page(code):
     t, c = T["index"], T["common"]
-    links = [("#mods", c["nav_mods"]), ("#pricing", c["nav_pricing"]), ("#updates", c["nav_updates"]), ("#support", c["nav_support"])]
+    links = [("#mods", c["nav_mods"]), ("#pricing", c["nav_pricing"]), ("#skins", T["skins"]["nav"]), ("#updates", c["nav_updates"]), ("#support", c["nav_support"])]
     def card(name, intro, body):
         """A mod card that shows its name and intro and expands to the full feature list on click."""
         return (f'<details class="card mod"><summary><h3>{name}</h3><p>{intro}</p>'
@@ -178,10 +237,12 @@ def index_page(code):
         <h3>{esc(t["requirements_h"])}</h3>
         {ul(t["requirements_items"])}
         <p class="muted">{esc(t["multiplayer_note"])}</p>
+        <a href="#skins">{esc(T["skins"]["title"])} ↓</a>
       </div>
     </div>
   </section>
 
+{skin_guide()}
   <section id="updates">
     <h2>{esc(t["updates_h"])}</h2>
     <div class="card">

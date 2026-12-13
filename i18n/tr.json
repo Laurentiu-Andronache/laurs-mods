@@ -403,5 +403,41 @@
         "<p>E-posta: <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"
       ]
     ]
+  },
+  "skins": {
+    "nav": "Temalar",
+    "title": "FM27 tema uyumluluğu",
+    "default": "FM27’nin varsayılan temasını hâlâ öneriyorum. Harika görünüyor, Super Vacation bu temayla daha hızlı çalışıyor ve temadan kaynaklanan hiçbir hatayla karşılaşmadım.",
+    "scope": "Destek, aşağıda listelenen sürüm ve düzenleri kapsar. Diğer seçenekler farklı davranabilir.",
+    "columns": [
+      "Tema",
+      "Destek",
+      "Kurulum ve bilinen sorunlar"
+    ],
+    "states": [
+      "Destekleniyor",
+      "Sınırlı destek",
+      "Desteklenmiyor"
+    ],
+    "notes": {
+      "jonukas": "Dark Paper kullanın. Tema değiştirdikten sonra araç çubuğundaki etiketler kaybolursa FM’yi yeniden başlatın.",
+      "golden-boy": "Gold seçin. Club Colours desteklenmiyor.",
+      "fmu": "English/Classic seçeneğiyle tüm ekranları kapsayan Manual paketini kullanın. İsteğe bağlı görsel bağlama özelliğini kapalı bırakın.",
+      "priisek": "Top Bar seçin. Sidebar desteklenmiyor.",
+      "kuvaaia": "Üç harfli skor tabelasıyla Standard seçeneğini kullanın. Oyunun çalıştırılabilir dosyasındaki isteğe bağlı değişikliği devre dışı bırakın.",
+      "fm27-light": "Super Vacation 2.3.5 veya daha yeni bir sürüm kullanın. First XI puanlarının kontrastını artırmak için Tercihler → Ayrıntılı → Görüntü → Özel Renkler → Ön Ayar 1 yolunu deneyin. Bazı yüksek puanlar hâlâ beyaz görünebilir.",
+      "kojuro": "Super Vacation’ı Alt+V ile veya araç çubuğundaki düğmesiyle açın. Palmiye simgesi FM’nin kendi tatil penceresini açar.",
+      "calmdark": "First XI yetenek puanlarını tam olarak görmek için Lite seçin. Full, bu puanları Genel Bakış’ta bile gizler. Full düzeninde Super Vacation ile sözleşme işlemleri yapmak için Kadro ekranında FM Table’ı seçin. Calm List işlemi gösterir, ancak modun seçili oyuncunun profilini yeniden açmasını engelleyebilir.",
+      "hardcore-light": "FM, ana arayüzün ön yükleme paketleri, düzenler ve tablo tanımları dahil 12 paketin 11’ini reddediyor.",
+      "ctrl": "FM, genel arayüz ve oyun arayüzünün ön yükleme paketleri dahil 18 paketin 13’ünü reddediyor. Companion 0.2.2, manuel indirmeyle aynı dosyaları kullanıyor.",
+      "hardcore": "FM, başlangıç sahnesi, oyun arayüzü ve tablolar dahil 13 paketin 12’sini reddediyor.",
+      "heffem": "FM, her iki sürümde de 12 arayüz paketinin tamamını reddediyor. Temanın geri kalanı yüklenmese bile kenar çubuğu görünebilir."
+    },
+    "creators": "Tema geliştiricileri için",
+    "guidance": [
+      "FM, desteklenmeyen dört tema için sağlama toplamı hataları bildiriyor. Yedek paketleri oyunun tam olarak bu derlemesine ait varlık kataloğuyla karşılaştırın. FM’yi tamamen kapatıp tekrar başlatın ve Unity’nin Player.log dosyasında CRC veya sağlama toplamı hatalarını arayın.",
+      "FM’nin kendi kadro tablosuna ve oyuncu profili bağlantılarına erişimi koruyun. Super Vacation, sözleşme işleminden sonra aynı oyuncunun profilini yeniden açabilmeli. First XI için profillerdeki yerleşik yetenek alanlarını koruyun ve puan renklerini hem açık hem koyu arka planlarda kontrol edin.",
+      "FM’nin standart kontrolleriyle çalışan popüler temalara öncelik veriyorum. Her tema sürümünde değişen menüler, düğme kimlikleri veya hook’lar için ayrı eklenti düzeltmeleri hazırlamayacağım."
+    ]
   }
 }

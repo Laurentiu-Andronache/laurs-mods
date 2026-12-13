@@ -403,5 +403,41 @@
         "<p>Email <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"
       ]
     ]
+  },
+  "skins": {
+    "nav": "Skins",
+    "title": "FM27 skin compatibility",
+    "default": "I still recommend the default FM27 skin. It looks amazing, Super Vacation runs faster with it, and I haven’t encountered any skin-related bugs with it.",
+    "scope": "Support applies to the versions and layouts listed below. Other variants may behave differently.",
+    "columns": [
+      "Skin",
+      "Support",
+      "Setup and known issues"
+    ],
+    "states": [
+      "Supported",
+      "Limited support",
+      "Unsupported"
+    ],
+    "notes": {
+      "jonukas": "Use Dark Paper. If toolbar labels disappear after switching skins, restart FM.",
+      "golden-boy": "Choose Gold. Support excludes Club Colours.",
+      "fmu": "Use the Manual all-screens package in English/Classic. Leave optional picture linking off.",
+      "priisek": "Choose Top Bar. The Sidebar layout is unsupported.",
+      "kuvaaia": "Use Standard with the three-letter scoreboard. Leave the optional game binary modification off.",
+      "fm27-light": "Use Super Vacation 2.3.5 or later. For better First XI rating contrast, try Preferences → Detailed → Display → Custom Colours → Preset 1. Some high ratings may still appear white.",
+      "kojuro": "Open Super Vacation with Alt+V or its toolbar button. The palm tree opens FM’s own vacation window.",
+      "calmdark": "Choose Lite for exact First XI ability ratings. Full hides them even in Overview. In Full, select FM Table on the Squad screen for Super Vacation contracts. Calm List shows the action but can prevent the mod from reopening the selected player.",
+      "hardcore-light": "FM rejects 11 of 12 bundles, including the main interface preloads, layouts and table definitions.",
+      "ctrl": "FM rejects 13 of 18 bundles, including the global and gameplay interface preloads. Companion 0.2.2 uses the same files as the manual download.",
+      "hardcore": "FM rejects 12 of 13 bundles, including the startup scene, gameplay interface and tables.",
+      "heffem": "FM rejects all 12 interface bundles in both versions. The sidebar can still appear even when the rest of the skin fails to load."
+    },
+    "creators": "For skin creators",
+    "guidance": [
+      "FM reports checksum errors for all four unsupported skins. Check the replacement bundles against the asset catalog for this exact game build. Quit FM completely, relaunch it and look for CRC or checksum errors in Unity’s Player.log.",
+      "Keep FM’s native squad table and player links available. Super Vacation needs to reopen the same player after a contract action. For First XI, preserve the native ability fields on profiles and check rating colours against both light and dark backgrounds.",
+      "I prioritise popular skins that work with FM’s standard controls. I won’t maintain separate plugin fixes for menus, button IDs or hooks that change with every skin release."
+    ]
   }
 }

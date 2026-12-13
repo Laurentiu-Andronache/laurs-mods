@@ -20,3 +20,13 @@ When `i18n/changed-en.json` exists, translate only that file into `i18n/changed-
 - "Automatic work permits" must match Better AI's own label: Grep `msgid "Automatic work permits"` in `translations\<code>\better-ai.po` and use its msgstr (adapted to the sentence).
 - Other mod terms (meta score, team selection, squad depth, mentoring, In-Game Editor, Instant Result, board requests, youth intake, Player Database, Staff Database) should match the mods' own wording: Grep the relevant `translations\<code>\*.po` for the English phrase and reuse its msgstr.
 - Tone: short, punchy product-page bullets.
+
+## Skin compatibility
+
+Edit `SKINS` in `tools/build.py` for names, versions, links and support groups.
+Keep each skin's key stable when moving it to a different group. The key identifies
+both the shared link (for example `#skin-calmdark`) and its translated note under
+`skins.notes`. Keep the three `skins.states` entries in supported, limited,
+unsupported order. Group counts come from the catalog.
+
+Run `python tools/build.py` and commit the regenerated pages with the sources.

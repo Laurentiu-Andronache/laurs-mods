@@ -403,5 +403,41 @@
         "<p>Scrie-ne la <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"
       ]
     ]
+  },
+  "skins": {
+    "nav": "Skinuri",
+    "title": "Compatibilitatea skinurilor în FM27",
+    "default": "Recomand în continuare skinul implicit din FM27. Arată excelent, Super Vacation rulează mai repede cu el și nu am întâlnit erori legate de skin.",
+    "scope": "Suportul acoperă versiunile și aranjamentele de mai jos. Alte variante se pot comporta diferit.",
+    "columns": [
+      "Skin",
+      "Suport",
+      "Configurare și probleme cunoscute"
+    ],
+    "states": [
+      "Compatibil",
+      "Suport limitat",
+      "Incompatibil"
+    ],
+    "notes": {
+      "jonukas": "Folosește Dark Paper. Dacă dispar etichetele din bara de instrumente după schimbarea skinului, repornește FM.",
+      "golden-boy": "Alege Gold. Club Colours nu beneficiază de suport.",
+      "fmu": "Folosește pachetul Manual pentru toate ecranele, în English/Classic. Lasă dezactivată opțiunea de asociere a imaginilor.",
+      "priisek": "Alege Top Bar. Sidebar nu beneficiază de suport.",
+      "kuvaaia": "Folosește Standard cu tabela de scor cu abrevieri de trei litere. Lasă dezactivată modificarea opțională a executabilului jocului.",
+      "fm27-light": "Folosește Super Vacation 2.3.5 sau o versiune mai nouă. Pentru ca valorile din First XI să se distingă mai bine, încearcă Preferințe → Detaliat → Afișare → Culori personalizate → Presetarea 1. Unele valori ridicate pot apărea în continuare cu alb.",
+      "kojuro": "Deschide Super Vacation cu Alt+V sau de la butonul său din bara de instrumente. Palmierul deschide fereastra de vacanță a jocului.",
+      "calmdark": "Alege Lite pentru a vedea valorile exacte de abilitate din First XI. Full le ascunde chiar și în Prezentare generală. În Full, selectează FM Table în ecranul Lot pentru contractele gestionate prin Super Vacation. Calm List afișează acțiunea, dar poate împiedica mod-ul să redeschidă profilul jucătorului selectat.",
+      "hardcore-light": "FM respinge 11 din 12 pachete de resurse, inclusiv cele pentru preîncărcarea interfeței principale, aranjamentele și definițiile tabelelor.",
+      "ctrl": "FM respinge 13 din 18 pachete de resurse, inclusiv cele pentru preîncărcarea interfeței globale și a interfeței de joc. Companion 0.2.2 folosește aceleași fișiere ca descărcarea manuală.",
+      "hardcore": "FM respinge 12 din 13 pachete de resurse, inclusiv scena de pornire, interfața de joc și tabelele.",
+      "heffem": "FM respinge toate cele 12 pachete de interfață în ambele versiuni. Bara laterală poate apărea chiar dacă restul skinului nu se încarcă."
+    },
+    "creators": "Pentru creatorii de skinuri",
+    "guidance": [
+      "FM raportează erori de sumă de control pentru cele patru skinuri incompatibile. Compară pachetele de înlocuire cu catalogul de resurse al acestei versiuni exacte a jocului. Închide complet FM, pornește-l din nou și caută erori de CRC sau de sumă de control în fișierul Player.log din Unity.",
+      "Păstrează tabelul nativ al lotului și linkurile către jucători din FM. Super Vacation trebuie să poată redeschide profilul aceluiași jucător după o acțiune asupra contractului. Pentru First XI, păstrează câmpurile native de abilitate din profiluri și verifică lizibilitatea valorilor colorate pe fundaluri deschise și închise.",
+      "Acord prioritate skinurilor populare care funcționează cu comenzile standard din FM. Nu voi întreține remedieri separate ale pluginurilor pentru meniuri, ID-uri de butoane sau hook-uri care se schimbă la fiecare versiune a skinului."
+    ]
   }
 }

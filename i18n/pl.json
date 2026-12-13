@@ -403,5 +403,41 @@
         "<p>Napisz na adres <a href=\"mailto:@@EMAIL@@\">@@EMAIL@@</a>.</p>"
       ]
     ]
+  },
+  "skins": {
+    "nav": "Skórki",
+    "title": "Zgodność skórek z FM27",
+    "default": "Nadal polecam domyślną skórkę FM27. Świetnie wygląda, Super Vacation działa na niej szybciej i nie zdarzyły mi się żadne błędy związane ze skórką.",
+    "scope": "Wsparcie obejmuje wymienione niżej wersje i układy. Inne warianty mogą działać inaczej.",
+    "columns": [
+      "Skórka",
+      "Wsparcie",
+      "Konfiguracja i znane problemy"
+    ],
+    "states": [
+      "Obsługiwana",
+      "Ograniczone wsparcie",
+      "Nieobsługiwana"
+    ],
+    "notes": {
+      "jonukas": "Użyj Dark Paper. Jeśli po zmianie skórki znikną opisy przycisków na pasku narzędzi, uruchom FM ponownie.",
+      "golden-boy": "Wybierz Gold. Club Colours nie jest obsługiwana.",
+      "fmu": "Użyj pakietu Manual dla wszystkich ekranów w ustawieniu English/Classic. Pozostaw opcjonalne powiązywanie obrazów wyłączone.",
+      "priisek": "Wybierz Top Bar. Sidebar nie jest obsługiwany.",
+      "kuvaaia": "Użyj Standard z tablicą wyników z trzyliterowymi skrótami. Nie włączaj opcjonalnej modyfikacji pliku wykonywalnego gry.",
+      "fm27-light": "Użyj Super Vacation 2.3.5 lub nowszej wersji. Aby poprawić kontrast ocen First XI, wypróbuj Ustawienia → Szczegółowe → Wyświetlanie → Kolory niestandardowe → Ustawienie 1. Niektóre wysokie oceny mogą nadal wyświetlać się na biało.",
+      "kojuro": "Otwórz Super Vacation skrótem Alt+V lub jego przyciskiem na pasku narzędzi. Palma otwiera okno urlopu w samym FM.",
+      "calmdark": "Wybierz Lite, aby zobaczyć dokładne wartości umiejętności w First XI. Full ukrywa je nawet w Widoku ogólnym. W Full wybierz FM Table na ekranie Skład, aby obsługiwać kontrakty przez Super Vacation. Calm List pokazuje akcję, ale może uniemożliwić modowi ponowne otwarcie profilu wybranego zawodnika.",
+      "hardcore-light": "FM odrzuca 11 z 12 paczek zasobów, w tym paczki wstępnego ładowania głównego interfejsu oraz paczki układów i definicji tabel.",
+      "ctrl": "FM odrzuca 13 z 18 paczek zasobów, w tym paczki wstępnego ładowania interfejsu globalnego i interfejsu rozgrywki. Companion 0.2.2 używa tych samych plików co wersja do ręcznego pobrania.",
+      "hardcore": "FM odrzuca 12 z 13 paczek zasobów, w tym scenę startową, interfejs rozgrywki i tabele.",
+      "heffem": "W obu wersjach FM odrzuca wszystkie 12 paczek interfejsu. Pasek boczny może się wyświetlić nawet wtedy, gdy reszta skórki się nie wczyta."
+    },
+    "creators": "Dla twórców skórek",
+    "guidance": [
+      "W przypadku czterech nieobsługiwanych skórek FM zgłasza błędy sum kontrolnych. Porównaj paczki zastępcze z katalogiem zasobów dokładnie tej kompilacji gry. Zamknij FM całkowicie, uruchom grę ponownie i sprawdź, czy w pliku Player.log silnika Unity są błędy CRC lub sum kontrolnych.",
+      "Zachowaj dostęp do natywnej tabeli składu FM i linków do profili zawodników. Super Vacation musi móc ponownie otworzyć profil tego samego zawodnika po akcji dotyczącej kontraktu. Na potrzeby First XI zachowaj natywne pola umiejętności w profilach i sprawdź kolory ocen na jasnym i ciemnym tle.",
+      "Pierwszeństwo mają popularne skórki, które działają ze standardowymi elementami sterującymi FM. Nie będę utrzymywać osobnych poprawek wtyczek dla menu, identyfikatorów przycisków ani hooków, które zmieniają się z każdym wydaniem skórki."
+    ]
   }
 }

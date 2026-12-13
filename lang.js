@@ -49,10 +49,23 @@
     return;
   }
 
-  // Remember a manual pick from the selector.
+  // Keep the current guide or section when switching language.
   document.addEventListener("click", function (e) {
     var a = e.target.closest ? e.target.closest("a[data-lang]") : null;
-    if (a) save(a.getAttribute("data-lang"));
+    if (a) {
+      save(a.getAttribute("data-lang"));
+      a.hash = location.hash;
+    }
+    var picker = document.querySelector(".lang[open]");
+    if (picker && !picker.contains(e.target)) picker.open = false;
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var picker = document.querySelector(".lang[open]");
+    if (picker) {
+      picker.open = false;
+      picker.querySelector("summary").focus();
+    }
   });
 })();
 

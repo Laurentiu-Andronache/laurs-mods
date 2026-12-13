@@ -38,8 +38,9 @@ header.site .wrap {
 }
 .brand { font-weight: 700; font-size: 1.15rem; color: var(--text); text-decoration: none; }
 .brand span { color: var(--accent); }
-nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 0.95rem; }
-nav a:first-child { margin-left: 0; }
+nav { display: flex; flex-wrap: wrap; gap: 0 18px; }
+nav a { color: var(--muted); text-decoration: none; padding: 8px 0; font-size: 0.95rem; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 nav a:hover { color: var(--text); }
 
 .hero { padding: 56px 0 40px; }
@@ -60,7 +61,7 @@ nav a:hover { color: var(--text); }
 section { padding: 30px 0; }
 section h2 { font-size: 1.6rem; margin: 0 0 16px; }
 
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 18px; }
 .card {
   background: var(--panel); border: 1px solid var(--border);
   border-radius: 10px; padding: 20px 22px;
@@ -90,7 +91,7 @@ footer.site p { margin: 4px 0; }
 html:lang(zh-Hans) body { font-family: system-ui, "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
 html:lang(ko) body { font-family: system-ui, "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; }
 
-.lang { position: relative; }
+.lang { position: relative; margin-left: auto; }
 .lang summary {
   list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px;
   padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px;
@@ -100,7 +101,7 @@ html:lang(ko) body { font-family: system-ui, "Malgun Gothic", "Apple SD Gothic N
 .lang summary::after { content: "▾"; color: var(--muted); font-size: 0.8rem; }
 .lang img { display: block; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255,255,255,0.15); }
 .lang ul {
-  position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; min-width: 210px;
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; min-width: 210px; max-height: 70vh; overflow-y: auto;
   list-style: none; margin: 0; padding: 6px; background: var(--panel);
   border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.5);
 }
@@ -113,12 +114,12 @@ html:lang(ko) body { font-family: system-ui, "Malgun Gothic", "Apple SD Gothic N
 .legal .prevails { font-size: 0.92rem; color: var(--muted); border-left: 3px solid var(--border); padding-left: 12px; }
 
 @media (max-width: 560px) {
-  nav a { margin-left: 12px; }
+  nav { column-gap: 14px; }
   .btn { width: 100%; text-align: center; }
 }
 
-.stack { display: grid; gap: 18px; }
-.groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 28px; margin-top: 6px; }
+.stack { display: grid; grid-template-columns: minmax(0, 1fr); overflow-wrap: anywhere; gap: 18px; }
+.groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 8px 28px; margin-top: 6px; }
 .card h4 { margin: 10px 0 6px; font-size: 1rem; color: var(--text); text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.85; }
 .card ul.feat li { margin-bottom: 7px; }
 .card ul.feat strong { color: var(--text); }
@@ -138,3 +139,65 @@ details.mod > .body { padding: 0 22px 20px; border-top: 1px solid var(--border);
 details.mod .chev { position: absolute; top: 24px; right: 22px; width: 12px; height: 12px;
   border-right: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(45deg); transition: transform .2s; }
 details.mod[open] .chev { transform: rotate(-135deg); top: 30px; }
+
+@media (max-width: 900px) {
+  header.site nav { order: 1; width: 100%; }
+}
+
+/* Skin guide */
+#skins { font-size: 1rem; overflow-wrap: anywhere; }
+#skins .recommendation {
+  background: #142a24; border-left: 4px solid var(--accent);
+  padding: 15px 20px; border-radius: 0 10px 10px 0; font-size: 1.08rem;
+}
+#skins .muted { font-size: .94rem; }
+#skins .muted strong { color: var(--text); }
+.skin-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 14px; }
+.skin-links a {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+  padding: 8px 12px; text-decoration: none; color: var(--text); font-size: .94rem;
+}
+.skin-links b { margin-right: 4px; color: var(--tone); }
+.skin-links a:hover { background: var(--panel-2); border-color: var(--link); }
+.skin-links a:last-child { color: var(--link); }
+#skins-supported, .skin-links [href="#skins-supported"] { --tone: #62e5a0; --wash: #16392e; }
+#skins-limited, .skin-links [href="#skins-limited"] { --tone: #ffcf75; --wash: #40321e; }
+#skins-unsupported, .skin-links [href="#skins-unsupported"] { --tone: #ffa4a9; --wash: #41262f; }
+#skins table {
+  width: 100%; background: var(--panel); border: 1px solid var(--border);
+  border-spacing: 0; border-radius: 10px; text-align: left; line-height: 1.5;
+}
+#skins th, #skins td { padding: 15px 16px; vertical-align: top; }
+#skins thead th { color: var(--muted); font-size: .92rem; padding-block: 11px; }
+#skins tbody :is(th, td) { border-top: 1px solid var(--border); }
+#skins tbody th { width: 24%; }
+#skins tbody td:first-of-type { width: 21%; }
+#skins tbody a { text-underline-offset: 3px; }
+#skins small { display: block; font-size: .9rem; font-weight: 400; color: var(--muted); margin-top: 3px; }
+#skins .badge {
+  display: inline-block; font-size: .86rem; font-weight: 600; padding: 3px 10px;
+  color: var(--tone); background: var(--wash); border-radius: 12px;
+}
+#skins :is(tbody, tr, .card) { scroll-margin-block-start: 16px; }
+#skins tr:hover, #skins tr:target, #skins tbody:target tr:first-child { background: var(--panel-2); }
+#skin-creators { margin-top: 18px; }
+#skin-creators code {
+  display: block; padding: 10px 12px; margin-bottom: 16px;
+  background: var(--bg); border-radius: 6px; font-size: .9rem; user-select: all;
+}
+#skin-creators li + li { margin-top: 10px; }
+#skin-creators li::marker { color: var(--accent); }
+
+@media (max-width: 760px) {
+  #skins table, #skins tbody { display: block; border: 0; background: transparent; }
+  #skins thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #skins tr {
+    display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between;
+    gap: 10px; margin-bottom: 12px; padding: 16px;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+  }
+  #skins tbody :is(th, td), #skins tbody td:first-of-type { width: auto; padding: 0; border: 0; }
+  #skins tbody th { flex: 1 1 45%; }
+  #skins tbody td:first-of-type { max-width: 50%; text-align: right; }
+  #skins tbody td:last-child { flex-basis: 100%; }
+}
