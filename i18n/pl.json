@@ -27,32 +27,75 @@
     "btn_polar": "Kup przez Polar",
     "btn_polar_small": "Karta, Kakao Pay, Naver Pay, karty koreańskie",
     "mods_h": "Mody",
-    "better_ai_intro": "Sprawia, że AI i rynek transferowy traktują Cię jak każdy inny klub.",
-    "better_ai_items": [
-      [
-        "Bardziej realistyczne oferty z TransferRoom",
-        "sprzedaż zawodników przez TransferRoom wreszcie działa."
-      ],
-      [
-        "Wyceny zawodników w stylu AI",
-        "Twoi zawodnicy są wyceniani tak, jak AI wycenia własnych."
-      ],
-      [
-        "Mniej zawieszonych sprzedaży i wypożyczeń",
-        "transakcje, które akceptujesz, faktycznie dochodzą do skutku."
-      ],
-      [
-        "Automatyczne pozwolenia na pracę",
-        "opcjonalny przełącznik dla każdego klubu, który upraszcza wszystko wokół pozwoleń na pracę, dzięki czemu Twoi nowi zawodnicy znacznie częściej je dostają (FM 27.2)."
-      ],
-      [
-        "Jeden przełącznik na klub",
-        "włączaj i wyłączaj Better AI na pasku tytułu FM."
-      ]
+    "better_ai_intro": "Graj przeciwko lepiej dobranym składom i otrzymuj bardziej realistyczne oferty za swoich piłkarzy. Ustaw rotację i taktykę rywali oraz sposób oceniania występów przez FM.",
+    "better_ai_groups": [
+      {
+        "h": "Dzień meczu · FM 27.2",
+        "items": [
+          [
+            "Lepszy wybór składu przez AI",
+            "Preferuje podstawowych zawodników w dobrej kondycji przy wyborze pierwszego składu i lekkiej rotacji, również w meczach między zespołami SI."
+          ],
+          [
+            "Rotacja AI według kondycji",
+            "Preferuje zawodników w lepszej kondycji i z większą gotowością do gry tylko wtedy, gdy zespół SI zmienia część wyjściowego składu."
+          ],
+          [
+            "Zrównoważone oceny meczowe",
+            "W szczegółowo symulowanych meczach wyżej ocenia obronione strzały, interwencje w obronie i stworzone okazje."
+          ],
+          [
+            "Silniejsza taktyka przeciwko tobie",
+            "W szczegółowo symulowanych meczach dla jednego gracza może zmienić taktykę rywala przy pierwszym gwizdku, jeśli spełnia ona warunki. Dotyczy rozegrania meczu, opcji „Natychmiastowy wynik” i urlopu. Rywale mogą wyżej pressować, podnieść linię obrony lub częściej dryblować."
+          ]
+        ]
+      },
+      {
+        "h": "Ustawienia meczowe",
+        "items": [
+          [
+            "Jeden przełącznik na klub",
+            "włączaj i wyłączaj Better AI na pasku tytułu FM."
+          ],
+          [
+            "Czerwone koło zębate obok Better AI",
+            "Ustawienia są zapisywane dla każdego klubu. Spośród czterech opcji meczowych domyślnie włączony jest tylko lepszy wybór składu przez AI."
+          ],
+          [
+            "Pokaż pomoc dotyczącą meczów",
+            "Sprawdź działanie poszczególnych opcji. W menu FM należy otworzyć „Głębia szczegółów” i wybrać „Wszystkie mecze o stawkę” dla każdych rozgrywek, które mają być symulowane szczegółowo."
+          ],
+          [
+            "Kariery online",
+            "Wybór składu, rotacja i oceny działają, gdy gospodarz włączy opcję „Wszyscy”. Silniejsza taktyka jest dostępna tylko w grze jednoosobowej."
+          ]
+        ]
+      },
+      {
+        "h": "Transfery i pozwolenia na pracę",
+        "items": [
+          [
+            "Bardziej realistyczne oferty z TransferRoom",
+            "Zostaw pustą listę klubów, a Better AI zaprosi do ośmiu klubów o odpowiednim budżecie i reputacji."
+          ],
+          [
+            "Wyceny zawodników w stylu AI",
+            "Twoi zawodnicy są wyceniani tak, jak AI wycenia własnych. Przy zakupie możesz wyłączyć mnożniki cen stosowane wobec menedżerów sterowanych przez graczy."
+          ],
+          [
+            "Mniej zawieszonych sprzedaży i wypożyczeń",
+            "Po przyjęciu oferty przez ciebie piłkarz ma większą szansę uzgodnić warunki z nowym klubem."
+          ],
+          [
+            "Automatyczne pozwolenia na pracę",
+            "W FM 27.2 Better AI może w tle zatwierdzać wnioski zawodników i pracowników spełniających warunki."
+          ]
+        ]
+      }
     ],
     "first_xi_intro": "Pokazuje pozycja po pozycji, którzy zawodnicy i pracownicy są naprawdę najlepsi, i układa za Ciebie jedenastki.",
     "save_my_time_intro": "Jeden przycisk do powtarzalnej pracy w klubie: wszystko poniżej można zastosować do wszystkich kadr naraz.",
-    "super_vacation_intro": "Urlopy, które załatwiają wszystko za Ciebie: graj całe sezony, jakbyś siedział przy komputerze i sam zarządzał każdym szczegółem.",
+    "super_vacation_intro": "Rozegraj jeden mecz lub symuluj cały sezon. Wybierz zasady rotacji, negocjowania kontraktów i obsługi wiadomości wymagających decyzji.",
     "localizations_p1": "Każdy mod w 12 językach: angielskim, chińskim (uproszczonym), tureckim, francuskim, koreańskim, niemieckim, hiszpańskim, włoskim, portugalskim (Brazylia), polskim, rumuńskim i rosyjskim.",
     "localizations_p2": "Przycisk języka na pasku tytułu FM przełącza wszystkie mody naraz albo mody po prostu podążają za językiem FM.",
     "pricing_h": "Cennik",
@@ -73,7 +116,6 @@
     "support_p": "Pytania, problemy lub prośby o zwrot:",
     "support_note": "Laur's Mods to niezależny projekt. Nie jest powiązany z SEGA ani Sports Interactive. Football Manager jest znakiem towarowym swoich właścicieli.",
     "mods_intro": "Wszystko jest wbudowane w interfejs Football Managera: przyciski na pasku tytułu FM, skróty klawiszowe oraz dodatkowe liczby i kolumny na ekranach FM. Żadnych zewnętrznych narzędzi.",
-    "better_ai_more": "…i dużo więcej!",
     "first_xi_groups": [
       {
         "h": "Oceny meta wszędzie",
@@ -95,8 +137,8 @@
             "dokładne Obecne umiejętności (a jeśli chcesz, także Potencjał) obok gwiazdek FM."
           ],
           [
-            "Dwa modele ocen",
-            "wagi Caiograco, wyliczone z dziesiątek tysięcy symulowanych meczów, albo HarvestGreen v2."
+            "Trzy modele ocen",
+            "Wybierz Caiograco v1.3 lub HarvestGreen v3. Domyślnie dla każdej pozycji obliczana jest średnia obu ocen."
           ],
           [
             "Opcjonalne dodatki",
@@ -118,6 +160,10 @@
           [
             "Szybki podgląd",
             "Ctrl+Alt+X pokazuje wszystkie oceny meta przez minutę."
+          ],
+          [
+            "Średnie kadry",
+            "Porównaj średnią całej kadry ze średnią najlepszej jedenastki i sprawdź liczbę zawodników w widoku."
           ]
         ]
       },
@@ -139,6 +185,10 @@
           [
             "Składy 1, 2 i 3",
             "Twoja najlepsza, druga i trzecia jedenastka z pełnymi ławkami, zapisane jednym kliknięciem."
+          ],
+          [
+            "Super Vacation",
+            "Uzupełnij brakujące numerowane składy, zachowując już zapisane. W karierach lokalnych domyślnie włączony jest awans wybranych juniorów i rezerwowych do pierwszego zespołu."
           ],
           [
             "Przydomki według pozycji",
@@ -170,6 +220,10 @@
           [
             "Intensywność, trenerzy, trening indywidualny i mentoring",
             "zasady intensywności treningu, przydział trenerów, role indywidualne uwzględniające pozycję i fokus dla każdego zawodnika oraz grupy mentoringowe."
+          ],
+          [
+            "Grupy mentorskie",
+            "Domyślnie włączone dla wszystkich drużyn. Połącz wpływowego gracza z dwoma młodszymi kolegami i sprawdź na animowanym diagramie, kto na kogo wpływa."
           ],
           [
             "Czysty kalendarz",
@@ -221,6 +275,14 @@
         "h": "Mecze",
         "items": [
           [
+            "Domyślny / Szybki sezon",
+            "Rozegraj mecz skrótem Alt+Space z maksymalnie czterema próbami zwycięstwa lub przechodź od meczu do meczu, rozgrywając każdy mecz tylko raz."
+          ],
+          [
+            "Sezon Assman / Sezon szczegółowy",
+            "Bierz po jednym dniu urlopu lub użyj opcji Kontynuuj i Natychmiastowy wynik, by oficjalne mecze liczyły się do twojego bilansu."
+          ],
+          [
             "Wybierz, kiedy wracasz",
             "po określonej liczbie meczów, na koniec sezonu lub na początku następnego okienka transferowego."
           ],
@@ -260,6 +322,10 @@
           [
             "Tańsze kontrakty",
             "kliknij prawym przyciskiem zawodnika lub pracownika, aby wynegocjować najniższe warunki przez zapis i wczytanie gry."
+          ],
+          [
+            "Negocjacje seryjne",
+            "Zaznacz kilku piłkarzy na liście życzeń lub w bazie zawodników, aby negocjować z każdym po kolei."
           ]
         ]
       },
@@ -275,8 +341,12 @@
             "konferencje prasowe, kontuzje, kodeks postępowania, premie zbiorowe, numery na koszulkach, losowania, rejestracja do rozgrywek, odwołania od zawieszeń i w sprawie pozwoleń na pracę, uzgodnione transfery, witanie nowych zawodników i więcej."
           ],
           [
+            "Rejestracja i zgrupowania",
+            "Zapisane składy mają pierwszeństwo przy rejestracji. Jeśli na zgrupowanie nie może pojechać cały pierwszy zespół, skład wybierze asystent."
+          ],
+          [
             "Jeden klawisz do skrzynki",
-            "Spacja odpowiada na wszystko, z czym poradzi sobie Super Vacation, i zatrzymuje się tylko przy prawdziwych decyzjach; Alt+Spacja rozgrywa następny mecz według Twoich ustawień."
+            "Space obsługuje rutynowe zadania w skrzynce. Alt+Space przechodzi do następnego meczu lub rozgrywa go, jeśli trwa już przygotowanie do spotkania."
           ],
           [
             "Szczegółowe raporty",

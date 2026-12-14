@@ -27,32 +27,75 @@
     "btn_polar": "Cumpără cu Polar",
     "btn_polar_small": "Card, Kakao Pay, Naver Pay, carduri coreene",
     "mods_h": "Modurile",
-    "better_ai_intro": "Face ca AI-ul și piața transferurilor să te trateze ca pe orice alt club.",
-    "better_ai_items": [
-      [
-        "Oferte TransferRoom mai realiste",
-        "vânzarea jucătorilor prin TransferRoom funcționează în sfârșit."
-      ],
-      [
-        "Evaluări ale jucătorilor în stilul AI-ului",
-        "jucătorii tăi sunt evaluați la fel cum AI-ul își evaluează jucătorii proprii."
-      ],
-      [
-        "Mai puține vânzări și împrumuturi blocate",
-        "înțelegerile pe care le accepți chiar se finalizează."
-      ],
-      [
-        "Permise de muncă automate",
-        "un comutator opțional per club care simplifică tot ce ține de permisele de muncă, astfel încât transferurile tale să le primească mult mai probabil (FM 27.2)."
-      ],
-      [
-        "Un comutator per club",
-        "pornește sau oprește Better AI din bara de titlu a FM."
-      ]
+    "better_ai_intro": "Înfruntă echipe mai bine alese și primește oferte mai realiste pentru jucători. Alege cum face AI rotația, ce tactici folosește împotriva ta și cum acordă FM notele.",
+    "better_ai_groups": [
+      {
+        "h": "Ziua meciului · FM 27.2",
+        "items": [
+          [
+            "AI alege mai bine echipa",
+            "Preferă titularii în formă când alege echipa de bază sau face puține schimbări, inclusiv în meciurile dintre echipele controlate de AI."
+          ],
+          [
+            "Rotația AI după condiția fizică",
+            "Preferă jucătorii mai odihniți și cu ritm de joc mai bun doar când o echipă AI schimbă o parte din primul unsprezece."
+          ],
+          [
+            "Note de meci reechilibrate",
+            "Acordă mai mult credit intervențiilor portarului, acțiunilor defensive și ocaziilor create în meciurile simulate în detaliu."
+          ],
+          [
+            "Tactici mai puternice împotriva ta",
+            "Poate ajusta tacticile eligibile ale adversarului la începutul meciurilor simulate în detaliu în modul pentru un singur jucător, fie că joci, folosești „Instant Result” sau pleci în vacanță. Adversarii pot face pressing mai sus, pot urca linia defensivă sau pot încuraja driblingurile."
+          ]
+        ]
+      },
+      {
+        "h": "Setări pentru meciuri",
+        "items": [
+          [
+            "Un comutator per club",
+            "pornește sau oprește Better AI din bara de titlu a FM."
+          ],
+          [
+            "Rotița roșie de lângă Better AI",
+            "Setările se păstrează pentru fiecare club. Dintre cele patru opțiuni pentru meciuri, doar selecția îmbunătățită a echipei este activă implicit."
+          ],
+          [
+            "Arată ajutorul pentru meciuri",
+            "Vezi ce face fiecare opțiune. Deschide „Detail Level” din meniul FM și alege „All Competitive Matches” pentru fiecare competiție pe care vrei să o simulezi în detaliu."
+          ],
+          [
+            "Cariere online",
+            "Selecția, rotația și notele se aplică dacă gazda activează „Toți”. Tacticile mai puternice sunt disponibile doar în carierele cu un singur jucător."
+          ]
+        ]
+      },
+      {
+        "h": "Transferuri și permise de muncă",
+        "items": [
+          [
+            "Oferte TransferRoom mai realiste",
+            "Lasă lista goală și Better AI invită până la opt cluburi cu bugetul și reputația potrivite."
+          ],
+          [
+            "Evaluări ale jucătorilor în stilul AI-ului",
+            "jucătorii tăi sunt evaluați la fel cum AI-ul își evaluează jucătorii proprii. Când cumperi, poți elimina multiplicatorii de preț aplicați managerilor umani."
+          ],
+          [
+            "Mai puține vânzări și împrumuturi blocate",
+            "După ce accepți oferta, jucătorul are șanse mai mari să se înțeleagă cu noul club."
+          ],
+          [
+            "Permise de muncă automate",
+            "În FM 27.2, Better AI poate aproba în fundal cererile eligibile pentru jucători și angajați."
+          ]
+        ]
+      }
     ],
     "first_xi_intro": "Arată cine sunt cu adevărat cei mai buni jucători și membri ai staffului tău, pe fiecare poziție, și îți construiește echipele de start.",
     "save_my_time_intro": "Un singur buton pentru munca repetitivă a clubului: tot ce urmează poate fi aplicat tuturor loturilor deodată.",
-    "super_vacation_intro": "Vacanțe care se ocupă de tot în locul tău: joacă sezoane întregi ca și cum ai sta la PC și ai gestiona personal fiecare detaliu.",
+    "super_vacation_intro": "Joacă un meci sau simulează un sezon. Alege cum rotești lotul, negociezi contractele și răspunzi la mesajele care cer o decizie.",
     "localizations_p1": "Fiecare mod în 12 limbi: engleză, chineză (simplificată), turcă, franceză, coreeană, germană, spaniolă, italiană, portugheză (Brazilia), poloneză, română și rusă.",
     "localizations_p2": "Un buton de limbă din bara de titlu a FM schimbă toate modurile deodată, sau modurile urmează pur și simplu limba FM.",
     "pricing_h": "Prețuri",
@@ -73,7 +116,6 @@
     "support_p": "Întrebări, probleme sau cereri de rambursare:",
     "support_note": "Laur's Mods este un proiect independent. Nu este afiliat cu SEGA sau Sports Interactive. Football Manager este o marcă înregistrată a proprietarilor săi.",
     "mods_intro": "Totul este integrat în interfața Football Manager: butoane în bara de titlu a FM, scurtături de la tastatură și cifre și coloane suplimentare în ecranele FM. Fără instrumente externe.",
-    "better_ai_more": "…și multe altele!",
     "first_xi_groups": [
       {
         "h": "Evaluări meta peste tot",
@@ -95,8 +137,8 @@
             "Abilitatea curentă exactă (și, dacă vrei, Abilitatea potențială) lângă stelele FM."
           ],
           [
-            "Două modele de evaluare",
-            "ponderile lui Caiograco, obținute din zeci de mii de meciuri simulate, sau HarvestGreen v2."
+            "Trei modele de evaluare",
+            "Alege Caiograco v1.3 sau HarvestGreen v3. Implicit, nota pe fiecare post este media celor două scoruri."
           ],
           [
             "Extra opționale",
@@ -118,6 +160,10 @@
           [
             "Privire rapidă",
             "Ctrl+Alt+X afișează toate evaluările meta timp de un minut."
+          ],
+          [
+            "Mediile lotului",
+            "Compară media lotului cu cea a celui mai bun unsprezece și vezi câți jucători sunt incluși în calcul."
           ]
         ]
       },
@@ -139,6 +185,10 @@
           [
             "Selecții de echipă 1, 2 și 3",
             "primul, al doilea și al treilea unsprezece, cu banca completă, salvate dintr-un clic."
+          ],
+          [
+            "Super Vacation",
+            "Creează selecțiile numerotate care lipsesc și păstrează-le pe cele salvate. În carierele locale, promovarea juniorilor și rezervelor selectate la prima echipă este activată implicit."
           ],
           [
             "Porecle bazate pe poziție",
@@ -170,6 +220,10 @@
           [
             "Intensitate, antrenori, antrenament individual și mentorat",
             "reguli de intensitate a antrenamentului, repartizarea antrenorilor, roluri individuale în funcție de poziție și accent pentru fiecare jucător, plus grupuri de mentorat."
+          ],
+          [
+            "Grupuri de mentorat",
+            "Active implicit pentru toate echipele. Grupează un jucător influent cu doi colegi mai tineri și vezi în diagrama animată cine pe cine influențează."
           ],
           [
             "Un calendar curat",
@@ -221,6 +275,14 @@
         "h": "Meciuri",
         "items": [
           [
+            "Implicit / Sezon rapid",
+            "Joacă un meci cu Alt+Space, cu până la patru încercări pentru victorie, sau sari de la un meci la altul și joacă fiecare partidă o singură dată."
+          ],
+          [
+            "Sezon Assman / Sezon detaliat",
+            "Pleacă în vacanță câte o zi sau folosește Continuă și Rezultat instant pentru ca meciurile oficiale să conteze în bilanțul tău."
+          ],
+          [
             "Alege când te întorci",
             "după un anumit număr de meciuri, la finalul sezonului sau la începutul următoarei ferestre de transferuri."
           ],
@@ -260,6 +322,10 @@
           [
             "Contracte mai ieftine",
             "clic dreapta pe un jucător sau pe un membru al staffului ca să negociezi cele mai mici condiții prin salvare și reîncărcare."
+          ],
+          [
+            "Negocieri în serie",
+            "Selectează mai mulți jucători dintr-o listă de urmărire sau din baza de date pentru a negocia pe rând cu fiecare."
           ]
         ]
       },
@@ -275,8 +341,12 @@
             "conferințe de presă, accidentări, cod de conduită, bonusuri colective, numere de tricou, trageri la sorți, înscrierea în competiții, contestații pentru suspendări și permise de muncă, transferuri convenite, bun venit pentru noii transferați și altele."
           ],
           [
+            "Înscrieri și cantonamente",
+            "Selecțiile salvate au prioritate la înscriere. Dacă nu poți lua tot lotul primei echipe în cantonament, secundul face selecția."
+          ],
+          [
             "O tastă pentru inbox",
-            "Space răspunde la tot ce poate gestiona Super Vacation și se oprește doar la deciziile reale; Alt+Space joacă următorul meci cu setările tale."
+            "Space rezolvă sarcinile de rutină din inbox. Alt+Space te duce la următorul meci sau îl joacă dacă ești deja la pregătirea meciului."
           ],
           [
             "Rapoarte detaliate",

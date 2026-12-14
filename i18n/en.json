@@ -27,32 +27,75 @@
     "btn_polar": "Buy with Polar",
     "btn_polar_small": "Card, Kakao Pay, Naver Pay, Korean cards",
     "mods_h": "The mods",
-    "better_ai_intro": "Makes the AI and the transfer market treat you like any other club.",
-    "better_ai_items": [
-      [
-        "More realistic TransferRoom bids",
-        "selling players through TransferRoom finally works."
-      ],
-      [
-        "AI-style player valuations",
-        "your players are valued the way the AI values its own."
-      ],
-      [
-        "Fewer stalled sales and loans",
-        "deals you accept actually go through."
-      ],
-      [
-        "Automatic work permits",
-        "an optional per-club switch that simplifies everything around work permits, so your signings are much more likely to receive them (FM 27.2)."
-      ],
-      [
-        "One switch per club",
-        "turn Better AI on or off from FM's title bar."
-      ]
+    "better_ai_intro": "Face stronger AI lineups and get more realistic bids for your players. Choose how opponents rotate, how they set up against you and how FM rates performances.",
+    "better_ai_groups": [
+      {
+        "h": "Match day · FM 27.2",
+        "items": [
+          [
+            "Smarter AI team selection",
+            "AI managers give more weight to current ability, fitness and positional fit, even when two AI teams meet."
+          ],
+          [
+            "Fitness-based AI rotation",
+            "When resting part of the team, AI managers favour fresher players with better match sharpness."
+          ],
+          [
+            "Rebalanced match ratings",
+            "Saves, blocks, ball recoveries and chances created earn more credit in full-detail matches."
+          ],
+          [
+            "Stronger tactics against you",
+            "In full-detail single-player matches, opponents can press higher, push up their defensive line or encourage dribbling at kick-off. This works home and away, including with Instant Result or on vacation."
+          ]
+        ]
+      },
+      {
+        "h": "Match settings",
+        "items": [
+          [
+            "Main switch",
+            "Turn Better AI on or off for your club from FM’s title bar."
+          ],
+          [
+            "Red cog beside Better AI",
+            "Choose settings for each club. Of the four match options, only smarter team selection is on by default."
+          ],
+          [
+            "Show match help",
+            "See what each switch does. For full detail, open FM’s Detail Level menu and select All Competitive Matches for each competition you want to cover."
+          ],
+          [
+            "Online careers",
+            "Selection, rotation and ratings apply when the host shares with “Everyone”. Stronger tactics are single-player only."
+          ]
+        ]
+      },
+      {
+        "h": "Transfers and work permits",
+        "items": [
+          [
+            "More realistic TransferRoom bids",
+            "Leave the club list empty and Better AI invites up to eight clubs with the budget and standing to bid."
+          ],
+          [
+            "AI-style player valuations",
+            "FM values your players using the same rules it applies to AI clubs. When buying, you can remove price multipliers for human managers."
+          ],
+          [
+            "Fewer stalled sales and loans",
+            "Players are more likely to agree personal terms after you accept an offer."
+          ],
+          [
+            "Automatic work permits",
+            "Let Better AI approve eligible applications for players and staff in the background on FM 27.2."
+          ]
+        ]
+      }
     ],
     "first_xi_intro": "Shows who your best players and staff really are, position by position, and builds your lineups for you.",
     "save_my_time_intro": "A single button for the club's repetitive work: everything below can be applied to every squad at once.",
-    "super_vacation_intro": "Holidays that handle everything for you: play full seasons as if you were at the PC managing every detail yourself.",
+    "super_vacation_intro": "Play one match or simulate a season. Choose how to rotate your squad, negotiate contracts and handle inbox decisions.",
     "localizations_p1": "Every mod in 12 languages: English, Chinese (Simplified), Turkish, French, Korean, German, Spanish, Italian, Portuguese (Brazil), Polish, Romanian and Russian.",
     "localizations_p2": "A language button in FM's title bar switches every mod at once, or the mods simply follow FM's own language.",
     "pricing_h": "Pricing",
@@ -73,7 +116,6 @@
     "support_p": "Questions, problems or refund requests:",
     "support_note": "Laur's Mods is an independent project. Not affiliated with SEGA or Sports Interactive. Football Manager is a trademark of its respective owners.",
     "mods_intro": "Everything is built into Football Manager's own interface: buttons in FM's title bar, keyboard shortcuts, and extra numbers and columns in FM's own screens. No external tools.",
-    "better_ai_more": "…and a lot more!",
     "first_xi_groups": [
       {
         "h": "Meta ratings everywhere",
@@ -95,8 +137,8 @@
             "the exact Current Ability (and, if you want, Potential Ability) next to FM's stars."
           ],
           [
-            "Two rating models",
-            "Caiograco's weights, from tens of thousands of simulated matches, or HarvestGreen v2."
+            "Three rating models",
+            "Use Caiograco v1.3 or HarvestGreen v3, or keep the default average of both scores for each position."
           ],
           [
             "Optional extras",
@@ -118,6 +160,10 @@
           [
             "Quick look",
             "Ctrl+Alt+X shows every meta rating for one minute."
+          ],
+          [
+            "Squad averages",
+            "Compare the squad average with the best eleven and see how many players the view includes."
           ]
         ]
       },
@@ -139,6 +185,10 @@
           [
             "Team selections 1, 2 and 3",
             "your best, second and third elevens with full benches, saved in one click."
+          ],
+          [
+            "Super Vacation",
+            "Fill missing numbered lineups without overwriting saved ones. In local careers, selected youth and reserve players can move to the senior squad by default."
           ],
           [
             "Position-based nicknames",
@@ -170,6 +220,10 @@
           [
             "Intensity, coaches, individual training and mentoring",
             "training intensity rules, coach assignments, position-aware individual roles and focus for every player, and mentoring groups."
+          ],
+          [
+            "Mentoring Groups",
+            "Enabled by default for all teams. Match an influential player with two younger teammates and see who influences whom in the animated diagram."
           ],
           [
             "A clean calendar",
@@ -221,6 +275,14 @@
         "h": "Matches",
         "items": [
           [
+            "Default / Fast season",
+            "Use Alt+Space for one match with up to four attempts to win, or jump between match days and play each fixture once."
+          ],
+          [
+            "Assman season / Comprehensive season",
+            "Take one-day vacations for speed or use Continue and Instant Result so competitive matches count toward your record."
+          ],
+          [
             "Choose when you return",
             "after a number of matches, at the end of the season or at the start of the next transfer window."
           ],
@@ -260,6 +322,10 @@
           [
             "Cheaper contracts",
             "right-click a player or staff member to negotiate the lowest terms by saving and reloading."
+          ],
+          [
+            "Contract batches",
+            "Select several players on a shortlist or in the Player Database to negotiate with them in turn."
           ]
         ]
       },
@@ -275,8 +341,12 @@
             "press conferences, injuries, code of conduct, collective bonuses, squad numbers, draws, competition registration, suspension and work permit appeals, agreed transfers, welcoming new signings, and more."
           ],
           [
+            "Registration and training camps",
+            "Prioritize saved selections for registration. Try to take the full senior squad to camp, with the assistant as backup."
+          ],
+          [
             "One key for the inbox",
-            "Space answers everything Super Vacation can handle and stops only for real decisions; Alt+Space plays the next match with your settings."
+            "Space handles routine inbox tasks. Alt+Space takes you to the next match or plays it if you’re already at match preparation."
           ],
           [
             "Detailed reports",

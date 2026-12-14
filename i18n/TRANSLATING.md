@@ -16,8 +16,8 @@ Rules:
 ## Updating changed text
 
 When `i18n/changed-en.json` exists, translate only that file into `i18n/changed-<code>.json` (same keys, list lengths and order; each item is a [bold lead, rest] pair, translate both). Same rules as above, plus:
-- Keep Zergos, Squirrel, ZaZ, DrLaser, BusttheNet Gaming, Troodon, Caiograco, HarvestGreen v2, The Micromanager, The Coach, Easy Talks, Alt+C, Alt+S, Ctrl+Alt+X, Space, "DC Doe" and YouTube as they are.
-- "Automatic work permits" must match Better AI's own label: Grep `msgid "Automatic work permits"` in `translations\<code>\better-ai.po` and use its msgstr (adapted to the sentence).
+- Keep Zergos, Squirrel, ZaZ, DrLaser, BusttheNet Gaming, Troodon, Caiograco v1.3, HarvestGreen v3, The Micromanager, The Coach, Easy Talks, Alt+C, Alt+S, Ctrl+Alt+X, Space, Alt+Space, "DC Doe" and YouTube as they are.
+- Match Better AI switch names and match help to `translations\<code>\better-ai.po`. Use the preset names before the vertical bar in `translations\<code>\super-vacation.po`.
 - Other mod terms (meta score, team selection, squad depth, mentoring, In-Game Editor, Instant Result, board requests, youth intake, Player Database, Staff Database) should match the mods' own wording: Grep the relevant `translations\<code>\*.po` for the English phrase and reuse its msgstr.
 - Tone: short, punchy product-page bullets.
 

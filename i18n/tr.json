@@ -27,32 +27,75 @@
     "btn_polar": "Polar ile satın al",
     "btn_polar_small": "Kart, Kakao Pay, Naver Pay, Kore kartları",
     "mods_h": "Modlar",
-    "better_ai_intro": "Yapay zekâ ve transfer piyasası size de diğer kulüpler gibi davranır.",
-    "better_ai_items": [
-      [
-        "Daha gerçekçi TransferRoom teklifleri",
-        "TransferRoom üzerinden oyuncu satmak nihayet çalışıyor."
-      ],
-      [
-        "Yapay zekâ usulü oyuncu değerlemeleri",
-        "oyuncularınız, yapay zekânın kendi oyuncularını değerlediği gibi değerlenir."
-      ],
-      [
-        "Daha az takılan satış ve kiralama",
-        "kabul ettiğiniz anlaşmalar gerçekten tamamlanır."
-      ],
-      [
-        "Otomatik çalışma izinleri",
-        "çalışma izniyle ilgili her şeyi basitleştiren, kulüp bazında isteğe bağlı bir anahtar; transferleriniz izin alma ihtimali çok daha yüksek (FM 27.2)."
-      ],
-      [
-        "Kulüp başına tek anahtar",
-        "Better AI'ı FM'in başlık çubuğundan açıp kapatın."
-      ]
+    "better_ai_intro": "Daha güçlü ilk 11’lere karşı oynayın ve oyuncularınız için daha gerçekçi teklifler alın. Rakiplerin rotasyonunu, size karşı uyguladıkları taktikleri ve maç puanlamasını ayarlayın.",
+    "better_ai_groups": [
+      {
+        "h": "Maç günü · FM 27.2",
+        "items": [
+          [
+            "Daha akıllı takım seçimi (yapay zekâ)",
+            "As kadroda ve sınırlı rotasyonda kondisyonu iyi olan as oyunculara öncelik verir. Yapay zekâ takımlarının kendi aralarındaki maçlarda da geçerlidir."
+          ],
+          [
+            "Kondisyona göre yapay zekâ rotasyonu",
+            "Yalnızca yapay zekâ takımı ilk 11’in bir bölümünü değiştirdiğinde daha dinç ve maç kondisyonu daha iyi olan oyunculara öncelik verir."
+          ],
+          [
+            "Dengelenmiş maç puanları",
+            "Ayrıntılı simüle edilen maçlarda kurtarışlara, savunma hamlelerine ve yaratılan pozisyonlara daha fazla puan verir."
+          ],
+          [
+            "Size karşı daha etkili taktikler",
+            "Tek oyunculu kariyerde ayrıntılı simüle edilen maçlarda rakibin koşulları karşılayan taktiklerini başlama vuruşunda ayarlayabilir. Maçı oynarken, “Sonucu Göster”i kullanırken veya tatildeyken geçerlidir. Rakipler daha önde pres yapabilir, savunma hattını ileri çıkarabilir veya oyuncuları daha fazla çalıma teşvik edebilir."
+          ]
+        ]
+      },
+      {
+        "h": "Maç ayarları",
+        "items": [
+          [
+            "Kulüp başına tek anahtar",
+            "Better AI'ı FM'in başlık çubuğundan açıp kapatın."
+          ],
+          [
+            "Better AI yanındaki kırmızı dişli",
+            "Ayarlar her kulüp için ayrı kaydedilir. Dört maç seçeneğinden yalnızca daha akıllı takım seçimi başlangıçta açıktır."
+          ],
+          [
+            "Maç yardımını göster",
+            "Her seçeneğin ne işe yaradığını görün. Ayrıntılı simüle etmek istediğiniz her organizasyon için FM menüsünde “Detay Seviyesi”ni açın ve “Bütün Resmî Maçlar”ı seçin."
+          ],
+          [
+            "Çevrimiçi kariyerler",
+            "Takım seçimi, rotasyon ve puanlama için oyunu kuran kişinin “Tümü” seçeneğini açması gerekir. Daha etkili taktikler yalnızca tek oyunculu kariyerlerde geçerlidir."
+          ]
+        ]
+      },
+      {
+        "h": "Transferler ve çalışma izinleri",
+        "items": [
+          [
+            "Daha gerçekçi TransferRoom teklifleri",
+            "Kulüp listesini boş bırakırsanız Better AI bütçesi ve itibarı uygun en fazla sekiz kulübü teklif vermeye davet eder."
+          ],
+          [
+            "Yapay zekâ usulü oyuncu değerlemeleri",
+            "oyuncularınız, yapay zekânın kendi oyuncularını değerlediği gibi değerlenir. Oyuncu alırken gerçek kullanıcılar için uygulanan fiyat çarpanlarını kaldırabilirsiniz."
+          ],
+          [
+            "Daha az takılan satış ve kiralama",
+            "Teklifi kabul ettiğinizde oyuncunun yeni kulübüyle anlaşma olasılığı artar."
+          ],
+          [
+            "Otomatik çalışma izinleri",
+            "FM 27.2’de Better AI, oyuncular ve personel için uygun başvuruları arka planda onaylayabilir."
+          ]
+        ]
+      }
     ],
     "first_xi_intro": "En iyi oyuncularınızın ve personelinizin gerçekte kim olduğunu mevki mevki gösterir ve ilk 11'lerinizi sizin yerinize kurar.",
     "save_my_time_intro": "Kulübün tekrarlayan işleri için tek bir düğme: aşağıdakilerin hepsi tüm kadrolara aynı anda uygulanabilir.",
-    "super_vacation_intro": "Her şeyi sizin yerinize halleden tatiller: sanki bilgisayar başında her ayrıntıyı kendiniz yönetiyormuşsunuz gibi tam sezonlar oynayın.",
+    "super_vacation_intro": "Tek maç oynayın veya sezonu simüle edin. Kadro rotasyonunu, sözleşme görüşmelerini ve karar gerektiren mesajların nasıl ele alınacağını ayarlayın.",
     "localizations_p1": "Her mod 12 dilde: İngilizce, Çince (Basitleştirilmiş), Türkçe, Fransızca, Korece, Almanca, İspanyolca, İtalyanca, Portekizce (Brezilya), Lehçe, Romence ve Rusça.",
     "localizations_p2": "FM'in başlık çubuğundaki bir dil düğmesi tüm modların dilini aynı anda değiştirir; modlar isterse FM'in kendi dilini de takip eder.",
     "pricing_h": "Fiyatlandırma",
@@ -73,7 +116,6 @@
     "support_p": "Sorular, sorunlar veya iade talepleri için:",
     "support_note": "Laur's Mods bağımsız bir projedir. SEGA veya Sports Interactive ile bağlantılı değildir. Football Manager, ilgili sahiplerinin ticari markasıdır.",
     "mods_intro": "Her şey Football Manager'ın kendi arayüzüne entegre: FM'in başlık çubuğundaki düğmeler, klavye kısayolları ve FM'in kendi ekranlarındaki ek sayılar ve sütunlar. Harici araç yok.",
-    "better_ai_more": "…ve çok daha fazlası!",
     "first_xi_groups": [
       {
         "h": "Her yerde meta puanları",
@@ -95,8 +137,8 @@
             "FM'in yıldızlarının yanında kesin Mevcut Yetenek (isterseniz Potansiyel Yetenek de)."
           ],
           [
-            "İki puanlama modeli",
-            "on binlerce simüle edilmiş maçtan çıkan Caiograco ağırlıkları veya HarvestGreen v2."
+            "Üç puanlama modeli",
+            "Caiograco v1.3 veya HarvestGreen v3’ü seçin. Varsayılan olarak her mevkide iki puanın ortalaması alınır."
           ],
           [
             "İsteğe bağlı ekstralar",
@@ -118,6 +160,10 @@
           [
             "Hızlı bakış",
             "Ctrl+Alt+X tüm meta puanlarını bir dakika boyunca gösterir."
+          ],
+          [
+            "Kadro ortalamaları",
+            "Kadro ortalamasını en iyi 11’in ortalamasıyla karşılaştırın ve görünümde kaç oyuncu olduğunu görün."
           ]
         ]
       },
@@ -139,6 +185,10 @@
           [
             "1, 2 ve 3 numaralı takım seçimleri",
             "en iyi, ikinci ve üçüncü on bir; tam yedek kulübesiyle, tek tıkla kaydedilir."
+          ],
+          [
+            "Super Vacation",
+            "Kayıtlı kadroları koruyarak eksik numaralı kadroları oluşturun. Yerel kariyerlerde seçilen genç ve yedek oyuncuları A takıma yükseltme seçeneği varsayılan olarak açıktır."
           ],
           [
             "Mevkiye göre lakaplar",
@@ -170,6 +220,10 @@
           [
             "Yoğunluk, antrenörler, bireysel antrenman ve mentorluk",
             "antrenman yoğunluğu kuralları, antrenör atamaları, her oyuncu için mevkiye duyarlı bireysel roller ve odak, ayrıca mentorluk grupları."
+          ],
+          [
+            "Mentorluk Grupları",
+            "Tüm takımlar için varsayılan olarak açıktır. Takımda sözü geçen bir oyuncuyu iki genç takım arkadaşıyla eşleştirin ve hareketli şemada kimin kimi etkilediğini görün."
           ],
           [
             "Temiz bir takvim",
@@ -221,6 +275,14 @@
         "h": "Maçlar",
         "items": [
           [
+            "Varsayılan / Hızlı sezon",
+            "Alt+Space ile tek maçta galibiyet için en fazla dört deneme yapın veya her maçı bir kez oynayarak maç günleri arasında ilerleyin."
+          ],
+          [
+            "Assman sezonu / Kapsamlı sezon",
+            "Birer günlük tatillere çıkın veya resmî maçların kariyer istatistiklerinize yansıması için Devam Et ve Sonucu Göster seçeneklerini kullanın."
+          ],
+          [
             "Ne zaman döneceğinizi seçin",
             "belirli sayıda maçtan sonra, sezon sonunda veya bir sonraki transfer döneminin başında."
           ],
@@ -260,6 +322,10 @@
           [
             "Daha ucuz sözleşmeler",
             "bir oyuncuya veya personele sağ tıklayarak kaydedip yeniden yükleyerek en düşük şartları pazarlık edin."
+          ],
+          [
+            "Toplu sözleşme görüşmeleri",
+            "Kısa listeden veya oyuncu veri tabanından birden fazla oyuncu seçerek her biriyle sırayla görüşün."
           ]
         ]
       },
@@ -275,8 +341,12 @@
             "basın toplantıları, sakatlıklar, davranış kuralları, toplu primler, forma numaraları, kura çekimleri, müsabaka kaydı, ceza ve çalışma izni itirazları, anlaşılan transferler, yeni transferleri karşılama ve daha fazlası."
           ],
           [
+            "Kadro kaydı ve kamp",
+            "Kadro kaydında kayıtlı dizilişlere öncelik verin. A takımın tamamı kampa gidemiyorsa kadroyu yardımcı antrenör seçer."
+          ],
+          [
             "Gelen kutusu için tek tuş",
-            "Space, Super Vacation'ın halledebildiği her şeyi yanıtlar ve yalnızca gerçek kararlarda durur; Alt+Space bir sonraki maçı sizin ayarlarınızla oynar."
+            "Space gelen kutusundaki rutin işleri halleder. Alt+Space bir sonraki maça ilerler veya maç hazırlığı ekranındaysanız maçı oynar."
           ],
           [
             "Ayrıntılı raporlar",

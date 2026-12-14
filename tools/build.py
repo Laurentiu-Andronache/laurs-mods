@@ -193,9 +193,9 @@ def index_page(code):
         return (f'<details class="card mod"><summary><h3>{name}</h3><p>{intro}</p>'
                 f'<span class="chev" aria-hidden="true"></span></summary><div class="body">{body}</div></details>')
 
-    cards = [card("Better AI", esc(t["better_ai_intro"]),
-                  f'{bullets(t["better_ai_items"])}<p class="more">{esc(t["better_ai_more"])}</p>')]
-    for name, key in [("First XI", "first_xi"), ("Save My Time", "save_my_time"), ("Super Vacation", "super_vacation")]:
+    cards = []
+    for name, key in [("Better AI", "better_ai"), ("First XI", "first_xi"),
+                      ("Save My Time", "save_my_time"), ("Super Vacation", "super_vacation")]:
         groups = "".join(f'<div><h4>{esc(g["h"])}</h4>{bullets(g["items"])}</div>' for g in t[key + "_groups"])
         cards.append(card(name, esc(t[key + "_intro"]), f'<div class="groups">{groups}</div>'))
     cards.append(card("Laur Mods Localizations", esc(t["localizations_p1"]), f'<p>{esc(t["localizations_p2"])}</p>'))
