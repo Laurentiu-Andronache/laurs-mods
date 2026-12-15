@@ -354,7 +354,7 @@
           ],
           [
             "One key for the inbox",
-            "Space handles routine inbox tasks. Alt+Space takes you to the next match or plays it if you’re already at match preparation."
+            "Space handles routine inbox tasks. Ctrl+Space reviews the inbox across all dates without moving the game clock. Alt+Space takes you to the next match or plays it if you’re already at match preparation."
           ],
           [
             "Detailed reports",

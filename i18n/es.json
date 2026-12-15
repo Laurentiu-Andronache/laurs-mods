@@ -354,7 +354,7 @@
           ],
           [
             "Una tecla para el buzón",
-            "Space resuelve tareas rutinarias del buzón. Alt+Space te lleva al siguiente partido o lo juega si ya estás en la preparación previa."
+            "Space resuelve tareas rutinarias del buzón. Ctrl+Space revisa el buzón de todas las fechas sin avanzar el reloj del juego. Alt+Space te lleva al siguiente partido o lo juega si ya estás en la preparación previa."
           ],
           [
             "Informes detallados",

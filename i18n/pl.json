@@ -354,7 +354,7 @@
           ],
           [
             "Jeden klawisz do skrzynki",
-            "Space obsługuje rutynowe zadania w skrzynce. Alt+Space przechodzi do następnego meczu lub rozgrywa go, jeśli trwa już przygotowanie do spotkania."
+            "Space obsługuje rutynowe zadania w skrzynce. Ctrl+Space sprawdza skrzynkę ze wszystkich dni bez przesuwania czasu w grze. Alt+Space przechodzi do następnego meczu lub rozgrywa go, jeśli trwa już przygotowanie do spotkania."
           ],
           [
             "Szczegółowe raporty",

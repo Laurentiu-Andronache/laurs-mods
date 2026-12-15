@@ -354,7 +354,7 @@
           ],
           [
             "Une touche pour la boîte de réception",
-            "Space traite les tâches courantes de la boîte de réception. Alt+Space vous amène au prochain match ou le joue si vous êtes déjà sur l’écran de préparation."
+            "Space traite les tâches courantes de la boîte de réception. Ctrl+Space passe en revue les messages de toutes les dates sans faire avancer le temps de jeu. Alt+Space vous amène au prochain match ou le joue si vous êtes déjà sur l’écran de préparation."
           ],
           [
             "Rapports détaillés",

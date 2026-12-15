@@ -354,7 +354,7 @@
           ],
           [
             "O tastă pentru inbox",
-            "Space rezolvă sarcinile de rutină din inbox. Alt+Space te duce la următorul meci sau îl joacă dacă ești deja la pregătirea meciului."
+            "Space rezolvă sarcinile de rutină din inbox. Ctrl+Space verifică mesajele din toate datele fără să avanseze timpul în joc. Alt+Space te duce la următorul meci sau îl joacă dacă ești deja la pregătirea meciului."
           ],
           [
             "Rapoarte detaliate",

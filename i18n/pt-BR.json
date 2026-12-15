@@ -354,7 +354,7 @@
           ],
           [
             "Uma tecla para a caixa de entrada",
-            "Space resolve as tarefas de rotina da caixa de entrada. Alt+Space leva você à próxima partida ou joga se você já estiver na preparação para o jogo."
+            "Space resolve as tarefas de rotina da caixa de entrada. Ctrl+Space revisa a caixa de entrada de todas as datas sem avançar o relógio do jogo. Alt+Space leva você à próxima partida ou joga se você já estiver na preparação para o jogo."
           ],
           [
             "Relatórios detalhados",

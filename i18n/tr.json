@@ -354,7 +354,7 @@
           ],
           [
             "Gelen kutusu için tek tuş",
-            "Space gelen kutusundaki rutin işleri halleder. Alt+Space bir sonraki maça ilerler veya maç hazırlığı ekranındaysanız maçı oynar."
+            "Space gelen kutusundaki rutin işleri halleder. Ctrl+Space oyun saatini ilerletmeden tüm tarihlerdeki gelen kutusu iletilerini gözden geçirir. Alt+Space bir sonraki maça ilerler veya maç hazırlığı ekranındaysanız maçı oynar."
           ],
           [
             "Ayrıntılı raporlar",

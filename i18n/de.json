@@ -354,7 +354,7 @@
           ],
           [
             "Eine Taste für den Posteingang",
-            "Space erledigt Routineaufgaben im Posteingang. Alt+Space führt zum nächsten Spiel oder spielt es, wenn Sie bereits in der Spielvorbereitung sind."
+            "Space erledigt Routineaufgaben im Posteingang. Ctrl+Space prüft den Posteingang über alle Tage hinweg, ohne die Spielzeit voranzubringen. Alt+Space führt zum nächsten Spiel oder spielt es, wenn Sie bereits in der Spielvorbereitung sind."
           ],
           [
             "Detaillierte Berichte",
