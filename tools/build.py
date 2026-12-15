@@ -193,11 +193,19 @@ def index_page(code):
         return (f'<details class="card mod"><summary><h3>{name}</h3><p>{intro}</p>'
                 f'<span class="chev" aria-hidden="true"></span></summary><div class="body">{body}</div></details>')
 
+    tutorials = {
+        "better_ai": "https://youtu.be/6GGdWg_SYMU",
+        "first_xi": "https://youtu.be/6GGdWg_SYMU",
+        "save_my_time": "https://youtu.be/eZarhebEVig",
+    }
     cards = []
     for name, key in [("Better AI", "better_ai"), ("First XI", "first_xi"),
                       ("Save My Time", "save_my_time"), ("Super Vacation", "super_vacation")]:
         groups = "".join(f'<div><h4>{esc(g["h"])}</h4>{bullets(g["items"])}</div>' for g in t[key + "_groups"])
-        cards.append(card(name, esc(t[key + "_intro"]), f'<div class="groups">{groups}</div>'))
+        body = f'<div class="groups">{groups}</div>'
+        if key in tutorials:
+            body += f'<p><a href="{tutorials[key]}">{esc(t["tutorials"][key])}</a></p>'
+        cards.append(card(name, esc(t[key + "_intro"]), body))
     cards.append(card("Laur Mods Localizations", esc(t["localizations_p1"]), f'<p>{esc(t["localizations_p2"])}</p>'))
     buy = (
         f'<a class="btn primary" href="{PATREON}">{esc(t["btn_patreon"])}<small>{esc(t["btn_patreon_small"])}</small></a>\n'

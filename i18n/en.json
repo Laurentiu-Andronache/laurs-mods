@@ -21,7 +21,7 @@
     "title": "Laur's Mods: plugins for Football Manager 27 (PC)",
     "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation and Laur Mods Localizations, BepInEx 6 plugins for Football Manager 27 on PC. $10/month membership.",
     "h1": "Plugins that make Football Manager 27 smarter and faster to play",
-    "lead": "Laur's Mods is a monthly membership that gives you the latest builds of five BepInEx 6 plugins for Football Manager 27 on PC: Better AI, First XI, Save My Time, Super Vacation and Laur Mods Localizations. They work in single-player careers and in FM's online multiplayer careers.",
+    "lead": "Laur's Mods is a monthly membership that gives you the latest builds of five BepInEx 6 plugins for Football Manager 27 on PC: Better AI, First XI, Save My Time, Super Vacation and Laur Mods Localizations.",
     "btn_patreon": "Join on Patreon",
     "btn_patreon_small": "$10/month",
     "btn_polar": "Buy with Polar",
@@ -79,6 +79,14 @@
             "Leave the club list empty and Better AI invites up to eight clubs with the budget and standing to bid."
           ],
           [
+            "Automatic TransferRoom listings",
+            "On FM 27.2, transfer-list or loan-list players to send the matching TransferRoom offers automatically, including when you select several players."
+          ],
+          [
+            "Help with outgoing loans",
+            "On by default. Better AI looks for loan clubs where the player has a better chance of playing, based on their ability and competition for places."
+          ],
+          [
             "AI-style player valuations",
             "FM values your players using the same rules it applies to AI clubs. When buying, you can remove price multipliers for human managers."
           ],
@@ -97,7 +105,7 @@
     "save_my_time_intro": "A single button for the club's repetitive work: everything below can be applied to every squad at once.",
     "super_vacation_intro": "Play one match or simulate a season. Choose how to rotate your squad, negotiate contracts and handle inbox decisions.",
     "localizations_p1": "Every mod in 12 languages: English, Chinese (Simplified), Turkish, French, Korean, German, Spanish, Italian, Portuguese (Brazil), Polish, Romanian and Russian.",
-    "localizations_p2": "A language button in FM's title bar switches every mod at once, or the mods simply follow FM's own language.",
+    "localizations_p2": "The title bar language selector switches all installed mods at once. Choose Auto to follow FM’s language or select a language for the mods.",
     "pricing_h": "Pricing",
     "per_month": "/ month",
     "krw_note": "₩14,900 / month for Korean buyers on Polar.",
@@ -108,9 +116,9 @@
       "BepInEx 6 installed in the game.",
       "An internet connection at least once every 5 days (see below)."
     ],
-    "multiplayer_note": "Works in single-player careers and in FM's online multiplayer careers.",
+    "multiplayer_note": "Online features depend on the plugin and host settings. In Super Vacation, only the Space and Ctrl+Space inbox shortcuts are available online.",
     "updates_h": "How updates work",
-    "updates_p": "The mods are updated regularly. For now, an older version keeps working for 5 days after a newer one is published, and each mod needs to go online at least once every 5 days. When an update is due, the mod's label turns red; download the new version from Patreon or your Polar customer portal.",
+    "updates_p": "The four gameplay plugins check online at least once every five days. Older versions stop accepting new operations five days after a newer version is published. Download updates from Patreon or your Polar customer portal.",
     "updates_privacy": "The update check only downloads a small, anonymous public version list over HTTPS. The mods do not collect personal data. See the <a href=\"privacy.html\">privacy policy</a>.",
     "support_h": "Support",
     "support_p": "Questions, problems or refund requests:",
@@ -155,11 +163,11 @@
           ],
           [
             "Sort staff by job",
-            "rank the Staff Database by how well each person fits a job before you hire."
+            "Set a cutoff from 1 to 20 for extra jobs in staff lists (15 by default). You can also apply it when sorting Staff Recruitment by job."
           ],
           [
             "Quick look",
-            "Ctrl+Alt+X shows every meta rating for one minute."
+            "Ctrl+Alt+X reveals all supported meta ratings for one minute, including hidden ratings, then restores your display settings."
           ],
           [
             "Squad averages",
@@ -295,8 +303,8 @@
             "keep the best of several attempts by score or xG, or retry until a draw, a win or a win by a set margin."
           ],
           [
-            "Instant Result option",
-            "matches played this way count toward your manager stats."
+            "Instant Result",
+            "Competitive matches count toward your manager record. If lineup repair needs eligible players from hidden squads, Super Vacation restores your squad filters before submitting the lineup."
           ],
           [
             "Tactics testing",
@@ -325,7 +333,7 @@
           ],
           [
             "Contract batches",
-            "Select several players on a shortlist or in the Player Database to negotiate with them in turn."
+            "Negotiate with several players from a shortlist or the Player Database. On a shortlist, completed players move to result lists. If an agent chat can’t be finished, Super Vacation can restore the save and go straight to an offer when FM allows it."
           ]
         ]
       },
@@ -357,7 +365,12 @@
     ],
     "video_h": "See the mods in action",
     "video_title": "Laur's Mods presentation video",
-    "video_link": "Watch on YouTube"
+    "video_link": "Watch on YouTube",
+    "tutorials": {
+      "better_ai": "Video on how to use Better AI",
+      "first_xi": "Video on how to use First XI",
+      "save_my_time": "Video on how to use Save My Time"
+    }
   },
   "terms": {
     "title": "Terms of service",

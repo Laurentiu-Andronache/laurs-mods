@@ -21,7 +21,7 @@
     "title": "Laur's Mods: plugins para Football Manager 27 (PC)",
     "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation e Laur Mods Localizations, plugins BepInEx 6 para Football Manager 27 no PC. Assinatura de $10/mês.",
     "h1": "Plugins que deixam o Football Manager 27 mais inteligente e mais rápido de jogar",
-    "lead": "Laur's Mods é uma assinatura mensal que dá acesso às versões mais recentes de cinco plugins BepInEx 6 para Football Manager 27 no PC: Better AI, First XI, Save My Time, Super Vacation e Laur Mods Localizations. Eles funcionam em carreiras solo e nas carreiras multijogador online do FM.",
+    "lead": "Laur's Mods é uma assinatura mensal que dá acesso às versões mais recentes de cinco plugins BepInEx 6 para Football Manager 27 no PC: Better AI, First XI, Save My Time, Super Vacation e Laur Mods Localizations.",
     "btn_patreon": "Assinar no Patreon",
     "btn_patreon_small": "$10/mês",
     "btn_polar": "Comprar com a Polar",
@@ -79,6 +79,14 @@
             "Deixe a lista vazia e o Better AI convidará até oito clubes com orçamento e reputação adequados."
           ],
           [
+            "Ofertas automáticas pelo TransferRoom",
+            "No FM 27.2, coloque jogadores na lista de transferências ou de empréstimos para enviar automaticamente as ofertas correspondentes pelo TransferRoom. Você pode selecionar vários jogadores de uma vez."
+          ],
+          [
+            "Ajuda para emprestar jogadores",
+            "Ativada por padrão. Better AI procura clubes onde o jogador emprestado tenha mais chances de jogar, de acordo com sua habilidade e a concorrência pela posição."
+          ],
+          [
             "Avaliações de jogadores no estilo da IA",
             "seus jogadores são avaliados do jeito que a IA avalia os dela. Nas compras, você pode remover os multiplicadores de preço aplicados a técnicos humanos."
           ],
@@ -97,7 +105,7 @@
     "save_my_time_intro": "Um único botão para o trabalho repetitivo do clube: tudo abaixo pode ser aplicado a todos os elencos de uma vez.",
     "super_vacation_intro": "Jogue uma partida ou simule uma temporada. Escolha como fazer o rodízio, negociar contratos e resolver as pendências da caixa de entrada.",
     "localizations_p1": "Todos os mods em 12 idiomas: inglês, chinês (simplificado), turco, francês, coreano, alemão, espanhol, italiano, português (Brasil), polonês, romeno e russo.",
-    "localizations_p2": "Um botão de idioma na barra de título do FM troca todos os mods de uma vez, ou os mods simplesmente seguem o idioma do próprio FM.",
+    "localizations_p2": "O seletor de idioma na barra de título muda todos os mods instalados de uma vez. Escolha o modo automático para seguir o idioma do FM ou selecione um idioma para os mods.",
     "pricing_h": "Preços",
     "per_month": "/ mês",
     "krw_note": "₩14,900 / mês para compradores coreanos na Polar.",
@@ -108,9 +116,9 @@
       "BepInEx 6 instalado no jogo.",
       "Uma conexão com a internet pelo menos uma vez a cada 5 dias (veja abaixo)."
     ],
-    "multiplayer_note": "Funciona em carreiras solo e nas carreiras multijogador online do FM.",
+    "multiplayer_note": "Os recursos online dependem do plugin e das configurações do anfitrião. No Super Vacation, apenas os atalhos da caixa de entrada Espaço e Ctrl+Espaço estão disponíveis online.",
     "updates_h": "Como funcionam as atualizações",
-    "updates_p": "Os mods são atualizados regularmente. Por enquanto, uma versão mais antiga continua funcionando por 5 dias depois que uma mais nova é publicada, e cada mod precisa ficar online pelo menos uma vez a cada 5 dias. Quando uma atualização é necessária, o rótulo do mod fica vermelho; baixe a nova versão no Patreon ou no seu portal do cliente da Polar.",
+    "updates_p": "Os quatro plugins de jogo verificam atualizações online pelo menos uma vez a cada cinco dias. Cinco dias após o lançamento de uma nova versão, as versões antigas deixam de aceitar novas operações. Baixe as atualizações no Patreon ou no portal de cliente do Polar.",
     "updates_privacy": "A verificação de atualizações apenas baixa, por HTTPS, uma pequena lista pública e anônima de versões. Os mods não coletam dados pessoais. Veja a <a href=\"privacy.html\">política de privacidade</a>.",
     "support_h": "Suporte",
     "support_p": "Dúvidas, problemas ou pedidos de reembolso:",
@@ -155,11 +163,11 @@
           ],
           [
             "Ordene a equipe por função",
-            "classifique a Base de Dados de Funcionários por quão bem cada pessoa se encaixa em uma função antes de contratar."
+            "Defina um corte de 1 a 20 para funções adicionais nas listas da comissão técnica (15 por padrão). Você também pode aplicá-lo ao ordenar o recrutamento da comissão técnica por função."
           ],
           [
             "Olhada rápida",
-            "Ctrl+Alt+X mostra todas as notas meta por um minuto."
+            "Ctrl+Alt+X exibe por um minuto todas as notas meta compatíveis, incluindo as ocultas. Depois, restaura suas configurações de exibição."
           ],
           [
             "Médias do elenco",
@@ -295,8 +303,8 @@
             "fique com a melhor de várias tentativas por placar ou xG, ou repita até um empate, uma vitória ou uma vitória por uma margem definida."
           ],
           [
-            "Opção de Resultado Instantâneo",
-            "partidas jogadas assim contam para as suas estatísticas de treinador."
+            "Resultado Instantâneo",
+            "As partidas oficiais entram no seu histórico como treinador. Se for preciso incluir jogadores aptos de equipes ocultas para completar a escalação, Super Vacation restaura seus filtros de elenco antes de confirmar a equipe."
           ],
           [
             "Teste de táticas",
@@ -325,7 +333,7 @@
           ],
           [
             "Negociações em série",
-            "Selecione vários jogadores em uma lista preferencial ou na base de dados para negociar com cada um em sequência."
+            "Negocie com vários jogadores de uma lista de observação ou da base de dados de jogadores. Na lista de observação, os casos concluídos vão para listas de resultados. Se a conversa com o empresário não puder ser concluída, Super Vacation pode restaurar o jogo salvo e fazer uma proposta direta quando o FM permitir."
           ]
         ]
       },
@@ -357,7 +365,12 @@
     ],
     "video_h": "Veja os mods em ação",
     "video_title": "Vídeo de apresentação do Laur's Mods",
-    "video_link": "Assistir no YouTube"
+    "video_link": "Assistir no YouTube",
+    "tutorials": {
+      "better_ai": "Vídeo sobre como usar o Better AI",
+      "first_xi": "Vídeo de como usar o First XI",
+      "save_my_time": "Vídeo sobre como usar o Save My Time"
+    }
   },
   "terms": {
     "title": "Termos de serviço",

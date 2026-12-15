@@ -21,7 +21,7 @@
     "title": "Laur's Mods: Football Manager 27 (PC) için pluginler",
     "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation ve Laur Mods Localizations, PC'deki Football Manager 27 için BepInEx 6 pluginleri. Aylık $10 üyelik.",
     "h1": "Football Manager 27'yi daha akıllı ve daha hızlı oynatan pluginler",
-    "lead": "Laur's Mods, PC'deki Football Manager 27 için beş BepInEx 6 pluginin en güncel sürümlerine erişim sağlayan aylık bir üyeliktir: Better AI, First XI, Save My Time, Super Vacation ve Laur Mods Localizations. Tek oyunculu kariyerlerde ve FM'nin çevrimiçi çok oyunculu kariyerlerinde çalışırlar.",
+    "lead": "Laur's Mods, PC'deki Football Manager 27 için beş BepInEx 6 pluginin en güncel sürümlerine erişim sağlayan aylık bir üyeliktir: Better AI, First XI, Save My Time, Super Vacation ve Laur Mods Localizations.",
     "btn_patreon": "Patreon'da katıl",
     "btn_patreon_small": "$10/ay",
     "btn_polar": "Polar ile satın al",
@@ -79,6 +79,14 @@
             "Kulüp listesini boş bırakırsanız Better AI bütçesi ve itibarı uygun en fazla sekiz kulübü teklif vermeye davet eder."
           ],
           [
+            "Otomatik TransferRoom teklifleri",
+            "FM 27.2’de oyuncuları transfer veya kiralık listesine ekleyerek ilgili teklifleri TransferRoom üzerinden otomatik gönderin. Birden fazla oyuncuyu aynı anda seçebilirsiniz."
+          ],
+          [
+            "Kiralık gönderme desteği",
+            "Varsayılan olarak açıktır. Better AI, oyuncunun yeteneğine ve mevkisindeki rekabete bakarak daha fazla süre alabileceği kiralık kulüpleri arar."
+          ],
+          [
             "Yapay zekâ usulü oyuncu değerlemeleri",
             "oyuncularınız, yapay zekânın kendi oyuncularını değerlediği gibi değerlenir. Oyuncu alırken gerçek kullanıcılar için uygulanan fiyat çarpanlarını kaldırabilirsiniz."
           ],
@@ -97,7 +105,7 @@
     "save_my_time_intro": "Kulübün tekrarlayan işleri için tek bir düğme: aşağıdakilerin hepsi tüm kadrolara aynı anda uygulanabilir.",
     "super_vacation_intro": "Tek maç oynayın veya sezonu simüle edin. Kadro rotasyonunu, sözleşme görüşmelerini ve karar gerektiren mesajların nasıl ele alınacağını ayarlayın.",
     "localizations_p1": "Her mod 12 dilde: İngilizce, Çince (Basitleştirilmiş), Türkçe, Fransızca, Korece, Almanca, İspanyolca, İtalyanca, Portekizce (Brezilya), Lehçe, Romence ve Rusça.",
-    "localizations_p2": "FM'in başlık çubuğundaki bir dil düğmesi tüm modların dilini aynı anda değiştirir; modlar isterse FM'in kendi dilini de takip eder.",
+    "localizations_p2": "Başlık çubuğundaki dil seçici, yüklü tüm modların dilini aynı anda değiştirir. FM’nin dilini kullanmak için otomatik seçeneğini belirleyin veya modlar için bir dil seçin.",
     "pricing_h": "Fiyatlandırma",
     "per_month": "/ ay",
     "krw_note": "Polar'daki Koreli alıcılar için ayda ₩14,900.",
@@ -108,9 +116,9 @@
       "Oyuna kurulmuş BepInEx 6.",
       "En az 5 günde bir internet bağlantısı (aşağıya bakın)."
     ],
-    "multiplayer_note": "Tek oyunculu kariyerlerde ve FM'nin çevrimiçi çok oyunculu kariyerlerinde çalışır.",
+    "multiplayer_note": "Çevrimiçi özellikler eklentiye ve sunucu sahibinin ayarlarına bağlıdır. Super Vacation’da çevrimiçi olarak yalnızca gelen kutusu kısayolları Boşluk ve Ctrl+Boşluk kullanılabilir.",
     "updates_h": "Güncellemeler nasıl işler",
-    "updates_p": "Modlar düzenli olarak güncellenir. Şimdilik eski bir sürüm, daha yeni bir sürüm yayımlandıktan sonra 5 gün boyunca çalışmaya devam eder ve her modun en az 5 günde bir çevrimiçi olması gerekir. Güncelleme zamanı geldiğinde modun etiketi kırmızıya döner; yeni sürümü Patreon'dan veya Polar müşteri portalınızdan indirin.",
+    "updates_p": "Dört oynanış eklentisi en az beş günde bir çevrimiçi güncelleme kontrolü yapar. Yeni sürüm yayımlandıktan beş gün sonra eski sürümler yeni işlem kabul etmez. Güncellemeleri Patreon veya Polar müşteri portalınızdan indirin.",
     "updates_privacy": "Güncelleme kontrolü yalnızca küçük, anonim ve herkese açık bir sürüm listesini HTTPS üzerinden indirir. Modlar kişisel veri toplamaz. Bkz. <a href=\"privacy.html\">gizlilik politikası</a>.",
     "support_h": "Destek",
     "support_p": "Sorular, sorunlar veya iade talepleri için:",
@@ -155,11 +163,11 @@
           ],
           [
             "Personeli göreve göre sırala",
-            "işe almadan önce Personel Veri Tabanı'nı her kişinin bir göreve ne kadar uyduğuna göre sıralayın."
+            "Personel listelerindeki ek görevler için 1 ile 20 arasında bir alt sınır belirleyin (varsayılan 15). Personel alımında göreve göre sıralarken de bu sınırı uygulayabilirsiniz."
           ],
           [
             "Hızlı bakış",
-            "Ctrl+Alt+X tüm meta puanlarını bir dakika boyunca gösterir."
+            "Ctrl+Alt+X, gizli olanlar dahil desteklenen tüm meta puanları bir dakika boyunca gösterir ve ardından görüntüleme ayarlarınızı geri yükler."
           ],
           [
             "Kadro ortalamaları",
@@ -295,8 +303,8 @@
             "skora veya xG'ye göre birkaç denemenin en iyisini tutun ya da beraberlik, galibiyet veya belirli farkla galibiyet gelene kadar tekrarlayın."
           ],
           [
-            "Sonucu Göster seçeneği",
-            "bu şekilde oynanan maçlar menajer istatistiklerinize sayılır."
+            "Sonucu Göster",
+            "Resmî maçlar menajerlik istatistiklerinize eklenir. Kadroyu tamamlamak için gizli takımlardan uygun oyuncular gerekirse Super Vacation, kadroyu göndermeden önce filtrelerinizi geri yükler."
           ],
           [
             "Taktik testi",
@@ -325,7 +333,7 @@
           ],
           [
             "Toplu sözleşme görüşmeleri",
-            "Kısa listeden veya oyuncu veri tabanından birden fazla oyuncu seçerek her biriyle sırayla görüşün."
+            "Kısa listeden veya oyuncu veritabanından birden fazla oyuncuyla görüşün. Kısa listede işlemi tamamlanan oyuncular sonuç listelerine taşınır. Menajer görüşmesi tamamlanamazsa Super Vacation, kaydı geri yükleyip FM izin verdiğinde doğrudan teklif yapabilir."
           ]
         ]
       },
@@ -357,7 +365,12 @@
     ],
     "video_h": "Modları iş başında görün",
     "video_title": "Laur's Mods tanıtım videosu",
-    "video_link": "YouTube'da izle"
+    "video_link": "YouTube'da izle",
+    "tutorials": {
+      "better_ai": "Better AI kullanım videosu",
+      "first_xi": "First XI kullanım videosu",
+      "save_my_time": "Save My Time kullanım videosu"
+    }
   },
   "terms": {
     "title": "Hizmet şartları",

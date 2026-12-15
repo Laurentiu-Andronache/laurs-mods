@@ -21,7 +21,7 @@
     "title": "Laur's Mods: pluginy do Football Managera 27 (PC)",
     "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation i Laur Mods Localizations, pluginy BepInEx 6 do Football Managera 27 na PC. Członkostwo za $10/miesiąc.",
     "h1": "Pluginy, dzięki którym Football Manager 27 jest mądrzejszy i szybszy w grze",
-    "lead": "Laur's Mods to miesięczne członkostwo, które daje dostęp do najnowszych wersji pięciu pluginów BepInEx 6 do Football Managera 27 na PC: Better AI, First XI, Save My Time, Super Vacation i Laur Mods Localizations. Działają w karierach jednoosobowych oraz w karierach online dla wielu graczy w FM.",
+    "lead": "Laur's Mods to miesięczne członkostwo, które daje dostęp do najnowszych wersji pięciu pluginów BepInEx 6 do Football Managera 27 na PC: Better AI, First XI, Save My Time, Super Vacation i Laur Mods Localizations.",
     "btn_patreon": "Dołącz na Patreonie",
     "btn_patreon_small": "$10/miesiąc",
     "btn_polar": "Kup przez Polar",
@@ -79,6 +79,14 @@
             "Zostaw pustą listę klubów, a Better AI zaprosi do ośmiu klubów o odpowiednim budżecie i reputacji."
           ],
           [
+            "Automatyczne oferty przez TransferRoom",
+            "W FM 27.2 wystaw graczy na listę transferową lub listę wypożyczeń, aby automatycznie rozesłać odpowiednie oferty przez TransferRoom. Możesz zaznaczyć kilku graczy naraz."
+          ],
+          [
+            "Pomoc w wypożyczaniu zawodników do innych klubów",
+            "Domyślnie włączona. Better AI szuka klubów, w których wypożyczony gracz ma większe szanse na grę, biorąc pod uwagę jego umiejętności i rywalizację o miejsce w składzie."
+          ],
+          [
             "Wyceny zawodników w stylu AI",
             "Twoi zawodnicy są wyceniani tak, jak AI wycenia własnych. Przy zakupie możesz wyłączyć mnożniki cen stosowane wobec menedżerów sterowanych przez graczy."
           ],
@@ -97,7 +105,7 @@
     "save_my_time_intro": "Jeden przycisk do powtarzalnej pracy w klubie: wszystko poniżej można zastosować do wszystkich kadr naraz.",
     "super_vacation_intro": "Rozegraj jeden mecz lub symuluj cały sezon. Wybierz zasady rotacji, negocjowania kontraktów i obsługi wiadomości wymagających decyzji.",
     "localizations_p1": "Każdy mod w 12 językach: angielskim, chińskim (uproszczonym), tureckim, francuskim, koreańskim, niemieckim, hiszpańskim, włoskim, portugalskim (Brazylia), polskim, rumuńskim i rosyjskim.",
-    "localizations_p2": "Przycisk języka na pasku tytułu FM przełącza wszystkie mody naraz albo mody po prostu podążają za językiem FM.",
+    "localizations_p2": "Selektor języka na pasku tytułowym zmienia język wszystkich zainstalowanych modów jednocześnie. Wybierz ustawienie automatyczne, aby używać języka FM, albo ustaw język modów.",
     "pricing_h": "Cennik",
     "per_month": "/ miesiąc",
     "krw_note": "₩14,900 / miesiąc dla koreańskich kupujących na Polar.",
@@ -108,9 +116,9 @@
       "BepInEx 6 zainstalowany w grze.",
       "Połączenie z internetem co najmniej raz na 5 dni (patrz niżej)."
     ],
-    "multiplayer_note": "Działa w karierach jednoosobowych oraz w karierach online dla wielu graczy w FM.",
+    "multiplayer_note": "Funkcje online zależą od pluginu i ustawień gospodarza. W Super Vacation online dostępne są tylko skróty skrzynki odbiorczej Spacja i Ctrl+Spacja.",
     "updates_h": "Jak działają aktualizacje",
-    "updates_p": "Mody są regularnie aktualizowane. Na razie starsza wersja działa jeszcze przez 5 dni po opublikowaniu nowszej, a każdy mod musi połączyć się z internetem co najmniej raz na 5 dni. Gdy aktualizacja jest wymagana, etykieta moda zmienia kolor na czerwony; pobierz nową wersję z Patreona lub ze swojego portalu klienta Polar.",
+    "updates_p": "Cztery pluginy wpływające na rozgrywkę sprawdzają aktualizacje online co najmniej raz na pięć dni. Starsze wersje przestają przyjmować nowe operacje pięć dni po wydaniu nowszej wersji. Pobierz aktualizację z Patreona lub portalu klienta Polar.",
     "updates_privacy": "Sprawdzanie aktualizacji pobiera przez HTTPS wyłącznie niewielką, anonimową, publiczną listę wersji. Mody nie zbierają danych osobowych. Zobacz <a href=\"privacy.html\">politykę prywatności</a>.",
     "support_h": "Wsparcie",
     "support_p": "Pytania, problemy lub prośby o zwrot:",
@@ -155,11 +163,11 @@
           ],
           [
             "Sortowanie sztabu według posady",
-            "uszereguj Bazę danych sztabu według tego, jak dobrze każda osoba pasuje do posady, zanim kogoś zatrudnisz."
+            "Ustaw próg od 1 do 20 dla dodatkowych ról na listach sztabu (domyślnie 15). Możesz go też stosować przy sortowaniu kandydatów do sztabu według roli."
           ],
           [
             "Szybki podgląd",
-            "Ctrl+Alt+X pokazuje wszystkie oceny meta przez minutę."
+            "Ctrl+Alt+X pokazuje przez minutę wszystkie obsługiwane oceny meta, również ukryte, po czym przywraca ustawienia widoku."
           ],
           [
             "Średnie kadry",
@@ -295,8 +303,8 @@
             "zachowaj najlepszą z kilku prób według wyniku lub xG albo powtarzaj do remisu, zwycięstwa lub zwycięstwa o ustaloną różnicę."
           ],
           [
-            "Opcja Natychmiastowy wynik",
-            "mecze rozegrane w ten sposób liczą się do Twoich statystyk menedżera."
+            "Natychmiastowy wynik",
+            "Oficjalne mecze wliczają się do bilansu menedżera. Jeśli do uzupełnienia składu potrzeba uprawnionych zawodników z ukrytych zespołów, Super Vacation przywraca filtry kadry przed zgłoszeniem składu."
           ],
           [
             "Testowanie taktyk",
@@ -325,7 +333,7 @@
           ],
           [
             "Negocjacje seryjne",
-            "Zaznacz kilku piłkarzy na liście życzeń lub w bazie zawodników, aby negocjować z każdym po kolei."
+            "Negocjuj z kilkoma graczami z listy życzeń lub bazy zawodników. Z listy życzeń gracze po zakończeniu rozmów trafiają na listy wynikowe. Gdy nie da się dokończyć rozmowy z agentem, Super Vacation może przywrócić zapis i od razu złożyć ofertę, jeśli FM na to pozwala."
           ]
         ]
       },
@@ -357,7 +365,12 @@
     ],
     "video_h": "Zobacz mody w akcji",
     "video_title": "Film prezentacyjny Laur's Mods",
-    "video_link": "Obejrzyj na YouTube"
+    "video_link": "Obejrzyj na YouTube",
+    "tutorials": {
+      "better_ai": "Film o tym, jak korzystać z Better AI",
+      "first_xi": "Film o obsłudze First XI",
+      "save_my_time": "Poradnik wideo do Save My Time"
+    }
   },
   "terms": {
     "title": "Regulamin usługi",

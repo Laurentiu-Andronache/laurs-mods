@@ -21,7 +21,7 @@
     "title": "Laur's Mods：《足球经理27》（PC）插件",
     "description": "Laur's Mods：Better AI、First XI、Save My Time、Super Vacation 和 Laur Mods Localizations，适用于 PC 版《足球经理27》的 BepInEx 6 插件。每月 $10 会员。",
     "h1": "让《足球经理27》玩起来更聪明、更高效的插件",
-    "lead": "Laur's Mods 是一项月度会员服务，可获取适用于 PC 版《足球经理27》的五款 BepInEx 6 插件的最新版本：Better AI、First XI、Save My Time、Super Vacation 和 Laur Mods Localizations。它们既可用于单人生涯，也可用于 FM 的在线多人生涯。",
+    "lead": "Laur's Mods 是一项月度会员服务，可获取适用于 PC 版《足球经理27》的五款 BepInEx 6 插件的最新版本：Better AI、First XI、Save My Time、Super Vacation 和 Laur Mods Localizations。",
     "btn_patreon": "在 Patreon 加入",
     "btn_patreon_small": "$10/月",
     "btn_polar": "通过 Polar 购买",
@@ -79,6 +79,14 @@
             "将俱乐部列表留空，Better AI 会邀请最多八家预算和声望合适的俱乐部报价。"
           ],
           [
+            "TransferRoom 自动报价",
+            "在 FM 27.2 中，将球员挂牌出售或外租即可通过 TransferRoom 自动发出相应报价，也可一次选择多名球员。"
+          ],
+          [
+            "协助租出球员",
+            "默认开启。Better AI 会根据球员能力和位置竞争情况，寻找更有机会让他出场的租借俱乐部。"
+          ],
+          [
             "AI 式球员估值",
             "你的球员会按 AI 估值自家球员的方式来估值。买人时，你可以取消针对真人教练的价格倍率。"
           ],
@@ -97,7 +105,7 @@
     "save_my_time_intro": "一个按钮搞定俱乐部的重复性工作：下面的所有内容都可以一次性应用到每支球队。",
     "super_vacation_intro": "只踢一场比赛，或模拟整个赛季。自行设置阵容轮换、合同谈判以及需要决策的收件箱消息的处理方式。",
     "localizations_p1": "每个模组都支持 12 种语言：英语、简体中文、土耳其语、法语、韩语、德语、西班牙语、意大利语、葡萄牙语（巴西）、波兰语、罗马尼亚语和俄语。",
-    "localizations_p2": "FM 标题栏中的语言按钮可一次切换所有模组，或者让模组直接跟随 FM 自身的语言。",
+    "localizations_p2": "标题栏上的语言选择器可同时切换所有已安装模组的语言。选择自动即可跟随 FM 语言，也可以为模组指定语言。",
     "pricing_h": "价格",
     "per_month": "/ 月",
     "krw_note": "通过 Polar 购买的韩国用户：₩14,900 / 月。",
@@ -108,9 +116,9 @@
       "游戏中已安装 BepInEx 6。",
       "至少每 5 天联网一次（见下文）。"
     ],
-    "multiplayer_note": "适用于单人生涯和 FM 的在线多人生涯。",
+    "multiplayer_note": "在线功能取决于插件和主机设置。Super Vacation 在线仅支持空格键和 Ctrl+空格键这两个收件箱快捷键。",
     "updates_h": "更新机制",
-    "updates_p": "模组会定期更新。目前，新版本发布后，旧版本可继续使用 5 天，且每款模组至少每 5 天需要联网一次。当需要更新时，模组的标签会变红；请从 Patreon 或你的 Polar 客户门户下载新版本。",
+    "updates_p": "四款玩法插件至少每五天联网检查一次更新。新版发布五天后，旧版将无法启动新的操作。请通过 Patreon 或 Polar 客户门户下载更新。",
     "updates_privacy": "更新检查仅通过 HTTPS 下载一份小型的匿名公开版本列表。模组不会收集个人数据。请参阅<a href=\"privacy.html\">隐私政策</a>。",
     "support_h": "支持",
     "support_p": "问题、故障或退款请求：",
@@ -155,11 +163,11 @@
           ],
           [
             "按岗位排序职员",
-            "在聘用之前，按每个人对某一岗位的适配程度为职员数据库排名。"
+            "将职员列表中额外岗位的显示门槛设为 1 至 20（默认为 15）。在职员招募页面按岗位排序时，也可以应用此门槛。"
           ],
           [
             "速览",
-            "Ctrl+Alt+X 显示所有 Meta 评级，持续一分钟。"
+            "按 Ctrl+Alt+X 可在一分钟内显示所有受支持的实战评分，包括已隐藏的评分，之后会恢复原有显示设置。"
           ],
           [
             "阵容平均分",
@@ -295,8 +303,8 @@
             "按比分或 xG 在多次尝试中保留最佳结果，或不断重赛直到打平、获胜或以设定的净胜球数获胜。"
           ],
           [
-            "跳过比赛选项",
-            "以这种方式进行的比赛会计入你的主教练统计数据。"
+            "跳过比赛",
+            "正式比赛计入你的主教练战绩。如果补全阵容时需要从隐藏梯队调用符合资格的球员，Super Vacation 会在提交名单前恢复原有的球队筛选条件。"
           ],
           [
             "战术测试",
@@ -325,7 +333,7 @@
           ],
           [
             "批量谈判",
-            "在候选名单或球员数据库中多选球员，依次与他们谈判合同。"
+            "可从候选名单或球员数据库选择多名球员进行谈判。候选名单中处理完毕的球员会移到相应的结果名单。如果无法完成经纪人对话，Super Vacation 可恢复存档，并在 FM 允许时直接开出报价。"
           ]
         ]
       },
@@ -357,7 +365,12 @@
     ],
     "video_h": "观看模组实际效果",
     "video_title": "Laur's Mods 介绍视频",
-    "video_link": "在 YouTube 上观看"
+    "video_link": "在 YouTube 上观看",
+    "tutorials": {
+      "better_ai": "Better AI 使用教学视频",
+      "first_xi": "First XI 使用教程视频",
+      "save_my_time": "Save My Time 使用教程视频"
+    }
   },
   "terms": {
     "title": "服务条款",

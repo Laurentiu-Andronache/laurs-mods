@@ -21,7 +21,7 @@
     "title": "Laur's Mods: pluginuri pentru Football Manager 27 (PC)",
     "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation și Laur Mods Localizations, pluginuri BepInEx 6 pentru Football Manager 27 pe PC. Abonament de $10/lună.",
     "h1": "Pluginuri care fac Football Manager 27 mai inteligent și mai rapid de jucat",
-    "lead": "Laur's Mods este un abonament lunar care îți oferă cele mai noi versiuni ale a cinci pluginuri BepInEx 6 pentru Football Manager 27 pe PC: Better AI, First XI, Save My Time, Super Vacation și Laur Mods Localizations. Funcționează în carierele single-player și în carierele multiplayer online din FM.",
+    "lead": "Laur's Mods este un abonament lunar care îți oferă cele mai noi versiuni ale a cinci pluginuri BepInEx 6 pentru Football Manager 27 pe PC: Better AI, First XI, Save My Time, Super Vacation și Laur Mods Localizations.",
     "btn_patreon": "Alătură-te pe Patreon",
     "btn_patreon_small": "$10/lună",
     "btn_polar": "Cumpără cu Polar",
@@ -79,6 +79,14 @@
             "Lasă lista goală și Better AI invită până la opt cluburi cu bugetul și reputația potrivite."
           ],
           [
+            "Oferte automate prin TransferRoom",
+            "În FM 27.2, pune jucătorii pe lista de transferuri sau de împrumuturi pentru a trimite automat ofertele corespunzătoare prin TransferRoom. Poți selecta mai mulți jucători deodată."
+          ],
+          [
+            "Ajutor la împrumutarea jucătorilor către alte cluburi",
+            "Activată implicit. Better AI caută cluburi unde jucătorul împrumutat are șanse mai bune să prindă minute, ținând cont de nivelul său și de concurența pe post."
+          ],
+          [
             "Evaluări ale jucătorilor în stilul AI-ului",
             "jucătorii tăi sunt evaluați la fel cum AI-ul își evaluează jucătorii proprii. Când cumperi, poți elimina multiplicatorii de preț aplicați managerilor umani."
           ],
@@ -97,7 +105,7 @@
     "save_my_time_intro": "Un singur buton pentru munca repetitivă a clubului: tot ce urmează poate fi aplicat tuturor loturilor deodată.",
     "super_vacation_intro": "Joacă un meci sau simulează un sezon. Alege cum rotești lotul, negociezi contractele și răspunzi la mesajele care cer o decizie.",
     "localizations_p1": "Fiecare mod în 12 limbi: engleză, chineză (simplificată), turcă, franceză, coreeană, germană, spaniolă, italiană, portugheză (Brazilia), poloneză, română și rusă.",
-    "localizations_p2": "Un buton de limbă din bara de titlu a FM schimbă toate modurile deodată, sau modurile urmează pur și simplu limba FM.",
+    "localizations_p2": "Selectorul de limbă din bara de titlu schimbă simultan limba tuturor modurilor instalate. Cu Auto, modurile urmează limba din FM. Poți alege și o limbă pentru moduri.",
     "pricing_h": "Prețuri",
     "per_month": "/ lună",
     "krw_note": "₩14,900 / lună pentru cumpărătorii din Coreea pe Polar.",
@@ -108,9 +116,9 @@
       "BepInEx 6 instalat în joc.",
       "O conexiune la internet cel puțin o dată la 5 zile (vezi mai jos)."
     ],
-    "multiplayer_note": "Funcționează în carierele single-player și în carierele multiplayer online din FM.",
+    "multiplayer_note": "Funcțiile online depind de plugin și de setările gazdei. În Super Vacation, online sunt disponibile doar scurtăturile Space și Ctrl+Space pentru inbox.",
     "updates_h": "Cum funcționează actualizările",
-    "updates_p": "Modurile sunt actualizate periodic. Deocamdată, o versiune mai veche continuă să funcționeze 5 zile după publicarea uneia mai noi, iar fiecare mod trebuie să se conecteze la internet cel puțin o dată la 5 zile. Când o actualizare este scadentă, eticheta modului devine roșie; descarcă noua versiune de pe Patreon sau din portalul tău de client Polar.",
+    "updates_p": "Cele patru pluginuri de joc verifică online actualizările cel puțin o dată la cinci zile. Versiunile vechi nu mai acceptă operațiuni noi la cinci zile după publicarea unei versiuni mai recente. Descarcă actualizările de pe Patreon sau din portalul de client Polar.",
     "updates_privacy": "Verificarea actualizărilor descarcă doar o mică listă publică și anonimă de versiuni, prin HTTPS. Modurile nu colectează date personale. Vezi <a href=\"privacy.html\">politica de confidențialitate</a>.",
     "support_h": "Asistență",
     "support_p": "Întrebări, probleme sau cereri de rambursare:",
@@ -155,11 +163,11 @@
           ],
           [
             "Sortarea staffului după rol",
-            "clasează Staff Database după cât de bine se potrivește fiecare persoană unui rol, înainte să angajezi."
+            "Setează un prag între 1 și 20 pentru rolurile suplimentare din listele de staff (implicit 15). Îl poți aplica și când sortezi Staff Recruitment după rol."
           ],
           [
             "Privire rapidă",
-            "Ctrl+Alt+X afișează toate evaluările meta timp de un minut."
+            "Ctrl+Alt+X afișează timp de un minut toate scorurile meta disponibile, inclusiv cele ascunse, apoi revine la setările tale de afișare."
           ],
           [
             "Mediile lotului",
@@ -295,8 +303,8 @@
             "păstrează cea mai bună dintre mai multe încercări după scor sau xG, sau reîncearcă până la un egal, o victorie sau o victorie la o anumită diferență."
           ],
           [
-            "Opțiunea Rezultat instant",
-            "meciurile jucate astfel se numără în statisticile tale de antrenor."
+            "Rezultat instant",
+            "Meciurile oficiale intră în palmaresul tău de antrenor. Dacă are nevoie de jucători eligibili din echipe ascunse pentru a completa formula, Super Vacation îți restabilește filtrele înainte de a trimite echipa."
           ],
           [
             "Testarea tacticilor",
@@ -325,7 +333,7 @@
           ],
           [
             "Negocieri în serie",
-            "Selectează mai mulți jucători dintr-o listă de urmărire sau din baza de date pentru a negocia pe rând cu fiecare."
+            "Negociază cu mai mulți jucători dintr-un shortlist sau din Player Database. Pe shortlist, jucătorii procesați ajung în listele de rezultate. Dacă discuția cu agentul nu poate fi încheiată, Super Vacation poate reveni la salvare și trece direct la ofertă când FM permite."
           ]
         ]
       },
@@ -357,7 +365,12 @@
     ],
     "video_h": "Vezi modurile în acțiune",
     "video_title": "Videoclip de prezentare Laur's Mods",
-    "video_link": "Vezi pe YouTube"
+    "video_link": "Vezi pe YouTube",
+    "tutorials": {
+      "better_ai": "Video despre cum se folosește Better AI",
+      "first_xi": "Ghid video pentru First XI",
+      "save_my_time": "Tutorial video pentru Save My Time"
+    }
   },
   "terms": {
     "title": "Termeni și condiții",
