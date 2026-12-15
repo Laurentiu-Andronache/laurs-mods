@@ -134,7 +134,7 @@
           ],
           [
             "Scouting und die Spielerdatenbank",
-            "dieselben Werte in der Spielerdatenbank, in Auswahllisten, Scoutberichten und Spielerprofilen; in Einzelspieler-Karrieren gehen Suchen in der Spielerdatenbank über das Limit von 10.000 Spielern in FM hinaus."
+            "dieselben Werte in der Spielerdatenbank, in Auswahllisten, Scoutberichten und Spielerprofilen. Mit aktivierten Meta-Bewertungen für die Rekrutierung kann die Spielerdatenbank in Einzelspieler-Karrieren auf unterstützten Windows-Versionen von FM über Steam mehr als 10.000 Treffer anzeigen."
           ],
           [
             "Mitarbeiterwerte",
@@ -256,7 +256,7 @@
           ],
           [
             "Verträge normalisieren",
-            "setzt die Gehälter der ersten Mannschaft auf eine von Ihnen gewählte Gehaltssumme, nach Fähigkeit verteilt (mit dem In-Game Editor von FM)."
+            "setzt die Gehälter der ersten Mannschaft auf eine von Ihnen gewählte Gehaltssumme, nach Fähigkeit verteilt (mit dem In-Game Editor von FM). Auf unterstützten Windows-Versionen von FM über Steam lassen sich auch Treueprämien und unterstützte Geldprämien entfernen."
           ],
           [
             "Aufgeräumte Ansichten",

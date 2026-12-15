@@ -134,7 +134,7 @@
           ],
           [
             "Recrutement et Base de données des joueurs",
-            "les mêmes notes dans la Base de données des joueurs, les présélections, les rapports de recruteurs et les profils de joueurs ; en carrière solo, les recherches dans la Base de données des joueurs dépassent la limite de 10 000 joueurs de FM."
+            "les mêmes notes dans la Base de données des joueurs, les présélections, les rapports de recruteurs et les profils de joueurs. Lorsque les méta-scores de recrutement sont activés, les carrières solo sur les versions Windows de Steam compatibles peuvent afficher plus de 10 000 résultats dans la Base de données des joueurs."
           ],
           [
             "Notes du staff",
@@ -256,7 +256,7 @@
           ],
           [
             "Normaliser les contrats",
-            "fixe les salaires de l'équipe première selon une masse salariale de votre choix, répartie selon le niveau (avec l'éditeur en jeu de FM)."
+            "fixe les salaires de l'équipe première selon une masse salariale de votre choix, répartie selon le niveau (avec l'éditeur en jeu de FM). Sur les versions Windows de Steam compatibles, cette option peut aussi supprimer les primes de fidélité et les primes en espèces prises en charge."
           ],
           [
             "Vues en ordre",

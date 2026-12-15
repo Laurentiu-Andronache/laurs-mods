@@ -134,7 +134,7 @@
           ],
           [
             "Scouting and the Player Database",
-            "the same ratings in the Player Database, shortlists, scout reports and player profiles; in single-player careers Player Database searches go past FM's 10,000-player limit."
+            "the same ratings in the Player Database, shortlists, scout reports and player profiles. With recruitment Meta Scores on, single-player careers on supported Windows Steam builds can show more than 10,000 Player Database results."
           ],
           [
             "Staff ratings",
@@ -256,7 +256,7 @@
           ],
           [
             "Normalize contracts",
-            "sets first-team wages to a payroll you choose, shared out by ability (with FM's In-Game Editor)."
+            "sets first-team wages to a payroll you choose, shared out by ability (with FM's In-Game Editor). On supported Windows Steam builds, it can also remove loyalty bonuses and eligible cash bonuses."
           ],
           [
             "Tidy views",

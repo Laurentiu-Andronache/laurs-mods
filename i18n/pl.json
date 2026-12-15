@@ -134,7 +134,7 @@
           ],
           [
             "Skauting i Baza danych zawodników",
-            "te same oceny w Bazie danych zawodników, na listach życzeń, w raportach scoutów i profilach zawodników; w karierach jednoosobowych wyszukiwanie w Bazie danych zawodników wykracza poza limit 10 000 zawodników w FM."
+            "te same oceny w Bazie danych zawodników, na listach życzeń, w raportach scoutów i profilach zawodników. Po włączeniu metaocen rekrutacji w karierze jednoosobowej na obsługiwanej wersji FM ze Steam dla Windows baza danych zawodników może pokazać ponad 10 000 wyników."
           ],
           [
             "Oceny sztabu",
@@ -256,7 +256,7 @@
           ],
           [
             "Normalizacja kontraktów",
-            "ustawia pensje pierwszego zespołu zgodnie z wybranym przez Ciebie budżetem płac, rozdzielonym według umiejętności (z Edytorem FM)."
+            "ustawia pensje pierwszego zespołu zgodnie z wybranym przez Ciebie budżetem płac, rozdzielonym według umiejętności (z Edytorem FM). W obsługiwanych wersjach FM ze Steam dla Windows można też usunąć premie lojalnościowe i obsługiwane premie pieniężne."
           ],
           [
             "Porządek w widokach",

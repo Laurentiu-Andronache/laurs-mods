@@ -134,7 +134,7 @@
           ],
           [
             "Ojeadores y la base de datos de jugadores",
-            "las mismas valoraciones en la base de datos de jugadores, las preselecciones, los informes de ojeadores y los perfiles de jugador; en partidas de un jugador, las búsquedas en la base de datos de jugadores superan el límite de 10 000 jugadores de FM."
+            "las mismas valoraciones en la base de datos de jugadores, las preselecciones, los informes de ojeadores y los perfiles de jugador. Con las puntuaciones meta de ojeo activadas, las partidas de un jugador en versiones compatibles de Steam para Windows pueden mostrar más de 10 000 resultados en la base de datos de jugadores."
           ],
           [
             "Valoraciones de empleados",
@@ -256,7 +256,7 @@
           ],
           [
             "Normalizar contratos",
-            "fija los sueldos del primer equipo a una masa salarial que elijas, repartida según la calidad (con el Editor del juego de FM)."
+            "fija los sueldos del primer equipo a una masa salarial que elijas, repartida según la calidad (con el Editor del juego de FM). En versiones compatibles de Steam para Windows, también puede eliminar primas de fidelidad y otros incentivos económicos compatibles."
           ],
           [
             "Vistas ordenadas",

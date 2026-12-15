@@ -134,7 +134,7 @@
           ],
           [
             "Gözlemcilik ve Oyuncu Veri Tabanı",
-            "aynı puanlar Oyuncu Veri Tabanı'nda, takip listelerinde, gözlemci raporlarında ve oyuncu profillerinde; tek oyunculu kariyerlerde Oyuncu Veri Tabanı aramaları FM'in 10.000 oyuncu sınırını aşar."
+            "aynı puanlar Oyuncu Veri Tabanı'nda, takip listelerinde, gözlemci raporlarında ve oyuncu profillerinde. Oyuncu alımı meta puanları açıkken, desteklenen Windows Steam sürümlerindeki tek oyunculu kariyerlerde Oyuncu Veri Tabanı 10.000'den fazla sonuç gösterebilir."
           ],
           [
             "Personel puanları",
@@ -256,7 +256,7 @@
           ],
           [
             "Sözleşmeleri normalleştir",
-            "A takım maaşlarını seçtiğiniz bir maaş bütçesine ayarlar ve yeteneğe göre paylaştırır (FM'in Oyun İçi Editörü ile)."
+            "A takım maaşlarını seçtiğiniz bir maaş bütçesine ayarlar ve yeteneğe göre paylaştırır (FM'in Oyun İçi Editörü ile). Desteklenen Windows Steam sürümlerinde sadakat primleri ve uygun nakit primler de kaldırılabilir."
           ],
           [
             "Düzenli görünümler",

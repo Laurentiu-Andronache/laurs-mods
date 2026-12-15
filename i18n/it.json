@@ -134,7 +134,7 @@
           ],
           [
             "Scouting e Database giocatori",
-            "le stesse valutazioni nel Database giocatori, nelle liste, nei rapporti degli osservatori e nei profili dei giocatori; nelle carriere singolo giocatore le ricerche nel Database giocatori superano il limite di 10.000 giocatori di FM."
+            "le stesse valutazioni nel Database giocatori, nelle liste, nei rapporti degli osservatori e nei profili dei giocatori. Con i punteggi meta per il reclutamento attivi, nelle carriere in giocatore singolo sulle versioni supportate di FM per Windows su Steam, il Database giocatori può mostrare più di 10.000 risultati."
           ],
           [
             "Valutazioni dello staff",
@@ -256,7 +256,7 @@
           ],
           [
             "Normalizza contratti",
-            "imposta gli stipendi della prima squadra su un monte ingaggi a tua scelta, distribuito in base all'abilità (con l'Editor di gioco di FM)."
+            "imposta gli stipendi della prima squadra su un monte ingaggi a tua scelta, distribuito in base all'abilità (con l'Editor di gioco di FM). Nelle versioni supportate di FM per Windows su Steam può anche rimuovere i bonus fedeltà e i premi in denaro supportati."
           ],
           [
             "Viste in ordine",

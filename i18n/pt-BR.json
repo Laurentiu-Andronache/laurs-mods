@@ -134,7 +134,7 @@
           ],
           [
             "Observação e a Base de Dados de Jogadores",
-            "as mesmas notas na Base de Dados de Jogadores, nas listas preferenciais, nos relatórios de olheiros e nos perfis de jogadores; em carreiras solo, as buscas na Base de Dados de Jogadores passam do limite de 10.000 jogadores do FM."
+            "as mesmas notas na Base de Dados de Jogadores, nas listas preferenciais, nos relatórios de olheiros e nos perfis de jogadores. Com as notas meta de recrutamento ativadas, as carreiras solo em versões compatíveis do FM no Steam para Windows podem mostrar mais de 10.000 resultados na Base de Dados de Jogadores."
           ],
           [
             "Notas da equipe técnica",
@@ -256,7 +256,7 @@
           ],
           [
             "Normalizar contratos",
-            "define os salários do time principal para uma folha que você escolhe, dividida por capacidade (com o Editor de Jogo do FM)."
+            "define os salários do time principal para uma folha que você escolhe, dividida por capacidade (com o Editor de Jogo do FM). Em versões compatíveis do FM no Steam para Windows, também é possível remover bônus de fidelidade e outros pagamentos extras compatíveis."
           ],
           [
             "Visualizações organizadas",
