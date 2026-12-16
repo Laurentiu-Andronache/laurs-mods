@@ -19,11 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods: plugins for Football Manager 27 (PC)",
-    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation and Laur Mods Localizations, BepInEx 6 plugins for Football Manager 27 on PC. $10/month membership.",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation and Laur Mods Localizations, BepInEx 6 plugins for Football Manager 27 on PC.",
     "h1": "Plugins that make Football Manager 27 smarter and faster to play",
     "lead": "Laur's Mods is a monthly membership that gives you the latest builds of five BepInEx 6 plugins for Football Manager 27 on PC: Better AI, First XI, Save My Time, Super Vacation and Laur Mods Localizations.",
     "btn_patreon": "Join on Patreon",
-    "btn_patreon_small": "$10/month",
+    "btn_patreon_small": "$9.99/month",
     "btn_polar": "Buy with Polar",
     "btn_polar_small": "Card, Kakao Pay, Naver Pay, Korean cards",
     "mods_h": "The mods",
@@ -370,7 +370,11 @@
       "better_ai": "Video on how to use Better AI",
       "first_xi": "Video on how to use First XI",
       "save_my_time": "Video on how to use Save My Time"
-    }
+    },
+    "btn_polar_price": "$10/month",
+    "buy_thanks": "Thank you for supporting my FM27 work!",
+    "buy_renewal": "Monthly subscription. Renews automatically until cancelled.",
+    "buy_cancel": "Cancel anytime through your Patreon or Polar account. Access continues until the end of your paid billing period."
   },
   "terms": {
     "title": "Terms of service",
@@ -389,7 +393,7 @@
       ],
       [
         "3. Price and billing",
-        "<p>The membership costs $10 per month (₩14,900 per month for Korean buyers on Polar), plus any tax the platform applies. It renews automatically each month until you cancel. We will announce price changes in advance; they apply from your next billing period.</p>"
+        "<p>The membership costs $9.99 (Patreon) / $10 (Polar) per month (₩14,900 per month for Korean buyers on Polar), plus any tax the platform applies. It renews automatically each month until you cancel. We will announce price changes in advance; they apply from your next billing period.</p>"
       ],
       [
         "4. Cancellation",
@@ -471,7 +475,7 @@
       ],
       [
         "Email",
-        "<p>If you email us, we use your message and email address only to reply and keep a record of the conversation.</p>"
+        "<p>If you email us, we use your message and email address only to reply and keep a record of the conversation.</p><p>For active Polar members, we use your email address and membership status to send optional release notices. Reply to any notice to opt out. We retain your email address on an opt-out list to respect that choice.</p>"
       ],
       [
         "Your rights",

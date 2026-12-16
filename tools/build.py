@@ -12,7 +12,7 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE_URL = "https://laurentiu-andronache.github.io/laurs-mods/"
-PATREON = "https://www.patreon.com/LaurMods"
+PATREON = "https://www.patreon.com/c/laurmods"
 POLAR = "https://buy.polar.sh/polar_cl_rU31DsLG0XD5K8KkWP06vA6AJAah1IXu6US501orlyj"
 DISCORD = "https://discord.gg/cGh8Tpk8Xj"  # permanent invite; lands in #start-here (free channels; member channels need a role)
 EMAIL_B64 = "bW9jLmxpYW1nQGVoY2Fub3JkbmEudWl0bmVydWFs"  # support address, reversed + base64 so the repo source has no plain address
@@ -209,9 +209,12 @@ def index_page(code):
     cards.append(card("Laur Mods Localizations", esc(t["localizations_p1"]), f'<p>{esc(t["localizations_p2"])}</p>'))
     buy = (
         f'<a class="btn primary" href="{PATREON}">{esc(t["btn_patreon"])}<small>{esc(t["btn_patreon_small"])}</small></a>\n'
-        f'      <a class="btn secondary" href="{POLAR}">{esc(t["btn_polar"])}<small>{esc(t["btn_polar_small"])}</small></a>'
+        f'      <a class="btn secondary" href="{POLAR}">{esc(t["btn_polar"])}<small>{esc(t["btn_polar_price"])} · {esc(t["btn_polar_small"])}</small></a>'
     )
-    buy_short = f'<a class="btn primary" href="{PATREON}">{esc(t["btn_patreon"])}</a> <a class="btn secondary" href="{POLAR}">{esc(t["btn_polar"])}</a>'
+    buy_notice = (
+        f'<p class="buy-notice">{esc(t["buy_thanks"])}<br>'
+        f'<strong>{esc(t["buy_renewal"])}</strong> {esc(t["buy_cancel"])}</p>'
+    )
     return (
         head(code, "index.html", t["title"], t["description"])
         + header(code, "index.html", links)
@@ -223,6 +226,7 @@ def index_page(code):
     <div class="buttons">
       {buy}
     </div>
+    {buy_notice}
   </section>
 
   <section id="mods">
@@ -237,10 +241,10 @@ def index_page(code):
     <h2>{esc(t["pricing_h"])}</h2>
     <div class="grid">
       <div class="card">
-        <p class="price">$10 <span>{esc(t["per_month"])}</span></p>
         <p class="muted">{esc(t["krw_note"])}</p>
         <p>{esc(t["pricing_p"])}</p>
-        <div class="buttons">{buy_short}</div>
+        <div class="buttons">{buy}</div>
+        {buy_notice}
       </div>
       <div class="card">
         <h3>{esc(t["requirements_h"])}</h3>

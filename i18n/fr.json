@@ -19,11 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods : des plugins pour Football Manager 27 (PC)",
-    "description": "Laur's Mods : Better AI, First XI, Save My Time, Super Vacation et Laur Mods Localizations, des plugins BepInEx 6 pour Football Manager 27 sur PC. Abonnement à $10/mois.",
+    "description": "Laur's Mods : Better AI, First XI, Save My Time, Super Vacation et Laur Mods Localizations, des plugins BepInEx 6 pour Football Manager 27 sur PC.",
     "h1": "Des plugins qui rendent Football Manager 27 plus intelligent et plus rapide à jouer",
     "lead": "Laur's Mods est un abonnement mensuel qui vous donne les dernières versions de cinq plugins BepInEx 6 pour Football Manager 27 sur PC : Better AI, First XI, Save My Time, Super Vacation et Laur Mods Localizations.",
     "btn_patreon": "Rejoindre sur Patreon",
-    "btn_patreon_small": "$10/mois",
+    "btn_patreon_small": "$9.99/mois",
     "btn_polar": "Acheter avec Polar",
     "btn_polar_small": "Carte, Kakao Pay, Naver Pay, cartes coréennes",
     "mods_h": "Les mods",
@@ -370,7 +370,11 @@
       "better_ai": "Vidéo sur l’utilisation de Better AI",
       "first_xi": "First XI en vidéo",
       "save_my_time": "Comment utiliser Save My Time en vidéo"
-    }
+    },
+    "btn_polar_price": "$10/mois",
+    "buy_thanks": "Merci de soutenir mon travail sur FM27 !",
+    "buy_renewal": "Abonnement mensuel renouvelé automatiquement jusqu’à résiliation.",
+    "buy_cancel": "Résiliez à tout moment depuis votre compte Patreon ou Polar. Vous gardez l’accès jusqu’à la fin de la période déjà payée."
   },
   "terms": {
     "title": "Conditions d'utilisation",
@@ -389,7 +393,7 @@
       ],
       [
         "3. Prix et facturation",
-        "<p>L'abonnement coûte $10 par mois (₩14,900 par mois pour les acheteurs coréens sur Polar), plus toute taxe appliquée par la plateforme. Il se renouvelle automatiquement chaque mois jusqu'à ce que vous l'annuliez. Nous annoncerons les changements de prix à l'avance ; ils s'appliquent à partir de votre prochaine période de facturation.</p>"
+        "<p>L'abonnement coûte $9.99 (Patreon) / $10 (Polar) par mois (₩14,900 par mois pour les acheteurs coréens sur Polar), plus toute taxe appliquée par la plateforme. Il se renouvelle automatiquement chaque mois jusqu'à ce que vous l'annuliez. Nous annoncerons les changements de prix à l'avance ; ils s'appliquent à partir de votre prochaine période de facturation.</p>"
       ],
       [
         "4. Annulation",
@@ -471,7 +475,7 @@
       ],
       [
         "E-mail",
-        "<p>Si vous nous écrivez, nous utilisons votre message et votre adresse e-mail uniquement pour répondre et conserver une trace de la conversation.</p>"
+        "<p>Si vous nous écrivez, nous utilisons votre message et votre adresse e-mail uniquement pour répondre et conserver une trace de la conversation.</p><p>Si votre abonnement Polar est actif, nous utilisons votre adresse e-mail et le statut de votre abonnement pour vous envoyer des avis facultatifs de mise à jour. Répondez à un avis pour ne plus en recevoir. Nous conservons votre adresse sur une liste d’exclusion pour respecter votre choix.</p>"
       ],
       [
         "Vos droits",

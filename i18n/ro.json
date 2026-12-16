@@ -19,11 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods: pluginuri pentru Football Manager 27 (PC)",
-    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation și Laur Mods Localizations, pluginuri BepInEx 6 pentru Football Manager 27 pe PC. Abonament de $10/lună.",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation și Laur Mods Localizations, pluginuri BepInEx 6 pentru Football Manager 27 pe PC.",
     "h1": "Pluginuri care fac Football Manager 27 mai inteligent și mai rapid de jucat",
     "lead": "Laur's Mods este un abonament lunar care îți oferă cele mai noi versiuni ale a cinci pluginuri BepInEx 6 pentru Football Manager 27 pe PC: Better AI, First XI, Save My Time, Super Vacation și Laur Mods Localizations.",
     "btn_patreon": "Alătură-te pe Patreon",
-    "btn_patreon_small": "$10/lună",
+    "btn_patreon_small": "$9.99/lună",
     "btn_polar": "Cumpără cu Polar",
     "btn_polar_small": "Card, Kakao Pay, Naver Pay, carduri coreene",
     "mods_h": "Modurile",
@@ -370,7 +370,11 @@
       "better_ai": "Video despre cum se folosește Better AI",
       "first_xi": "Ghid video pentru First XI",
       "save_my_time": "Tutorial video pentru Save My Time"
-    }
+    },
+    "btn_polar_price": "$10/lună",
+    "buy_thanks": "Mulțumesc că îmi susții munca la FM27!",
+    "buy_renewal": "Abonament lunar. Se reînnoiește automat până la anulare.",
+    "buy_cancel": "Îl poți anula oricând din contul Patreon sau Polar. Accesul rămâne activ până la sfârșitul perioadei plătite."
   },
   "terms": {
     "title": "Termeni și condiții",
@@ -389,7 +393,7 @@
       ],
       [
         "3. Preț și facturare",
-        "<p>Abonamentul costă $10 pe lună (₩14,900 pe lună pentru cumpărătorii din Coreea pe Polar), plus orice taxă aplicată de platformă. Se reînnoiește automat în fiecare lună până când îl anulezi. Vom anunța din timp modificările de preț; acestea se aplică de la următoarea ta perioadă de facturare.</p>"
+        "<p>Abonamentul costă $9.99 (Patreon) / $10 (Polar) pe lună (₩14,900 pe lună pentru cumpărătorii din Coreea pe Polar), plus orice taxă aplicată de platformă. Se reînnoiește automat în fiecare lună până când îl anulezi. Vom anunța din timp modificările de preț; acestea se aplică de la următoarea ta perioadă de facturare.</p>"
       ],
       [
         "4. Anulare",
@@ -471,7 +475,7 @@
       ],
       [
         "E-mail",
-        "<p>Dacă ne scrii, folosim mesajul și adresa ta de e-mail doar pentru a răspunde și pentru a păstra o evidență a conversației.</p>"
+        "<p>Dacă ne scrii, folosim mesajul și adresa ta de e-mail doar pentru a răspunde și pentru a păstra o evidență a conversației.</p><p>Dacă ai un abonament Polar activ, folosim adresa ta de e-mail și starea abonamentului pentru a trimite notificări opționale despre versiunile noi. Răspunde la orice notificare pentru a renunța. Păstrăm adresa ta pe o listă de excludere pentru a-ți respecta alegerea.</p>"
       ],
       [
         "Drepturile tale",

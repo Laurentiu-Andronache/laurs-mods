@@ -19,11 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods: 풋볼 매니저 27(PC)용 플러그인",
-    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation, Laur Mods Localizations. PC용 풋볼 매니저 27을 위한 BepInEx 6 플러그인입니다. 월 $10 멤버십.",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation, Laur Mods Localizations. PC용 풋볼 매니저 27을 위한 BepInEx 6 플러그인입니다.",
     "h1": "풋볼 매니저 27을 더 똑똑하고 빠르게 즐기게 해 주는 플러그인",
     "lead": "Laur's Mods는 PC용 풋볼 매니저 27을 위한 BepInEx 6 플러그인 다섯 가지(Better AI, First XI, Save My Time, Super Vacation, Laur Mods Localizations)의 최신 빌드를 제공하는 월간 멤버십입니다.",
     "btn_patreon": "Patreon에서 가입",
-    "btn_patreon_small": "월 $10",
+    "btn_patreon_small": "월 $9.99",
     "btn_polar": "Polar로 구매",
     "btn_polar_small": "카드, Kakao Pay, Naver Pay, 국내 카드",
     "mods_h": "모드 소개",
@@ -370,7 +370,11 @@
       "better_ai": "Better AI 사용 방법 동영상",
       "first_xi": "First XI 사용법 영상",
       "save_my_time": "Save My Time 사용법 동영상"
-    }
+    },
+    "btn_polar_price": "월 $10",
+    "buy_thanks": "제 FM27 작업을 후원해 주셔서 감사합니다!",
+    "buy_renewal": "월간 구독입니다. 해지할 때까지 매월 자동으로 갱신됩니다.",
+    "buy_cancel": "Patreon 또는 Polar 계정에서 언제든지 해지할 수 있습니다. 이미 결제한 기간이 끝날 때까지 이용할 수 있습니다."
   },
   "terms": {
     "title": "이용약관",
@@ -389,7 +393,7 @@
       ],
       [
         "3. 가격 및 결제",
-        "<p>멤버십 요금은 월 $10(Polar를 이용하는 한국 구매자는 월 ₩14,900)이며, 플랫폼에서 부과하는 세금이 별도로 붙을 수 있습니다. 해지하기 전까지 매월 자동으로 갱신됩니다. 가격이 바뀔 경우 미리 공지하며, 다음 결제 기간부터 적용됩니다.</p>"
+        "<p>멤버십 요금은 월 $9.99 (Patreon) / $10 (Polar)(Polar를 이용하는 한국 구매자는 월 ₩14,900)이며, 플랫폼에서 부과하는 세금이 별도로 붙을 수 있습니다. 해지하기 전까지 매월 자동으로 갱신됩니다. 가격이 바뀔 경우 미리 공지하며, 다음 결제 기간부터 적용됩니다.</p>"
       ],
       [
         "4. 해지",
@@ -471,7 +475,7 @@
       ],
       [
         "이메일",
-        "<p>이메일을 보내 주시면, 귀하의 메시지와 이메일 주소는 답변하고 대화 기록을 보관하는 용도로만 사용합니다.</p>"
+        "<p>이메일을 보내 주시면, 귀하의 메시지와 이메일 주소는 답변하고 대화 기록을 보관하는 용도로만 사용합니다.</p><p>Polar 멤버십이 활성화된 경우 이메일 주소와 멤버십 상태를 사용해 선택적으로 받을 수 있는 새 버전 알림을 보냅니다. 알림에 답장하여 수신을 거부할 수 있습니다. 수신 거부 요청을 지키기 위해 이메일 주소를 수신 거부 목록에 보관합니다.</p>"
       ],
       [
         "귀하의 권리",

@@ -19,11 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods: plugins para Football Manager 27 (PC)",
-    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation y Laur Mods Localizations, plugins de BepInEx 6 para Football Manager 27 en PC. Suscripción de $10/mes.",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation y Laur Mods Localizations, plugins de BepInEx 6 para Football Manager 27 en PC.",
     "h1": "Plugins que hacen Football Manager 27 más inteligente y más ágil de jugar",
     "lead": "Laur's Mods es una suscripción mensual que te da las últimas versiones de cinco plugins de BepInEx 6 para Football Manager 27 en PC: Better AI, First XI, Save My Time, Super Vacation y Laur Mods Localizations.",
     "btn_patreon": "Unirse en Patreon",
-    "btn_patreon_small": "$10/mes",
+    "btn_patreon_small": "$9.99/mes",
     "btn_polar": "Comprar con Polar",
     "btn_polar_small": "Tarjeta, Kakao Pay, Naver Pay, tarjetas coreanas",
     "mods_h": "Los mods",
@@ -370,7 +370,11 @@
       "better_ai": "Vídeo sobre cómo usar Better AI",
       "first_xi": "Vídeo sobre cómo usar First XI",
       "save_my_time": "Vídeo sobre cómo usar Save My Time"
-    }
+    },
+    "btn_polar_price": "$10/mes",
+    "buy_thanks": "¡Gracias por apoyar mi trabajo en FM27!",
+    "buy_renewal": "Suscripción mensual. Se renueva automáticamente hasta que la canceles.",
+    "buy_cancel": "Puedes cancelarla en cualquier momento desde tu cuenta de Patreon o Polar. Tendrás acceso hasta el final del período ya pagado."
   },
   "terms": {
     "title": "Términos del servicio",
@@ -389,7 +393,7 @@
       ],
       [
         "3. Precio y facturación",
-        "<p>La suscripción cuesta $10 al mes (₩14,900 al mes para compradores coreanos en Polar), más los impuestos que aplique la plataforma. Se renueva automáticamente cada mes hasta que la canceles. Anunciaremos con antelación los cambios de precio; se aplican a partir de tu siguiente periodo de facturación.</p>"
+        "<p>La suscripción cuesta $9.99 (Patreon) / $10 (Polar) al mes (₩14,900 al mes para compradores coreanos en Polar), más los impuestos que aplique la plataforma. Se renueva automáticamente cada mes hasta que la canceles. Anunciaremos con antelación los cambios de precio; se aplican a partir de tu siguiente periodo de facturación.</p>"
       ],
       [
         "4. Cancelación",
@@ -471,7 +475,7 @@
       ],
       [
         "Correo electrónico",
-        "<p>Si nos escribes, usamos tu mensaje y tu dirección de correo únicamente para responder y conservar un registro de la conversación.</p>"
+        "<p>Si nos escribes, usamos tu mensaje y tu dirección de correo únicamente para responder y conservar un registro de la conversación.</p><p>Si tienes una suscripción activa en Polar, usamos tu correo y el estado de tu suscripción para enviarte avisos opcionales sobre nuevas versiones. Responde a cualquier aviso para dejar de recibirlos. Guardamos tu correo en una lista de exclusión para respetar tu decisión.</p>"
       ],
       [
         "Tus derechos",

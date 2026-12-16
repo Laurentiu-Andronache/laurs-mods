@@ -19,11 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods: Football Manager 27 (PC) için pluginler",
-    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation ve Laur Mods Localizations, PC'deki Football Manager 27 için BepInEx 6 pluginleri. Aylık $10 üyelik.",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation ve Laur Mods Localizations, PC'deki Football Manager 27 için BepInEx 6 pluginleri.",
     "h1": "Football Manager 27'yi daha akıllı ve daha hızlı oynatan pluginler",
     "lead": "Laur's Mods, PC'deki Football Manager 27 için beş BepInEx 6 pluginin en güncel sürümlerine erişim sağlayan aylık bir üyeliktir: Better AI, First XI, Save My Time, Super Vacation ve Laur Mods Localizations.",
     "btn_patreon": "Patreon'da katıl",
-    "btn_patreon_small": "$10/ay",
+    "btn_patreon_small": "$9.99/ay",
     "btn_polar": "Polar ile satın al",
     "btn_polar_small": "Kart, Kakao Pay, Naver Pay, Kore kartları",
     "mods_h": "Modlar",
@@ -370,7 +370,11 @@
       "better_ai": "Better AI kullanım videosu",
       "first_xi": "First XI kullanım videosu",
       "save_my_time": "Save My Time kullanım videosu"
-    }
+    },
+    "btn_polar_price": "$10/ay",
+    "buy_thanks": "FM27 çalışmalarımı desteklediğiniz için teşekkür ederim!",
+    "buy_renewal": "Aylık abonelik. Siz iptal edene kadar otomatik olarak yenilenir.",
+    "buy_cancel": "Patreon veya Polar hesabınızdan dilediğiniz zaman iptal edebilirsiniz. Ödediğiniz fatura döneminin sonuna kadar erişiminiz devam eder."
   },
   "terms": {
     "title": "Hizmet şartları",
@@ -389,7 +393,7 @@
       ],
       [
         "3. Fiyat ve faturalandırma",
-        "<p>Üyelik ayda $10'dır (Polar'daki Koreli alıcılar için ayda ₩14,900); platformun uyguladığı vergiler buna eklenir. Siz iptal edene kadar her ay otomatik olarak yenilenir. Fiyat değişikliklerini önceden duyururuz; bunlar bir sonraki faturalandırma döneminizden itibaren geçerli olur.</p>"
+        "<p>Üyelik ayda $9.99 (Patreon) / $10 (Polar)'dır (Polar'daki Koreli alıcılar için ayda ₩14,900); platformun uyguladığı vergiler buna eklenir. Siz iptal edene kadar her ay otomatik olarak yenilenir. Fiyat değişikliklerini önceden duyururuz; bunlar bir sonraki faturalandırma döneminizden itibaren geçerli olur.</p>"
       ],
       [
         "4. İptal",
@@ -471,7 +475,7 @@
       ],
       [
         "E-posta",
-        "<p>Bize e-posta gönderirseniz, mesajınızı ve e-posta adresinizi yalnızca yanıt vermek ve görüşmenin kaydını tutmak için kullanırız.</p>"
+        "<p>Bize e-posta gönderirseniz, mesajınızı ve e-posta adresinizi yalnızca yanıt vermek ve görüşmenin kaydını tutmak için kullanırız.</p><p>Polar üyeliğiniz aktifse yeni sürümlerle ilgili isteğe bağlı bildirimler göndermek için e-posta adresinizi ve üyelik durumunuzu kullanırız. Bildirimleri almak istemiyorsanız herhangi birine yanıt verin. Tercihinize uymak için e-posta adresinizi gönderimden çıkarılanlar listesinde tutarız.</p>"
       ],
       [
         "Haklarınız",

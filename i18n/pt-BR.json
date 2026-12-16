@@ -19,11 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods: plugins para Football Manager 27 (PC)",
-    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation e Laur Mods Localizations, plugins BepInEx 6 para Football Manager 27 no PC. Assinatura de $10/mês.",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation e Laur Mods Localizations, plugins BepInEx 6 para Football Manager 27 no PC.",
     "h1": "Plugins que deixam o Football Manager 27 mais inteligente e mais rápido de jogar",
     "lead": "Laur's Mods é uma assinatura mensal que dá acesso às versões mais recentes de cinco plugins BepInEx 6 para Football Manager 27 no PC: Better AI, First XI, Save My Time, Super Vacation e Laur Mods Localizations.",
     "btn_patreon": "Assinar no Patreon",
-    "btn_patreon_small": "$10/mês",
+    "btn_patreon_small": "$9.99/mês",
     "btn_polar": "Comprar com a Polar",
     "btn_polar_small": "Cartão, Kakao Pay, Naver Pay, cartões coreanos",
     "mods_h": "Os mods",
@@ -370,7 +370,11 @@
       "better_ai": "Vídeo sobre como usar o Better AI",
       "first_xi": "Vídeo de como usar o First XI",
       "save_my_time": "Vídeo sobre como usar o Save My Time"
-    }
+    },
+    "btn_polar_price": "$10/mês",
+    "buy_thanks": "Obrigado por apoiar meu trabalho no FM27!",
+    "buy_renewal": "Assinatura mensal. A renovação é automática até o cancelamento.",
+    "buy_cancel": "Cancele quando quiser pela sua conta no Patreon ou na Polar. O acesso continua até o fim do período já pago."
   },
   "terms": {
     "title": "Termos de serviço",
@@ -389,7 +393,7 @@
       ],
       [
         "3. Preço e cobrança",
-        "<p>A assinatura custa $10 por mês (₩14,900 por mês para compradores coreanos na Polar), mais os impostos que a plataforma aplicar. Ela é renovada automaticamente todo mês até você cancelar. Avisaremos com antecedência sobre mudanças de preço; elas valem a partir do seu próximo período de cobrança.</p>"
+        "<p>A assinatura custa $9.99 (Patreon) / $10 (Polar) por mês (₩14,900 por mês para compradores coreanos na Polar), mais os impostos que a plataforma aplicar. Ela é renovada automaticamente todo mês até você cancelar. Avisaremos com antecedência sobre mudanças de preço; elas valem a partir do seu próximo período de cobrança.</p>"
       ],
       [
         "4. Cancelamento",
@@ -471,7 +475,7 @@
       ],
       [
         "E-mail",
-        "<p>Se você nos enviar um e-mail, usamos sua mensagem e seu endereço de e-mail apenas para responder e manter um registro da conversa.</p>"
+        "<p>Se você nos enviar um e-mail, usamos sua mensagem e seu endereço de e-mail apenas para responder e manter um registro da conversa.</p><p>Se você tem uma assinatura ativa na Polar, usamos seu e-mail e o status da assinatura para enviar avisos opcionais sobre novas versões. Responda a qualquer aviso para deixar de recebê-los. Guardamos seu e-mail em uma lista de exclusão para respeitar sua escolha.</p>"
       ],
       [
         "Seus direitos",

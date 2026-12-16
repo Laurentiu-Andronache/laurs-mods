@@ -19,11 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods：《足球经理27》（PC）插件",
-    "description": "Laur's Mods：Better AI、First XI、Save My Time、Super Vacation 和 Laur Mods Localizations，适用于 PC 版《足球经理27》的 BepInEx 6 插件。每月 $10 会员。",
+    "description": "Laur's Mods：Better AI、First XI、Save My Time、Super Vacation 和 Laur Mods Localizations，适用于 PC 版《足球经理27》的 BepInEx 6 插件。",
     "h1": "让《足球经理27》玩起来更聪明、更高效的插件",
     "lead": "Laur's Mods 是一项月度会员服务，可获取适用于 PC 版《足球经理27》的五款 BepInEx 6 插件的最新版本：Better AI、First XI、Save My Time、Super Vacation 和 Laur Mods Localizations。",
     "btn_patreon": "在 Patreon 加入",
-    "btn_patreon_small": "$10/月",
+    "btn_patreon_small": "$9.99/月",
     "btn_polar": "通过 Polar 购买",
     "btn_polar_small": "银行卡、Kakao Pay、Naver Pay、韩国银行卡",
     "mods_h": "模组",
@@ -370,7 +370,11 @@
       "better_ai": "Better AI 使用教学视频",
       "first_xi": "First XI 使用教程视频",
       "save_my_time": "Save My Time 使用教程视频"
-    }
+    },
+    "btn_polar_price": "$10/月",
+    "buy_thanks": "感谢你支持我的 FM27 创作！",
+    "buy_renewal": "按月订阅。取消前每月自动续订。",
+    "buy_cancel": "你可以随时通过 Patreon 或 Polar 账户取消。已付费的计费周期结束前仍可继续访问。"
   },
   "terms": {
     "title": "服务条款",
@@ -389,7 +393,7 @@
       ],
       [
         "3. 价格与计费",
-        "<p>会员费为每月 $10（通过 Polar 购买的韩国用户为每月 ₩14,900），另加平台征收的任何税费。会员每月自动续订，直至你取消。如调整价格，我们会提前通知；新价格自你的下一个计费周期起生效。</p>"
+        "<p>会员费为每月 $9.99 (Patreon) / $10 (Polar)（通过 Polar 购买的韩国用户为每月 ₩14,900），另加平台征收的任何税费。会员每月自动续订，直至你取消。如调整价格，我们会提前通知；新价格自你的下一个计费周期起生效。</p>"
       ],
       [
         "4. 取消",
@@ -471,7 +475,7 @@
       ],
       [
         "电子邮件",
-        "<p>如果你给我们发送电子邮件，我们仅会使用你的邮件内容和电子邮件地址来回复并保留对话记录。</p>"
+        "<p>如果你给我们发送电子邮件，我们仅会使用你的邮件内容和电子邮件地址来回复并保留对话记录。</p><p>如果你的 Polar 会员资格有效，我们会使用你的邮箱地址和会员状态发送可选择退订的新版通知。回复任意通知即可退订。我们会将你的邮箱地址保留在退订名单中，以尊重你的选择。</p>"
       ],
       [
         "你的权利",
