@@ -260,7 +260,7 @@
           ],
           [
             "Vizualizări ordonate",
-            "șterge toate vizualizările tale personalizate din ecranele de lot, baze de date și recrutare."
+            "șterge toate vizualizările tale personalizate din ecranele de lot, baze de date, recrutare și tactici."
           ]
         ]
       },
@@ -325,7 +325,7 @@
           ],
           [
             "Generații de juniori",
-            "semnează fiecare tânăr peste potențialul setat de tine sau se oprește ca să decizi tu."
+            "semnează cu fiecare tânăr sau doar cu cei peste potențialul setat de tine (cu In-Game Editor din FM), sau se oprește ca să decizi tu."
           ],
           [
             "Contracte mai ieftine",
@@ -354,11 +354,15 @@
           ],
           [
             "O tastă pentru inbox",
-            "Space rezolvă sarcinile de rutină din inbox. Ctrl+Space verifică mesajele din toate datele fără să avanseze timpul în joc. Alt+Space te duce la următorul meci sau îl joacă dacă ești deja la pregătirea meciului."
+            "Space rezolvă sarcinile de rutină din inbox și respinge ofertele de transfer când setarea ta de vacanță respinge toate ofertele. Ctrl+Space verifică mesajele din toate datele fără să avanseze timpul în joc. Alt+Space te duce la următorul meci sau îl joacă dacă ești deja la pregătirea meciului."
           ],
           [
             "Rapoarte detaliate",
             "o fereastră de progres în timp real cu clasamentul ligii tale, plus rapoarte complete pentru fiecare meci, decizie și contract."
+          ],
+          [
+            "Continuă după erori",
+            "după o eroare, rularea continuă singură după o numărătoare inversă de 15 secunde pe care o poți anula, iar Super Vacation salvează un raport de eroare pe care îl poți trimite pentru o remediere."
           ]
         ]
       }

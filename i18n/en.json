@@ -260,7 +260,7 @@
           ],
           [
             "Tidy views",
-            "deletes all your custom views in the squad, database and recruitment screens."
+            "deletes all your custom views in the squad, database, recruitment and tactics screens."
           ]
         ]
       },
@@ -325,7 +325,7 @@
           ],
           [
             "Youth intakes",
-            "signs every prospect above the potential you set, or stops so you can decide."
+            "signs every prospect, or only those above the potential you set (with FM's In-Game Editor), or stops so you can decide."
           ],
           [
             "Cheaper contracts",
@@ -354,11 +354,15 @@
           ],
           [
             "One key for the inbox",
-            "Space handles routine inbox tasks. Ctrl+Space reviews the inbox across all dates without moving the game clock. Alt+Space takes you to the next match or plays it if you’re already at match preparation."
+            "Space handles routine inbox tasks and rejects transfer bids when your vacation setting rejects all offers. Ctrl+Space reviews the inbox across all dates without moving the game clock. Alt+Space takes you to the next match or plays it if you’re already at match preparation."
           ],
           [
             "Detailed reports",
             "a live progress window with your league table, plus full reports of every match, decision and contract."
+          ],
+          [
+            "Keeps going after errors",
+            "after a failure, the run continues by itself after a 15-second countdown you can cancel, and Super Vacation saves an error report you can send for a fix."
           ]
         ]
       }

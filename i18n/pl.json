@@ -260,7 +260,7 @@
           ],
           [
             "Porządek w widokach",
-            "usuwa wszystkie Twoje własne widoki na ekranach kadry, bazy danych i rekrutacji."
+            "usuwa wszystkie Twoje własne widoki na ekranach kadry, bazy danych, rekrutacji i taktyki."
           ]
         ]
       },
@@ -325,7 +325,7 @@
           ],
           [
             "Nabór juniorów",
-            "podpisuje każdego zawodnika powyżej ustawionego przez Ciebie potencjału albo zatrzymuje się, żebyś mógł zdecydować."
+            "podpisuje każdego zawodnika albo tylko tych powyżej ustawionego przez Ciebie potencjału (z Edytorem FM), albo zatrzymuje się, żebyś mógł zdecydować."
           ],
           [
             "Tańsze kontrakty",
@@ -354,11 +354,15 @@
           ],
           [
             "Jeden klawisz do skrzynki",
-            "Space obsługuje rutynowe zadania w skrzynce. Ctrl+Space sprawdza skrzynkę ze wszystkich dni bez przesuwania czasu w grze. Alt+Space przechodzi do następnego meczu lub rozgrywa go, jeśli trwa już przygotowanie do spotkania."
+            "Space obsługuje rutynowe zadania w skrzynce i odrzuca oferty transferowe, gdy Twoje ustawienie urlopu odrzuca wszystkie oferty. Ctrl+Space sprawdza skrzynkę ze wszystkich dni bez przesuwania czasu w grze. Alt+Space przechodzi do następnego meczu lub rozgrywa go, jeśli trwa już przygotowanie do spotkania."
           ],
           [
             "Szczegółowe raporty",
             "okno postępu na żywo z tabelą ligową oraz pełne raporty z każdego meczu, decyzji i kontraktu."
+          ],
+          [
+            "Działa dalej po błędach",
+            "po błędzie symulacja sama rusza dalej po 15-sekundowym odliczaniu, które możesz anulować, a Super Vacation zapisuje raport błędu, który możesz wysłać, by pomóc w poprawce."
           ]
         ]
       }

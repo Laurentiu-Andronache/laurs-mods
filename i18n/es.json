@@ -260,7 +260,7 @@
           ],
           [
             "Vistas ordenadas",
-            "elimina todas tus vistas personalizadas en las pantallas de plantilla, bases de datos y captación."
+            "elimina todas tus vistas personalizadas en las pantallas de plantilla, bases de datos, captación y tácticas."
           ]
         ]
       },
@@ -325,7 +325,7 @@
           ],
           [
             "Juveniles admitidos",
-            "ficha a todo prospecto por encima del potencial que fijes, o se detiene para que decidas tú."
+            "ficha a todos los prospectos, o solo a los que superen el potencial que fijes (con el Editor del juego de FM), o se detiene para que decidas tú."
           ],
           [
             "Contratos más baratos",
@@ -354,11 +354,15 @@
           ],
           [
             "Una tecla para el buzón",
-            "Space resuelve tareas rutinarias del buzón. Ctrl+Space revisa el buzón de todas las fechas sin avanzar el reloj del juego. Alt+Space te lleva al siguiente partido o lo juega si ya estás en la preparación previa."
+            "Space resuelve tareas rutinarias del buzón y rechaza las ofertas de traspaso cuando tu ajuste de vacaciones rechaza todas las ofertas. Ctrl+Space revisa el buzón de todas las fechas sin avanzar el reloj del juego. Alt+Space te lleva al siguiente partido o lo juega si ya estás en la preparación previa."
           ],
           [
             "Informes detallados",
             "una ventana de progreso en vivo con tu tabla de clasificación, además de informes completos de cada partido, decisión y contrato."
+          ],
+          [
+            "Sigue tras los errores",
+            "tras un fallo, la partida continúa sola después de una cuenta atrás de 15 segundos que puedes cancelar, y Super Vacation guarda un informe de error que puedes enviar para que se corrija."
           ]
         ]
       }

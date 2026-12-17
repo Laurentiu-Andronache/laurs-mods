@@ -260,7 +260,7 @@
           ],
           [
             "Vues en ordre",
-            "supprime toutes vos vues personnalisées dans les écrans d'effectif, de base de données et de recrutement."
+            "supprime toutes vos vues personnalisées dans les écrans d'effectif, de base de données, de recrutement et de tactiques."
           ]
         ]
       },
@@ -325,7 +325,7 @@
           ],
           [
             "Arrivées jeunes",
-            "signe chaque espoir au-dessus du potentiel que vous fixez, ou s'arrête pour que vous décidiez."
+            "fait signer chaque espoir, ou seulement ceux au-dessus du potentiel que vous fixez (avec l'éditeur en jeu de FM), ou s'arrête pour que vous décidiez."
           ],
           [
             "Contrats moins chers",
@@ -354,11 +354,15 @@
           ],
           [
             "Une touche pour la boîte de réception",
-            "Space traite les tâches courantes de la boîte de réception. Ctrl+Space passe en revue les messages de toutes les dates sans faire avancer le temps de jeu. Alt+Space vous amène au prochain match ou le joue si vous êtes déjà sur l’écran de préparation."
+            "Space traite les tâches courantes de la boîte de réception et refuse les offres de transfert quand votre réglage de vacances refuse toutes les offres. Ctrl+Space passe en revue les messages de toutes les dates sans faire avancer le temps de jeu. Alt+Space vous amène au prochain match ou le joue si vous êtes déjà sur l’écran de préparation."
           ],
           [
             "Rapports détaillés",
             "une fenêtre de progression en direct avec votre classement, plus des rapports complets de chaque match, décision et contrat."
+          ],
+          [
+            "Continue après une erreur",
+            "après un échec, la session reprend d'elle-même après un compte à rebours de 15 secondes que vous pouvez annuler, et Super Vacation enregistre un rapport d'erreur que vous pouvez envoyer pour une correction."
           ]
         ]
       }

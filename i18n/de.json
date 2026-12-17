@@ -260,7 +260,7 @@
           ],
           [
             "Aufgeräumte Ansichten",
-            "löscht alle Ihre eigenen Ansichten in den Screens für Kader, Datenbank und Kaderplanung."
+            "löscht alle Ihre eigenen Ansichten in den Screens für Kader, Datenbank, Kaderplanung und Taktiken."
           ]
         ]
       },
@@ -325,7 +325,7 @@
           ],
           [
             "Aufnahme von Jugendspielern",
-            "verpflichtet jedes Talent über dem von Ihnen festgelegten Potenzial oder stoppt, damit Sie entscheiden können."
+            "verpflichtet jedes Talent oder nur jene über dem von Ihnen festgelegten Potenzial (mit dem In-Game Editor von FM) oder stoppt, damit Sie entscheiden können."
           ],
           [
             "Günstigere Verträge",
@@ -354,11 +354,15 @@
           ],
           [
             "Eine Taste für den Posteingang",
-            "Space erledigt Routineaufgaben im Posteingang. Ctrl+Space prüft den Posteingang über alle Tage hinweg, ohne die Spielzeit voranzubringen. Alt+Space führt zum nächsten Spiel oder spielt es, wenn Sie bereits in der Spielvorbereitung sind."
+            "Space erledigt Routineaufgaben im Posteingang und lehnt Transferangebote ab, wenn Ihre Urlaubseinstellung alle Angebote ablehnt. Ctrl+Space prüft den Posteingang über alle Tage hinweg, ohne die Spielzeit voranzubringen. Alt+Space führt zum nächsten Spiel oder spielt es, wenn Sie bereits in der Spielvorbereitung sind."
           ],
           [
             "Detaillierte Berichte",
             "ein Live-Fortschrittsfenster mit Ihrer Tabelle sowie vollständige Berichte zu jedem Spiel, jeder Entscheidung und jedem Vertrag."
+          ],
+          [
+            "Weiter nach Fehlern",
+            "nach einem Fehler läuft der Durchlauf nach einem 15-Sekunden-Countdown, den Sie abbrechen können, von selbst weiter, und Super Vacation speichert einen Fehlerbericht, den Sie für eine Korrektur senden können."
           ]
         ]
       }

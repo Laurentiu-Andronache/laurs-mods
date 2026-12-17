@@ -260,7 +260,7 @@
           ],
           [
             "Düzenli görünümler",
-            "kadro, veri tabanı ve transfer ekranlarındaki tüm özel görünümlerinizi siler."
+            "kadro, veri tabanı, transfer ve taktik ekranlarındaki tüm özel görünümlerinizi siler."
           ]
         ]
       },
@@ -325,7 +325,7 @@
           ],
           [
             "Altyapıya oyuncu alımı",
-            "belirlediğiniz potansiyelin üzerindeki her adayı imzalar veya karar verebilmeniz için durur."
+            "her adayı ya da yalnızca belirlediğiniz potansiyelin üzerindekileri imzalar (FM'in Oyun İçi Editörü ile) veya karar verebilmeniz için durur."
           ],
           [
             "Daha ucuz sözleşmeler",
@@ -354,11 +354,15 @@
           ],
           [
             "Gelen kutusu için tek tuş",
-            "Space gelen kutusundaki rutin işleri halleder. Ctrl+Space oyun saatini ilerletmeden tüm tarihlerdeki gelen kutusu iletilerini gözden geçirir. Alt+Space bir sonraki maça ilerler veya maç hazırlığı ekranındaysanız maçı oynar."
+            "Space gelen kutusundaki rutin işleri halleder ve tatil ayarınız tüm teklifleri reddetmekse transfer tekliflerini reddeder. Ctrl+Space oyun saatini ilerletmeden tüm tarihlerdeki gelen kutusu iletilerini gözden geçirir. Alt+Space bir sonraki maça ilerler veya maç hazırlığı ekranındaysanız maçı oynar."
           ],
           [
             "Ayrıntılı raporlar",
             "puan durumunuzun da olduğu canlı bir ilerleme penceresi, ayrıca her maç, karar ve sözleşme için tam raporlar."
+          ],
+          [
+            "Hatalardan sonra devam eder",
+            "bir hatadan sonra, iptal edebileceğiniz 15 saniyelik geri sayımın ardından çalışma kendiliğinden sürer ve Super Vacation düzeltme için gönderebileceğiniz bir hata raporu kaydeder."
           ]
         ]
       }

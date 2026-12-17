@@ -260,7 +260,7 @@
           ],
           [
             "Visualizações organizadas",
-            "exclui todas as suas visualizações personalizadas nas telas de elenco, bases de dados e recrutamento."
+            "exclui todas as suas visualizações personalizadas nas telas de elenco, bases de dados, recrutamento e táticas."
           ]
         ]
       },
@@ -325,7 +325,7 @@
           ],
           [
             "Categorias de base",
-            "contrata todo jovem acima do potencial que você definir, ou para para você decidir."
+            "contrata todo jovem, ou só os acima do potencial que você definir (com o Editor de Jogo do FM), ou para para você decidir."
           ],
           [
             "Contratos mais baratos",
@@ -354,11 +354,15 @@
           ],
           [
             "Uma tecla para a caixa de entrada",
-            "Space resolve as tarefas de rotina da caixa de entrada. Ctrl+Space revisa a caixa de entrada de todas as datas sem avançar o relógio do jogo. Alt+Space leva você à próxima partida ou joga se você já estiver na preparação para o jogo."
+            "Space resolve as tarefas de rotina da caixa de entrada e recusa propostas de transferência quando sua configuração de férias recusa todas as propostas. Ctrl+Space revisa a caixa de entrada de todas as datas sem avançar o relógio do jogo. Alt+Space leva você à próxima partida ou joga se você já estiver na preparação para o jogo."
           ],
           [
             "Relatórios detalhados",
             "uma janela de progresso ao vivo com a sua tabela do campeonato, além de relatórios completos de cada partida, decisão e contrato."
+          ],
+          [
+            "Segue depois de erros",
+            "após uma falha, a simulação continua sozinha depois de uma contagem regressiva de 15 segundos que você pode cancelar, e o Super Vacation salva um relatório de erro que você pode enviar para uma correção."
           ]
         ]
       }

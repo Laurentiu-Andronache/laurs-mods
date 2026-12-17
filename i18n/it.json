@@ -260,7 +260,7 @@
           ],
           [
             "Viste in ordine",
-            "elimina tutte le tue viste personalizzate nelle schermate di rosa, database e reclutamento."
+            "elimina tutte le tue viste personalizzate nelle schermate di rosa, database, reclutamento e tattiche."
           ]
         ]
       },
@@ -325,7 +325,7 @@
           ],
           [
             "Giovani del vivaio",
-            "ingaggia ogni promessa sopra il potenziale che imposti, oppure si ferma per lasciarti decidere."
+            "ingaggia ogni promessa, o solo quelle sopra il potenziale che imposti (con l'Editor di gioco di FM), oppure si ferma per lasciarti decidere."
           ],
           [
             "Contratti più economici",
@@ -354,11 +354,15 @@
           ],
           [
             "Un tasto per la posta",
-            "Space sbriga le attività di routine della posta. Ctrl+Space controlla la posta di tutte le date senza far avanzare il tempo di gioco. Alt+Space ti porta alla prossima partita o la gioca se sei già nella preparazione prepartita."
+            "Space sbriga le attività di routine della posta e rifiuta le offerte di trasferimento quando l'impostazione delle vacanze rifiuta tutte le offerte. Ctrl+Space controlla la posta di tutte le date senza far avanzare il tempo di gioco. Alt+Space ti porta alla prossima partita o la gioca se sei già nella preparazione prepartita."
           ],
           [
             "Rapporti dettagliati",
             "una finestra di avanzamento in tempo reale con la tua classifica, più rapporti completi di ogni partita, decisione e contratto."
+          ],
+          [
+            "Prosegue dopo gli errori",
+            "dopo un errore, la sessione riprende da sola dopo un conto alla rovescia di 15 secondi che puoi annullare, e Super Vacation salva un rapporto d'errore che puoi inviare per una correzione."
           ]
         ]
       }
