@@ -248,7 +248,7 @@
           ],
           [
             "Les amicaux les plus rentables",
-            "vérifie chaque date libre et demande le match amical à domicile qui rapporte le plus après déduction des frais, pour chaque effectif ; peut d'abord annuler les amicaux existants."
+            "vérifie chaque date libre et demande le match amical à domicile qui rapporte le plus après déduction des frais, pour chaque effectif ; peut d'abord annuler les amicaux existants, sauf ceux contre des clubs affiliés."
           ],
           [
             "Listes des transferts et des prêts",
@@ -346,7 +346,7 @@
           ],
           [
             "Tâches de routine",
-            "conférences de presse, blessures, code de conduite, primes collectives, numéros de maillot, tirages au sort, inscription aux compétitions, recours contre les suspensions et les permis de travail, transferts convenus, accueil des nouvelles recrues, et plus encore."
+            "conférences de presse, confirmation des capitaines, blessures, code de conduite, primes collectives, numéros de maillot, tirages au sort, inscription aux compétitions, recours contre les suspensions et les permis de travail, transferts convenus, accueil des nouvelles recrues, et plus encore."
           ],
           [
             "Inscription et stage",

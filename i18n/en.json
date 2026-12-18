@@ -248,7 +248,7 @@
           ],
           [
             "Friendlies that bring the most income",
-            "checks every free date and requests the home friendly that pays the most after the fee, for every squad; can cancel existing friendlies first."
+            "checks every free date and requests the home friendly that pays the most after the fee, for every squad; can cancel existing friendlies first, keeping those against affiliated clubs."
           ],
           [
             "Transfer and loan lists",
@@ -346,7 +346,7 @@
           ],
           [
             "Routine tasks",
-            "press conferences, injuries, code of conduct, collective bonuses, squad numbers, draws, competition registration, suspension and work permit appeals, agreed transfers, welcoming new signings, and more."
+            "press conferences, captain confirmation, injuries, code of conduct, collective bonuses, squad numbers, draws, competition registration, suspension and work permit appeals, agreed transfers, welcoming new signings, and more."
           ],
           [
             "Registration and training camps",
