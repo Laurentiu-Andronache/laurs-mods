@@ -309,6 +309,10 @@
           [
             "Testowanie taktyk",
             "porównaj folder taktyk na tych samych meczach z jednego zapisu."
+          ],
+          [
+            "Reputacja rywali",
+            "W terminarzu (Shift+1) obok nazwy każdego klubu zobaczysz jego reputację."
           ]
         ]
       },
@@ -363,6 +367,10 @@
           [
             "Działa dalej po błędach",
             "po błędzie symulacja sama rusza dalej po 15-sekundowym odliczaniu, które możesz anulować, a Super Vacation zapisuje raport błędu, który możesz wysłać, by pomóc w poprawce."
+          ],
+          [
+            "Zawodnicy na testach",
+            "Automatycznie potwierdzaj przyjazd zawodników, którzy przyjęli zaproszenie na testy."
           ]
         ]
       }

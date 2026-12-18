@@ -309,6 +309,10 @@
           [
             "Taktiktests",
             "vergleichen Sie einen Ordner voller Taktiken über dieselben Spiele aus einem Spielstand."
+          ],
+          [
+            "Ansehen der Gegner",
+            "Unter Begegnungen (Shift+1) steht das Vereinsansehen neben dem Namen des Gegners."
           ]
         ]
       },
@@ -363,6 +367,10 @@
           [
             "Weiter nach Fehlern",
             "nach einem Fehler läuft der Durchlauf nach einem 15-Sekunden-Countdown, den Sie abbrechen können, von selbst weiter, und Super Vacation speichert einen Fehlerbericht, den Sie für eine Korrektur senden können."
+          ],
+          [
+            "Probetraining",
+            "Bestätige die Ankunft automatisch, wenn Spieler deine Einladung zum Probetraining annehmen."
           ]
         ]
       }

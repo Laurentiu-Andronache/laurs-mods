@@ -309,6 +309,10 @@
           [
             "Pruebas de tácticas",
             "compara una carpeta de tácticas con los mismos partidos desde una sola partida guardada."
+          ],
+          [
+            "Reputación de los rivales",
+            "En Partidos (Shift+1) verás la reputación de cada club junto a su nombre."
           ]
         ]
       },
@@ -363,6 +367,10 @@
           [
             "Sigue tras los errores",
             "tras un fallo, la partida continúa sola después de una cuenta atrás de 15 segundos que puedes cancelar, y Super Vacation guarda un informe de error que puedes enviar para que se corrija."
+          ],
+          [
+            "Jugadores a prueba",
+            "Confirma automáticamente la llegada de los jugadores que acepten tu invitación a una prueba."
           ]
         ]
       }

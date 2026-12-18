@@ -309,6 +309,10 @@
           [
             "Tactics testing",
             "compare a folder of tactics over the same fixtures from one save."
+          ],
+          [
+            "Opponent reputation",
+            "See each club’s reputation beside its name in Fixtures (Shift+1)."
           ]
         ]
       },
@@ -363,6 +367,10 @@
           [
             "Keeps going after errors",
             "after a failure, the run continues by itself after a 15-second countdown you can cancel, and Super Vacation saves an error report you can send for a fix."
+          ],
+          [
+            "Incoming trials",
+            "Automatically confirm arrivals when players accept your trial invitations."
           ]
         ]
       }

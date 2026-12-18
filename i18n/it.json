@@ -309,6 +309,10 @@
           [
             "Test delle tattiche",
             "confronta una cartella di tattiche sulle stesse partite da un unico salvataggio."
+          ],
+          [
+            "Reputazione degli avversari",
+            "In Incontri (Shift+1) trovi la reputazione di ogni club accanto al suo nome."
           ]
         ]
       },
@@ -363,6 +367,10 @@
           [
             "Prosegue dopo gli errori",
             "dopo un errore, la sessione riprende da sola dopo un conto alla rovescia di 15 secondi che puoi annullare, e Super Vacation salva un rapporto d'errore che puoi inviare per una correzione."
+          ],
+          [
+            "Giocatori in prova",
+            "Conferma automaticamente l’arrivo dei giocatori che accettano il tuo invito a un provino."
           ]
         ]
       }

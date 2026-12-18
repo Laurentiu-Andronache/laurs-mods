@@ -309,6 +309,10 @@
           [
             "Testarea tacticilor",
             "compară un folder de tactici pe aceleași meciuri dintr-o singură salvare."
+          ],
+          [
+            "Reputația adversarilor",
+            "În calendarul meciurilor (Shift+1), vezi reputația fiecărui club lângă numele său."
           ]
         ]
       },
@@ -363,6 +367,10 @@
           [
             "Continuă după erori",
             "după o eroare, rularea continuă singură după o numărătoare inversă de 15 secunde pe care o poți anula, iar Super Vacation salvează un raport de eroare pe care îl poți trimite pentru o remediere."
+          ],
+          [
+            "Jucători în probe",
+            "Confirmă automat sosirea jucătorilor care acceptă invitația ta la probe."
           ]
         ]
       }

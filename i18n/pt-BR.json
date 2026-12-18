@@ -309,6 +309,10 @@
           [
             "Teste de táticas",
             "compare uma pasta de táticas nos mesmos jogos a partir de um único save."
+          ],
+          [
+            "Reputação dos adversários",
+            "No Calendário (Shift+1), veja a reputação de cada clube ao lado do nome."
           ]
         ]
       },
@@ -363,6 +367,10 @@
           [
             "Segue depois de erros",
             "após uma falha, a simulação continua sozinha depois de uma contagem regressiva de 15 segundos que você pode cancelar, e o Super Vacation salva um relatório de erro que você pode enviar para uma correção."
+          ],
+          [
+            "Jogadores em teste",
+            "Confirme automaticamente a chegada de quem aceitar seu convite para um teste."
           ]
         ]
       }

@@ -309,6 +309,10 @@
           [
             "Test de tactiques",
             "comparez un dossier de tactiques sur les mêmes matchs à partir d'une seule sauvegarde."
+          ],
+          [
+            "Réputation des adversaires",
+            "Dans Rencontres (Shift+1), la réputation de chaque club figure à côté de son nom."
           ]
         ]
       },
@@ -363,6 +367,10 @@
           [
             "Continue après une erreur",
             "après un échec, la session reprend d'elle-même après un compte à rebours de 15 secondes que vous pouvez annuler, et Super Vacation enregistre un rapport d'erreur que vous pouvez envoyer pour une correction."
+          ],
+          [
+            "Joueurs à l’essai",
+            "Confirmez automatiquement la venue des joueurs qui acceptent votre invitation à un essai."
           ]
         ]
       }

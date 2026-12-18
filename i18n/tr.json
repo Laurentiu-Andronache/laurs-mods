@@ -309,6 +309,10 @@
           [
             "Taktik testi",
             "tek bir kayıttan, aynı fikstürler üzerinde bir klasördeki taktikleri karşılaştırın."
+          ],
+          [
+            "Rakiplerin itibarı",
+            "Fikstürde (Shift+1) her kulübün adının yanında itibarını görebilirsin."
           ]
         ]
       },
@@ -363,6 +367,10 @@
           [
             "Hatalardan sonra devam eder",
             "bir hatadan sonra, iptal edebileceğiniz 15 saniyelik geri sayımın ardından çalışma kendiliğinden sürer ve Super Vacation düzeltme için gönderebileceğiniz bir hata raporu kaydeder."
+          ],
+          [
+            "Denemeye gelen oyuncular",
+            "Deneme davetini kabul eden oyuncuların gelişini otomatik olarak onayla."
           ]
         ]
       }
