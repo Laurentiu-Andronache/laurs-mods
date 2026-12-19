@@ -197,6 +197,7 @@ def index_page(code):
         "better_ai": "https://youtu.be/6GGdWg_SYMU",
         "first_xi": "https://youtu.be/6GGdWg_SYMU",
         "save_my_time": "https://youtu.be/eZarhebEVig",
+        "super_vacation": "https://youtu.be/sS4x1pJgb_c",
     }
     cards = []
     for name, key in [("Better AI", "better_ai"), ("First XI", "first_xi"),

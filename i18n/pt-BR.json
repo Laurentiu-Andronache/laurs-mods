@@ -223,7 +223,7 @@
           ],
           [
             "Planos de temporada a partir dos seus jogos",
-            "os planos BusttheNet e Troodon escolhem a agenda de cada semana com base nas partidas do próprio elenco."
+            "os planos BusttheNet e Troodon escolhem a agenda de cada semana com base nas partidas do próprio elenco. Para equipes principais em tempo integral, o ZaZ v2.0 passa do treino de pré-temporada para o da temporada."
           ],
           [
             "Intensidade, preparadores, treino individual e mentoria",
@@ -346,7 +346,7 @@
         "items": [
           [
             "Pedidos à diretoria",
-            "enviados automaticamente na sua ordem de prioridade: instalações, recrutamento de jovens, estádio, curso de treinador e mais."
+            "enviados automaticamente na sua ordem de prioridade: instalações, recrutamento de jovens, estádio, curso de treinador e mais. Você pode aceitar a visão do clube da diretoria e recusar reuniões sobre pedidos à diretoria."
           ],
           [
             "Tarefas de rotina",
@@ -381,7 +381,8 @@
     "tutorials": {
       "better_ai": "Vídeo sobre como usar o Better AI",
       "first_xi": "Vídeo de como usar o First XI",
-      "save_my_time": "Vídeo sobre como usar o Save My Time"
+      "save_my_time": "Vídeo sobre como usar o Save My Time",
+      "super_vacation": "Vídeo sobre como usar o Super Vacation"
     },
     "btn_polar_price": "$10/mês",
     "buy_thanks": "Obrigado por apoiar meu trabalho no FM27!",

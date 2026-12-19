@@ -223,7 +223,7 @@
           ],
           [
             "Planuri de sezon pe baza meciurilor",
-            "planurile BusttheNet și Troodon aleg programul fiecărei săptămâni în funcție de meciurile lotului."
+            "planurile BusttheNet și Troodon aleg programul fiecărei săptămâni în funcție de meciurile lotului. Pentru primele echipe cu program complet, ZaZ v2.0 trece de la pregătirea din presezon la antrenamentele din timpul sezonului."
           ],
           [
             "Intensitate, antrenori, antrenament individual și mentorat",
@@ -346,7 +346,7 @@
         "items": [
           [
             "Cereri către conducere",
-            "trimise automat în ordinea ta de prioritate: facilități, recrutare de juniori, stadion, curs de antrenori și altele."
+            "trimise automat în ordinea ta de prioritate: facilități, recrutare de juniori, stadion, curs de antrenori și altele. Poți accepta viziunea clubului propusă de conducere și refuza întâlnirile legate de cererile adresate conducerii."
           ],
           [
             "Sarcini de rutină",
@@ -381,7 +381,8 @@
     "tutorials": {
       "better_ai": "Video despre cum se folosește Better AI",
       "first_xi": "Ghid video pentru First XI",
-      "save_my_time": "Tutorial video pentru Save My Time"
+      "save_my_time": "Tutorial video pentru Save My Time",
+      "super_vacation": "Tutorial video pentru Super Vacation"
     },
     "btn_polar_price": "$10/lună",
     "buy_thanks": "Mulțumesc că îmi susții munca la FM27!",

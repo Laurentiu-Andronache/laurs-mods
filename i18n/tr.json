@@ -223,7 +223,7 @@
           ],
           [
             "Fikstürünüze göre sezon planları",
-            "BusttheNet ve Troodon planları, her haftanın programını kadronun kendi maçlarına göre seçer."
+            "BusttheNet ve Troodon planları, her haftanın programını kadronun kendi maçlarına göre seçer. Tam zamanlı çalışan A takımlarda ZaZ v2.0, sezon öncesi antrenmanından sezon içi antrenmanına geçer."
           ],
           [
             "Yoğunluk, antrenörler, bireysel antrenman ve mentorluk",
@@ -346,7 +346,7 @@
         "items": [
           [
             "Yönetimden talepler",
-            "öncelik sıranıza göre otomatik gönderilir: tesisler, altyapı oyuncu alımı, stadyum, antrenörlük kursu ve daha fazlası."
+            "öncelik sıranıza göre otomatik gönderilir: tesisler, altyapı oyuncu alımı, stadyum, antrenörlük kursu ve daha fazlası. Yönetim kurulunun kulüp hedeflerini kabul edebilir ve yönetime iletilen taleplerle ilgili toplantıları reddedebilirsiniz."
           ],
           [
             "Rutin işler",
@@ -381,7 +381,8 @@
     "tutorials": {
       "better_ai": "Better AI kullanım videosu",
       "first_xi": "First XI kullanım videosu",
-      "save_my_time": "Save My Time kullanım videosu"
+      "save_my_time": "Save My Time kullanım videosu",
+      "super_vacation": "Super Vacation kullanım videosu"
     },
     "btn_polar_price": "$10/ay",
     "buy_thanks": "FM27 çalışmalarımı desteklediğiniz için teşekkür ederim!",

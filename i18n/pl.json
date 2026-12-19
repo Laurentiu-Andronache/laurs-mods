@@ -223,7 +223,7 @@
           ],
           [
             "Plany sezonu na podstawie terminarza",
-            "plany BusttheNet i Troodon wybierają plan na każdy tydzień na podstawie meczów kadry."
+            "plany BusttheNet i Troodon wybierają plan na każdy tydzień na podstawie meczów kadry. W pierwszych zespołach trenujących w pełnym wymiarze ZaZ v2.0 przechodzi z treningu przedsezonowego na trening w trakcie sezonu."
           ],
           [
             "Intensywność, trenerzy, trening indywidualny i mentoring",
@@ -346,7 +346,7 @@
         "items": [
           [
             "Prośby do zarządu",
-            "wysyłane automatycznie według Twojej kolejności priorytetów: obiekty, rekrutacja młodzieży, stadion, kurs trenerski i więcej."
+            "wysyłane automatycznie według Twojej kolejności priorytetów: obiekty, rekrutacja młodzieży, stadion, kurs trenerski i więcej. Możesz zaakceptować strategię klubu proponowaną przez zarząd i odrzucać spotkania w sprawie próśb do zarządu."
           ],
           [
             "Rutynowe zadania",
@@ -381,7 +381,8 @@
     "tutorials": {
       "better_ai": "Film o tym, jak korzystać z Better AI",
       "first_xi": "Film o obsłudze First XI",
-      "save_my_time": "Poradnik wideo do Save My Time"
+      "save_my_time": "Poradnik wideo do Save My Time",
+      "super_vacation": "Poradnik wideo do Super Vacation"
     },
     "btn_polar_price": "$10/miesiąc",
     "buy_thanks": "Dziękuję za wsparcie mojej pracy nad FM27!",

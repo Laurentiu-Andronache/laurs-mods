@@ -223,7 +223,7 @@
           ],
           [
             "Season plans from your fixtures",
-            "BusttheNet and Troodon plans pick each week's schedule from the squad's own matches."
+            "BusttheNet and Troodon plans pick each week's schedule from the squad's own matches. For full-time first teams, ZaZ v2.0 switches from pre-season to in-season training."
           ],
           [
             "Intensity, coaches, individual training and mentoring",
@@ -346,7 +346,7 @@
         "items": [
           [
             "Board requests",
-            "sent automatically in your order of priority: facilities, youth recruitment, stadium, coaching course and more."
+            "sent automatically in your order of priority: facilities, youth recruitment, stadium, coaching course and more. Optionally accept the board’s club vision and decline meetings about board requests."
           ],
           [
             "Routine tasks",
@@ -381,7 +381,8 @@
     "tutorials": {
       "better_ai": "Video on how to use Better AI",
       "first_xi": "Video on how to use First XI",
-      "save_my_time": "Video on how to use Save My Time"
+      "save_my_time": "Video on how to use Save My Time",
+      "super_vacation": "Video on how to use Super Vacation"
     },
     "btn_polar_price": "$10/month",
     "buy_thanks": "Thank you for supporting my FM27 work!",

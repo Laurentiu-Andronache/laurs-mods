@@ -223,7 +223,7 @@
           ],
           [
             "Planes de temporada según tus partidos",
-            "los planes de BusttheNet y Troodon eligen el programa de cada semana a partir de los partidos de la plantilla."
+            "los planes de BusttheNet y Troodon eligen el programa de cada semana a partir de los partidos de la plantilla. Para los primeros equipos a tiempo completo, ZaZ v2.0 pasa del entrenamiento de pretemporada al de temporada."
           ],
           [
             "Intensidad, preparadores, entrenamiento individual y aprendizaje",
@@ -346,7 +346,7 @@
         "items": [
           [
             "Peticiones a la directiva",
-            "enviadas automáticamente en tu orden de prioridad: instalaciones, captación juvenil, estadio, curso de entrenador y más."
+            "enviadas automáticamente en tu orden de prioridad: instalaciones, captación juvenil, estadio, curso de entrenador y más. Puedes aceptar la visión del club de la directiva y rechazar reuniones sobre peticiones a la directiva."
           ],
           [
             "Tareas rutinarias",
@@ -381,7 +381,8 @@
     "tutorials": {
       "better_ai": "Vídeo sobre cómo usar Better AI",
       "first_xi": "Vídeo sobre cómo usar First XI",
-      "save_my_time": "Vídeo sobre cómo usar Save My Time"
+      "save_my_time": "Vídeo sobre cómo usar Save My Time",
+      "super_vacation": "Vídeo sobre cómo usar Super Vacation"
     },
     "btn_polar_price": "$10/mes",
     "buy_thanks": "¡Gracias por apoyar mi trabajo en FM27!",

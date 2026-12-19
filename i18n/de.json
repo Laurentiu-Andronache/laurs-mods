@@ -223,7 +223,7 @@
           ],
           [
             "Saisonpläne nach Ihren Spielen",
-            "Pläne von BusttheNet und Troodon wählen den Plan jeder Woche anhand der Spiele des Kaders."
+            "Pläne von BusttheNet und Troodon wählen den Plan jeder Woche anhand der Spiele des Kaders. Bei ersten Mannschaften mit Vollzeittraining wechselt ZaZ v2.0 vom Vorbereitungs- zum Saisontraining."
           ],
           [
             "Intensität, Trainer, Individualtraining und Mentoring",
@@ -346,7 +346,7 @@
         "items": [
           [
             "Vorstandsanfragen",
-            "automatisch in Ihrer Prioritätenreihenfolge gesendet: Einrichtungen, Jugendrekrutierung, Stadion, Trainerlehrgang und mehr."
+            "automatisch in Ihrer Prioritätenreihenfolge gesendet: Einrichtungen, Jugendrekrutierung, Stadion, Trainerlehrgang und mehr. Auf Wunsch die Vereinsziele des Vorstands akzeptieren und Sitzungen zu Vorstandsanfragen ablehnen."
           ],
           [
             "Routineaufgaben",
@@ -381,7 +381,8 @@
     "tutorials": {
       "better_ai": "Video zur Nutzung von Better AI",
       "first_xi": "Video zur Nutzung von First XI",
-      "save_my_time": "Anleitungsvideo zu Save My Time"
+      "save_my_time": "Anleitungsvideo zu Save My Time",
+      "super_vacation": "Anleitungsvideo zu Super Vacation"
     },
     "btn_polar_price": "$10/Monat",
     "buy_thanks": "Danke, dass du meine Arbeit an FM27 unterstützt!",
