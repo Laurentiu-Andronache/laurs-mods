@@ -205,6 +205,10 @@
           [
             "Beste Aufstellung vor dem Spiel",
             "Alt+C setzt die beste verfügbare Elf samt Bank in Ihre Taktik und lässt verletzte und gelistete Spieler weg; Alt+1 bis Alt+6 laden gespeicherte Auswahlen."
+          ],
+          [
+            "Nationalteams",
+            "Beste Elf, Kadertiefe, gespeicherte Auswahlen, Spitznamen und Aufstellungs-Shortcuts funktionieren mit den Spielern, die für das von dir trainierte Nationalteam nominiert sind. Meta-Werte erscheinen in den nationalen Bildschirmen Kader, Meldung, Nationaler Pool, Scouting und Planer; die Optionen werden für jeden Verein und jedes Nationalteam gespeichert."
           ]
         ]
       }
@@ -371,6 +375,10 @@
           [
             "Probetraining",
             "Bestätige die Ankunft automatisch, wenn Spieler deine Einladung zum Probetraining annehmen."
+          ],
+          [
+            "Weitere Posteingangsaufgaben",
+            "Die automatisierten Aufgaben können die Antritts-Pressekonferenz beantworten, Trade-Angebote anderer Vereine ablehnen, Entscheidungen über auslaufende Verträge vertagen und Einladungen zum Sichtungstag ablehnen."
           ]
         ]
       }

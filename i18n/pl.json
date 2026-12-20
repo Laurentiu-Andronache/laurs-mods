@@ -205,6 +205,10 @@
           [
             "Najlepszy skład przed meczem",
             "Alt+C wstawia do taktyki najlepszą dostępną jedenastkę i ławkę, pomijając kontuzjowanych i wystawionych na listę; Alt+1 do Alt+6 wczytują zapisane składy."
+          ],
+          [
+            "Reprezentacje narodowe",
+            "Najlepsza jedenastka, szerokość kadry, zapisane składy, pseudonimy i skróty do ustawiania składu działają z zawodnikami powołanymi do prowadzonej przez ciebie reprezentacji. Wyniki meta pojawiają się na ekranach reprezentacji: Kadra, Rejestracja, Pula krajowa, skauting i Planer, a opcje są zapisywane osobno dla każdego klubu i reprezentacji."
           ]
         ]
       }
@@ -371,6 +375,10 @@
           [
             "Zawodnicy na testach",
             "Automatycznie potwierdzaj przyjazd zawodników, którzy przyjęli zaproszenie na testy."
+          ],
+          [
+            "Więcej zadań ze skrzynki",
+            "Zadania automatyczne mogą odpowiadać na konferencji prasowej z okazji prezentacji, odrzucać propozycje wymiany od innych klubów, odkładać decyzje w sprawie wygasających kontraktów i odrzucać zaproszenia na dni testów."
           ]
         ]
       }

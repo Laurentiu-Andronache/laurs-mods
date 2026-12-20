@@ -205,6 +205,10 @@
           [
             "Melhor escalação antes da partida",
             "Alt+C coloca o melhor onze e banco disponíveis na sua tática, deixando de fora lesionados e listados; Alt+1 a Alt+6 carregam as escolhas salvas."
+          ],
+          [
+            "Seleções nacionais",
+            "Melhor onze, profundidade do elenco, escolhas salvas, apelidos e atalhos de escalação funcionam com os jogadores convocados para a seleção que você comanda. As pontuações meta aparecem nas telas nacionais de Elenco, Registro, Banco nacional, observação e Planejador, e as opções são salvas para cada clube e seleção."
           ]
         ]
       }
@@ -371,6 +375,10 @@
           [
             "Jogadores em teste",
             "Confirme automaticamente a chegada de quem aceitar seu convite para um teste."
+          ],
+          [
+            "Mais tarefas da caixa de entrada",
+            "As tarefas automáticas podem responder à coletiva de apresentação, rejeitar propostas de troca de outros clubes, adiar as decisões sobre contratos prestes a expirar e recusar convites para dias de testes."
           ]
         ]
       }

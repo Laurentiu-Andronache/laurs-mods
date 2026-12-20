@@ -205,6 +205,10 @@
           [
             "Meilleure composition avant un match",
             "Alt+C place le meilleur onze et le meilleur banc disponibles dans votre tactique, sans les blessés ni les joueurs sur la liste des transferts ; Alt+1 à Alt+6 chargent les sélections sauvegardées."
+          ],
+          [
+            "Équipes nationales",
+            "Meilleur onze, profondeur de l’effectif, sélections enregistrées, surnoms et raccourcis de composition fonctionnent avec les joueurs convoqués dans la sélection nationale que vous dirigez. Les scores méta apparaissent dans les écrans nationaux Effectif, Inscription, Réservoir national, recrutement et Planificateur, et les options sont enregistrées pour chaque club et chaque sélection."
           ]
         ]
       }
@@ -371,6 +375,10 @@
           [
             "Joueurs à l’essai",
             "Confirmez automatiquement la venue des joueurs qui acceptent votre invitation à un essai."
+          ],
+          [
+            "Autres tâches de la boîte de réception",
+            "Les tâches automatisées peuvent répondre à la conférence de presse de présentation, refuser les propositions d’échange des autres clubs, reporter les décisions sur les contrats arrivant à expiration et refuser les invitations aux journées de détection."
           ]
         ]
       }

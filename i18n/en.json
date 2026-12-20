@@ -205,6 +205,10 @@
           [
             "Best lineup before a match",
             "Alt+C puts the best available eleven and bench into your tactic, leaving out injured and listed players; Alt+1 to Alt+6 load saved selections."
+          ],
+          [
+            "National teams",
+            "Best XI, Squad Depth, saved selections, nicknames and lineup shortcuts work with the players called up to the national team you manage. Meta scores appear on the national Squad, Registration, National Pool, scouting and Planner screens, and options are saved for each club and national team."
           ]
         ]
       }
@@ -371,6 +375,10 @@
           [
             "Incoming trials",
             "Automatically confirm arrivals when players accept your trial invitations."
+          ],
+          [
+            "More inbox tasks",
+            "Automated Tasks can answer the unveiling press conference, reject other clubs’ trade proposals, delay decisions on contracts set to expire and decline Trial Day invitations."
           ]
         ]
       }

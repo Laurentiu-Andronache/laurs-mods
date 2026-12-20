@@ -205,6 +205,10 @@
           [
             "Miglior formazione prima di una partita",
             "Alt+C inserisce nella tua tattica il miglior undici e la miglior panchina disponibili, escludendo infortunati e giocatori in lista; da Alt+1 ad Alt+6 caricano le selezioni salvate."
+          ],
+          [
+            "Nazionali",
+            "Miglior undici, profondità rosa, selezioni salvate, soprannomi e scorciatoie per la formazione funzionano con i giocatori convocati nella nazionale che alleni. I punteggi meta compaiono nelle schermate nazionali Rosa, Registrazione, Bacino nazionale, osservazione e Pianificatore, e le opzioni vengono salvate per ogni club e nazionale."
           ]
         ]
       }
@@ -371,6 +375,10 @@
           [
             "Giocatori in prova",
             "Conferma automaticamente l’arrivo dei giocatori che accettano il tuo invito a un provino."
+          ],
+          [
+            "Altre attività della posta",
+            "Le attività automatiche possono rispondere alla conferenza stampa di presentazione, rifiutare le proposte di scambio degli altri club, rinviare le decisioni sui contratti in scadenza e rifiutare gli inviti alle giornate di provini."
           ]
         ]
       }

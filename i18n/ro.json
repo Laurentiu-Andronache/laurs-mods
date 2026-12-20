@@ -205,6 +205,10 @@
           [
             "Cea mai bună echipă înainte de meci",
             "Alt+C pune în tactica ta cel mai bun unsprezece și banca disponibile, fără accidentați și jucători de pe lista de transferuri; Alt+1 până la Alt+6 încarcă selecțiile salvate."
+          ],
+          [
+            "Echipe naționale",
+            "Best XI, profunzimea lotului, selecțiile salvate, poreclele și scurtăturile pentru formație funcționează cu jucătorii convocați la echipa națională pe care o antrenezi. Scorurile meta apar în ecranele naționale Lot, Înregistrare, Bazin național, scouting și Planificator, iar opțiunile se salvează separat pentru fiecare club și echipă națională."
           ]
         ]
       }
@@ -371,6 +375,10 @@
           [
             "Jucători în probe",
             "Confirmă automat sosirea jucătorilor care acceptă invitația ta la probe."
+          ],
+          [
+            "Mai multe sarcini din inbox",
+            "Sarcinile automate pot răspunde la conferința de presă de prezentare, pot respinge propunerile de schimb ale altor cluburi, pot amâna deciziile privind contractele care expiră și pot refuza invitațiile la „Trial Day”."
           ]
         ]
       }

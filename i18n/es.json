@@ -205,6 +205,10 @@
           [
             "Mejor alineación antes del partido",
             "Alt+C pone en tu táctica el mejor once y banquillo disponibles, dejando fuera a lesionados y transferibles; Alt+1 a Alt+6 cargan las selecciones guardadas."
+          ],
+          [
+            "Selecciones nacionales",
+            "Mejor once, profundidad de plantilla, selecciones guardadas, apodos y atajos de alineación funcionan con los jugadores convocados de la selección nacional que dirijas. Las puntuaciones meta aparecen en las pantallas nacionales de Plantilla, Inscripción, Reserva nacional, ojeo y Planificador, y las opciones se guardan para cada club y selección."
           ]
         ]
       }
@@ -371,6 +375,10 @@
           [
             "Jugadores a prueba",
             "Confirma automáticamente la llegada de los jugadores que acepten tu invitación a una prueba."
+          ],
+          [
+            "Más tareas del buzón",
+            "Las tareas automáticas pueden responder a la rueda de prensa de presentación, rechazar las propuestas de traspaso de otros clubes, retrasar las decisiones sobre los contratos que van a expirar y rechazar las invitaciones a jornadas de pruebas."
           ]
         ]
       }

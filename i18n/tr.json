@@ -205,6 +205,10 @@
           [
             "Maç öncesi en iyi kadro",
             "Alt+C, sakat ve transfer listesindeki oyuncuları dışarıda bırakarak mevcut en iyi on biri ve yedekleri taktiğinize yerleştirir; Alt+1 ile Alt+6 arası kayıtlı seçimleri yükler."
+          ],
+          [
+            "Milli takımlar",
+            "En iyi 11, kadro derinliği, kayıtlı seçimler, takma adlar ve diziliş kısayolları, çalıştırdığın milli takıma çağrılan oyuncularla çalışır. Meta puanları milli Kadro, Kayıt, Ulusal Havuz, gözlem ve Planlayıcı ekranlarında görünür; seçenekler her kulüp ve milli takım için ayrı kaydedilir."
           ]
         ]
       }
@@ -371,6 +375,10 @@
           [
             "Denemeye gelen oyuncular",
             "Deneme davetini kabul eden oyuncuların gelişini otomatik olarak onayla."
+          ],
+          [
+            "Daha fazla gelen kutusu görevi",
+            "Otomatik görevler tanıtım basın toplantısını yanıtlayabilir, diğer kulüplerin takas tekliflerini reddedebilir, sözleşmesi sona erecekler için kararları bekletebilir ve deneme günü davetlerini reddedebilir."
           ]
         ]
       }
