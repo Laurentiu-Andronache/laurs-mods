@@ -23,6 +23,10 @@
   var params = new URLSearchParams(location.search);
   var asked = params.get("lang");
   var target = null;
+  // One code per campaign. Never copy visitor parameters or save a referral in the browser.
+  var refs = params.getAll("ref");
+  var ref = refs.length === 1 && /^[0-9a-f]{16}$/.test(refs[0]) &&
+    /(?:^|&)ref=[0-9a-f]{16}(?:&|$)/.test(location.search.slice(1)) ? refs[0] : null;
 
   if (asked !== null) {
     target = norm(asked); // an explicit ?lang wins everywhere
@@ -44,10 +48,53 @@
     var dest = root + (target === "en" ? "" : target + "/") + page;
     if (target === "en") params.set("lang", "en"); // keeps the root from redirecting again
     else params.delete("lang");
+    if (!ref) params.delete("ref");
     var q = params.toString();
     location.replace((dest || "./") + (q ? "?" + q : "") + location.hash);
     return;
   }
+
+  if (ref) document.addEventListener("DOMContentLoaded", function () {
+    // Restrict internal navigation to the generated pages, including legal pages and new tabs.
+    var base = new URL(current === "en" ? "./" : "../", location.href);
+    var pages = new Map();
+    CODES.forEach(function (code) {
+      var dir = code === "en" ? "" : code + "/";
+      ["", "index.html", "privacy.html", "refunds.html", "terms.html"].forEach(function (page) {
+        pages.set(base.pathname + dir + page, code);
+      });
+    });
+    document.querySelectorAll("a[href]").forEach(function (link) {
+      var raw = link.getAttribute("href");
+      if (!raw || raw.startsWith("#")) return;
+      var url = new URL(raw, location.href);
+      if (url.origin !== base.origin || !pages.has(url.pathname)) return;
+      url.searchParams.set("ref", ref);
+      if (pages.get(url.pathname) === "en") url.searchParams.set("lang", "en");
+      if (link.hasAttribute("data-lang")) url.hash = location.hash;
+      link.href = url.href;
+    });
+
+    window.addEventListener("hashchange", function () {
+      document.querySelectorAll("a[data-lang]").forEach(function (link) {
+        link.hash = location.hash;
+      });
+    });
+
+    var checkout = document.querySelector("a[data-polar]");
+    var notice = document.getElementById("referral");
+    if (!checkout || !notice) return;
+    var polar = new URL(checkout.href);
+    if (polar.origin !== "https://buy.polar.sh" || !/^\/polar_cl_[a-zA-Z0-9_-]+$/.test(polar.pathname)) return;
+    polar.searchParams.set("reference_id", ref);
+    var clean = new URL(location.href);
+    clean.search = current === "en" ? "?lang=en" : "";
+    clean.hash = "pricing";
+    notice.querySelector("code").textContent = ref;
+    notice.querySelector("a").href = clean.href;
+    notice.hidden = false;
+    checkout.href = polar.href;
+  });
 
   // Keep the current guide or section when switching language.
   document.addEventListener("click", function (e) {

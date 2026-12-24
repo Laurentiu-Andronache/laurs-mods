@@ -410,6 +410,9 @@
     },
     "btn_polar_price": "$10/ay",
     "buy_renewal": "Aylık abonelik. Siz iptal edene kadar otomatik olarak yenilenir.",
+    "ref_label": "Yönlendirme kodu",
+    "ref_note": "Polar ödeme sırasında kodu otomatik olarak ekler. Patreon üzerinden abone olursan kodu oradan mesajla bana gönderebilirsin.",
+    "ref_remove": "Kodu kaldır",
     "buy_cancel": "Patreon veya Polar hesabınızdan dilediğiniz zaman iptal edebilirsiniz. Ödediğiniz fatura döneminin sonuna kadar erişiminiz devam eder.",
     "h1_accent": "Daha çok futbol.",
     "join": "5 modu da alın",
@@ -506,6 +509,7 @@
     ]
   },
   "privacy": {
+    "updated": "Son güncelleme: 24 Aralık 2026",
     "title": "Gizlilik politikası",
     "body": [
       [
@@ -518,11 +522,11 @@
       ],
       [
         "Satın alımlar",
-        "<p>Ödemeleri Patreon veya Polar yönetir. Ödemenizi işlemek için gereken bilgileri (adınız, e-posta adresiniz, ülkeniz ve ödeme bilgileriniz gibi) kendi gizlilik politikaları uyarınca toplarlar. Polar satın alımlarında kayıtlı satıcı Polar'dır. Kart bilgilerinizi almayız ve saklamayız. Platformların satıcılara sağladığı bilgileri, örneğin adınızı veya kullanıcı adınızı, e-posta adresinizi ve üyelik durumunuzu görebiliriz ve bunları yalnızca üyeliğinizi sağlamak ve destek vermek için kullanırız.</p>"
+        "<p>Ödemeleri Patreon veya Polar yönetir. Ödemenizi işlemek için gereken bilgileri (adınız, e-posta adresiniz, ülkeniz ve ödeme bilgileriniz gibi) kendi gizlilik politikaları uyarınca toplarlar. Polar satın alımlarında kayıtlı satıcı Polar'dır. Kart bilgilerinizi almayız ve saklamayız. Platformların satıcılara sağladığı bilgileri, örneğin adınızı veya kullanıcı adınızı, e-posta adresinizi ve üyelik durumunuzu görebiliriz ve bunları üyeliğinizi yönetmek, destek vermek ve yönlendirmeleri doğrulamak için kullanırız.</p><p>İçerik üreticisinin bağlantısında tüm izleyiciler için ortak bir kod bulunabilir. Sitede gezinirken kod adres çubuğunda kalır. Ödemeden önce kodu kaldırabilirsiniz. Polar kodu sipariş ve abonelik bilgileriyle birlikte kaydeder. Patreon’da kodu bize kendiniz gönderebilirsiniz. Yeni abonelikleri saymak için ödemeleri ve iadeleri kontrol ederiz. İçerik üreticileriyle yalnızca toplam sayıları paylaşırız.</p>"
       ],
       [
         "Bu web sitesi",
-        "<p>Bu web sitesi çerez, analiz aracı veya izleyici kullanmaz; üçüncü taraf betikleri veya yazı tipleri yüklemez. GitHub Pages üzerinde barındırılır; GitHub, gizlilik bildiriminde açıklandığı üzere güvenlik amacıyla IP adresleri gibi teknik verileri günlüğe kaydedebilir. Dil seçiminiz yalnızca tarayıcınızın yerel depolama alanında tutulur.</p>"
+        "<p>Bu web sitesi çerez veya ziyaretçi analiz aracı kullanmaz. Üçüncü taraf betikleri veya yazı tipleri yüklemez. GitHub Pages üzerinde barındırılır; GitHub, gizlilik bildiriminde açıklandığı üzere güvenlik amacıyla IP adresleri gibi teknik verileri günlüğe kaydedebilir. Dil seçiminiz yalnızca tarayıcınızın yerel depolama alanında tutulur.</p>"
       ],
       [
         "E-posta",

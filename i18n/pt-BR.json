@@ -410,6 +410,9 @@
     },
     "btn_polar_price": "$10/mês",
     "buy_renewal": "Assinatura mensal. A renovação é automática até o cancelamento.",
+    "ref_label": "Código de indicação",
+    "ref_note": "O Polar inclui o código no pagamento. Se assinar pelo Patreon, você pode me enviar o código por mensagem por lá.",
+    "ref_remove": "Remover código",
     "buy_cancel": "Cancele quando quiser pela sua conta no Patreon ou na Polar. O acesso continua até o fim do período já pago.",
     "h1_accent": "Mais futebol.",
     "join": "Obter os 5 mods",
@@ -506,6 +509,7 @@
     ]
   },
   "privacy": {
+    "updated": "Última atualização: 24 de dezembro de 2026",
     "title": "Política de privacidade",
     "body": [
       [
@@ -518,11 +522,11 @@
       ],
       [
         "Compras",
-        "<p>Os pagamentos são processados pelo Patreon ou pela Polar. Eles coletam os dados necessários para processar seu pagamento (como nome, endereço de e-mail, país e dados de pagamento) conforme as próprias políticas de privacidade. A Polar é a comerciante de registro (merchant of record) das compras feitas pela Polar. Não recebemos nem armazenamos os dados do seu cartão. Podemos ver as informações que as plataformas fornecem aos vendedores, como seu nome ou nome de usuário, endereço de e-mail e status da assinatura, e as usamos apenas para fornecer a sua assinatura e o suporte.</p>"
+        "<p>Os pagamentos são processados pelo Patreon ou pela Polar. Eles coletam os dados necessários para processar seu pagamento (como nome, endereço de e-mail, país e dados de pagamento) conforme as próprias políticas de privacidade. A Polar é a comerciante de registro (merchant of record) das compras feitas pela Polar. Não recebemos nem armazenamos os dados do seu cartão. Podemos ver as informações que as plataformas fornecem aos vendedores, como seu nome ou nome de usuário, endereço de e-mail e status da assinatura, e as usamos para gerenciar sua assinatura, oferecer suporte e verificar indicações.</p><p>O link de um criador pode incluir um código comum a todo o público. Ele permanece na URL durante a navegação e pode ser removido antes do pagamento. O Polar salva o código no pedido e na assinatura. No Patreon, você pode nos enviar o código por conta própria. Conferimos os pagamentos e reembolsos para contar as novas assinaturas. Compartilhamos com os criadores apenas os totais.</p>"
       ],
       [
         "Este site",
-        "<p>Este site não usa cookies, análises nem rastreadores e não carrega scripts ou fontes de terceiros. Ele é hospedado no GitHub Pages; o GitHub pode registrar dados técnicos, como endereços IP, por segurança, conforme descrito na declaração de privacidade do GitHub. Sua escolha de idioma é guardada apenas no armazenamento local do seu navegador.</p>"
+        "<p>Este site não usa cookies nem ferramentas de análise de visitantes e não carrega scripts ou fontes de terceiros. Ele é hospedado no GitHub Pages; o GitHub pode registrar dados técnicos, como endereços IP, por segurança, conforme descrito na declaração de privacidade do GitHub. Sua escolha de idioma é guardada apenas no armazenamento local do seu navegador.</p>"
       ],
       [
         "E-mail",

@@ -95,6 +95,7 @@ def head(code, page, title, description=""):
 <html lang="{code}">
 <head>
 <meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>{desc}
 <link rel="canonical" href="{BASE_URL}{page_url(code, page)}">{alts}
@@ -399,8 +400,9 @@ def index_page(code):
         </ul>
       </div>
       <div class="checkout">
+        <p id="referral" hidden><strong>{esc(t["ref_label"])}</strong> <code></code><br>{esc(t["ref_note"])} <a href="#pricing">{esc(t["ref_remove"])}</a></p>
         <a class="btn primary" href="{PATREON}" target="_blank" rel="noopener noreferrer">{esc(t["btn_patreon"])}<b>{esc(t["btn_patreon_small"])}</b>{icon("external")}</a>
-        <a class="btn secondary" href="{POLAR}">{esc(t["btn_polar"])}<b>{esc(t["btn_polar_price"])}</b>{icon("external")}</a>
+        <a class="btn secondary" data-polar href="{POLAR}">{esc(t["btn_polar"])}<b>{esc(t["btn_polar_price"])}</b>{icon("external")}</a>
         <p class="muted">Polar · {esc(t["btn_polar_small"])}<br>{esc(t["krw_note"])}</p>
         <p><strong>{esc(t["buy_renewal"])}</strong> {esc(t["buy_cancel"])}</p>
       </div>
@@ -459,7 +461,7 @@ def legal_page(code, page):
 <main class="wrap">
   <article class="legal">
     <h1>{esc(t["title"])}</h1>
-    <p class="updated">{esc(c["updated"])}</p>
+    <p class="updated">{esc(t.get("updated", c["updated"]))}</p>
 {prevails}{body}
   </article>
 </main>

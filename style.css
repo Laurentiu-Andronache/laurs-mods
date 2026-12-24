@@ -250,6 +250,8 @@ details[open] > summary .chev { transform: translateY(2px) rotate(225deg); }
 .checkout .btn + .btn { margin-top: 12px; }
 .checkout b { white-space: nowrap; margin-left: auto; }
 .checkout p { font-size: .93rem; line-height: 1.5; }
+#referral { margin: 0 0 16px; padding-left: 12px; border-left: 3px solid var(--accent); color: var(--muted); }
+#referral code { color: var(--text); user-select: all; overflow-wrap: anywhere; }
 .requirements { margin: 30px 0 18px; }
 .requirements ul { display: flex; gap: 8px 32px; flex-wrap: wrap; padding-left: 20px; margin: 12px 0 0; }
 .requirements li::marker { color: var(--accent); }

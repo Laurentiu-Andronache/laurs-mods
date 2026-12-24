@@ -410,6 +410,9 @@
     },
     "btn_polar_price": "$10/Monat",
     "buy_renewal": "Monatliches Abo. Verlängert sich automatisch bis zur Kündigung.",
+    "ref_label": "Empfehlungscode",
+    "ref_note": "Polar übernimmt den Code beim Bezahlen. Wenn du auf Patreon beitrittst, kannst du mir den Code dort per Nachricht schicken.",
+    "ref_remove": "Code entfernen",
     "buy_cancel": "Kündige jederzeit in deinem Patreon- oder Polar-Konto. Dein Zugriff bleibt bis zum Ende des bezahlten Abrechnungszeitraums bestehen.",
     "h1_accent": "Mehr Fußball.",
     "join": "Alle 5 Mods holen",
@@ -506,6 +509,7 @@
     ]
   },
   "privacy": {
+    "updated": "Zuletzt aktualisiert: 24. Dezember 2026",
     "title": "Datenschutzerklärung",
     "body": [
       [
@@ -518,11 +522,11 @@
       ],
       [
         "Käufe",
-        "<p>Zahlungen werden von Patreon oder Polar abgewickelt. Sie erheben die für die Zahlungsabwicklung nötigen Angaben (etwa Name, E-Mail-Adresse, Land und Zahlungsdaten) nach ihren eigenen Datenschutzerklärungen. Bei Käufen über Polar ist Polar der Merchant of Record. Wir erhalten oder speichern deine Kartendaten nicht. Wir können die Informationen sehen, die die Plattformen Verkäufern zur Verfügung stellen, etwa deinen Namen oder Benutzernamen, deine E-Mail-Adresse und deinen Mitgliedschaftsstatus, und verwenden sie ausschließlich, um deine Mitgliedschaft bereitzustellen und Support zu leisten.</p>"
+        "<p>Zahlungen werden von Patreon oder Polar abgewickelt. Sie erheben die für die Zahlungsabwicklung nötigen Angaben (etwa Name, E-Mail-Adresse, Land und Zahlungsdaten) nach ihren eigenen Datenschutzerklärungen. Bei Käufen über Polar ist Polar der Merchant of Record. Wir erhalten oder speichern deine Kartendaten nicht. Wir können die Informationen sehen, die die Plattformen Verkäufern zur Verfügung stellen, etwa deinen Namen oder Benutzernamen, deine E-Mail-Adresse und deinen Mitgliedschaftsstatus, und verwenden sie für deine Mitgliedschaft, den Support und die Zuordnung von Empfehlungen.</p><p>Ein Creator-Link kann einen gemeinsamen Code für das Publikum enthalten. Er bleibt beim Navigieren in der URL. Du kannst ihn vor dem Bezahlen entfernen. Polar speichert ihn bei der Bestellung und im Abo. Auf Patreon kannst du ihn uns selbst schicken. Wir prüfen Zahlungen und Erstattungen, um neue Mitgliedschaften zu zählen. Creator erhalten nur Gesamtzahlen.</p>"
       ],
       [
         "Diese Website",
-        "<p>Diese Website verwendet keine Cookies, keine Analyse-Tools und keine Tracker und lädt keine Skripte oder Schriftarten von Dritten. Sie wird auf GitHub Pages gehostet; GitHub kann technische Daten wie IP-Adressen zu Sicherheitszwecken protokollieren, wie in der Datenschutzerklärung von GitHub beschrieben. Deine Sprachauswahl wird nur im lokalen Speicher deines Browsers abgelegt.</p>"
+        "<p>Diese Website verwendet keine Cookies oder Besucheranalysen und lädt keine Skripte oder Schriftarten von Drittanbietern. Sie wird auf GitHub Pages gehostet; GitHub kann technische Daten wie IP-Adressen zu Sicherheitszwecken protokollieren, wie in der Datenschutzerklärung von GitHub beschrieben. Deine Sprachauswahl wird nur im lokalen Speicher deines Browsers abgelegt.</p>"
       ],
       [
         "E-Mail",
