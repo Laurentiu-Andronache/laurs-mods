@@ -106,7 +106,7 @@
       }
     ],
     "first_xi_intro": "Kadro derinliğini görün, oyuncuları mevkiye ve personeli göreve göre sıralayın. Alt+C ile oynayabilecek oyunculardan en iyi ilk on biri ve yedekleri seçin.",
-    "save_my_time_intro": "Takımlarınızın antrenmanlarını, mentorluk gruplarını, teknik ekip sorumluluklarını ve hazırlık maçlarını düzenleyin.",
+    "save_my_time_intro": "A takımınızın antrenmanları kendiliğinden planlansın; takımlarınızın antrenmanlarını, mentorluk gruplarını, teknik ekip sorumluluklarını ve hazırlık maçlarını düzenleyin.",
     "super_vacation_intro": "Rotasyon ve maç tekrarı kurallarınızı belirleyip sezonu simüle edin veya doğrudan bir sonraki maça geçin.",
     "localizations_p1": "Her mod 12 dilde: İngilizce, Çince (Basitleştirilmiş), Türkçe, Fransızca, Korece, Almanca, İspanyolca, İtalyanca, Portekizce (Brezilya), Lehçe, Romence ve Rusça.",
     "localizations_p2": "Başlık çubuğundaki dil seçici, yüklü tüm modların dilini aynı anda değiştirir. FM’nin dilini kullanmak için otomatik seçeneğini belirleyin veya modlar için bir dil seçin.",
@@ -119,7 +119,7 @@
       "Oyuna kurulmuş BepInEx 6.",
       "En az 5 günde bir internet bağlantısı (aşağıya bakın)."
     ],
-    "multiplayer_note": "Çevrimiçi özellikler eklentiye ve sunucu sahibinin ayarlarına bağlıdır. Super Vacation’da çevrimiçi olarak yalnızca gelen kutusu kısayolları Boşluk ve Ctrl+Boşluk kullanılabilir.",
+    "multiplayer_note": "Çevrimiçi özellikler eklentiye ve sunucu sahibinin ayarlarına bağlıdır. Super Vacation’da çevrimiçi olarak yalnızca gelen kutusu kısayolları Boşluk ve Ctrl+Boşluk kullanılabilir. Save My Time’ın uyarlanabilir antrenmanı çevrim içi kariyerlerde çalışmaz.",
     "updates_h": "Güncellemeler nasıl işler",
     "updates_p": "Dört oynanış eklentisi en az beş günde bir çevrimiçi güncelleme kontrolü yapar. Yeni sürüm yayımlandıktan beş gün sonra eski sürümler yeni işlem kabul etmez. Güncellemeleri Patreon veya Polar müşteri portalınızdan indirin.",
     "updates_privacy": "Güncelleme kontrolü yalnızca küçük, anonim ve herkese açık bir sürüm listesini HTTPS üzerinden indirir. Modlar kişisel veri toplamaz. Bkz. <a href=\"privacy.html\">gizlilik politikası</a>.",
@@ -198,7 +198,7 @@
           ],
           [
             "Super Vacation",
-            "Kayıtlı kadroları koruyarak eksik numaralı kadroları oluşturun. Yerel kariyerlerde seçilen genç ve yedek oyuncuları A takıma yükseltme seçeneği varsayılan olarak açıktır."
+            "Kayıtlı kadroları koruyarak eksik numaralı kadroları oluşturun. Yerel kariyerlerde kulübünüzün diğer takımlarından seçilen oyuncuları A takıma yükseltme seçeneği varsayılan olarak açıktır."
           ],
           [
             "Mevkiye göre lakaplar",
@@ -206,7 +206,7 @@
           ],
           [
             "Maç öncesi en iyi kadro",
-            "Alt+C, sakat ve transfer listesindeki oyuncuları dışarıda bırakarak mevcut en iyi on biri ve yedekleri taktiğinize yerleştirir; Alt+1 ile Alt+6 arası kayıtlı seçimleri yükler."
+            "Alt+C mevcut en iyi on biri ve yedekleri taktiğinize yerleştirir. Sakat ve transfer listesindeki oyuncuları dışarıda bırakır, daha dinç birinin oynayabildiği yerlerde kondisyonu %95’in altındaki oyuncuları dinlendirir ve yabancı oyuncu sınırı gibi maç kurallarına uyar. Alt+1 ile Alt+6 arası kayıtlı seçimleri yükler."
           ],
           [
             "Milli takımlar",
@@ -219,6 +219,10 @@
       {
         "h": "Her kadro için antrenman",
         "items": [
+          [
+            "Uyarlanabilir antrenman",
+            "Save My Time, A takımınızın her antrenman seansını fikstüre, taktik uyumuna ve yorgunluğa göre seçer; Super Vacation simülasyonlarında da çalışır. Planı her oyun haftasında yeniden kontrol eder. Kulüpler için isteğe bağlıdır; yalnızca bir milli takım çalıştırıyorsanız varsayılan olarak açıktır. Çevrim içi kariyerlerde kullanılamaz."
+          ],
           [
             "Antrenman programları",
             "düzenlenebilir her haftaya, tek bir kadroya veya hepsine uygulanır; A takım, altyapı, B takım, rezerv ve yarı zamanlı kadrolar için uygun varsayılanlarla."
@@ -319,6 +323,10 @@
           [
             "Rakiplerin itibarı",
             "Fikstürde (Shift+1) her kulübün adının yanında itibarını görebilirsin."
+          ],
+          [
+            "Milli takımlar",
+            "Yalnızca bir milli takım çalıştırıyorsanız Space mesajlarınızı okur ve devam eder. Alt+Space sizi bir sonraki maça götürür; maçı oynamak için orada yeniden basın. Kadroyu her zaman siz seçersiniz. Bir kulübü ve bir milli takımı birlikte çalıştırmak henüz tam olarak desteklenmiyor."
           ]
         ]
       },
@@ -327,11 +335,11 @@
         "items": [
           [
             "Sözleşme görüşmeleri ve oyuncu şikâyetleri",
-            "sözleşme taleplerini, oynama süresi şikâyetlerini ve diğer sorunları yanıtlar; yanıtları kayıtlı bir kopyada dener ve yalnızca işe yarayanı tutar."
+            "sözleşme taleplerini, oynama süresi şikâyetlerini ve diğer sorunları yanıtlar; yanıtları kayıtlı bir kopyada dener ve yalnızca işe yarayanı tutar. Oynama süresinden mutsuz bir oyuncuyla konuşmasını bir takım arkadaşından da isteyebilir. Oynama süresi, kiralık gitme veya ayrılma sözü asla vermez; bu yüzden bazı oyuncular mutsuz kalabilir."
           ],
           [
             "Yenilemeler",
-            "kilit oyuncuları bedelsiz ayrılmadan önce, yeni sözleşme isteyen mutsuz oyuncuları ve yeni sözleşme sözü verilen oyuncuları yeniler (Save My Time ile)."
+            "kilit oyuncuları bedelsiz ayrılmadan önce, yeni sözleşme isteyen mutsuz oyuncuları ve yeni sözleşme sözü verilen oyuncuları yeniler (Save My Time ile). Önce oyuncuyu tercih ettiği mevkide ve rolde oynatma sözünü dışarıda bırakmayı dener; oyuncu ısrar ederse veya bu söz olmadan imzalamazsa kabul eder."
           ],
           [
             "Altyapıya oyuncu alımı",
@@ -352,11 +360,11 @@
         "items": [
           [
             "Yönetimden talepler",
-            "öncelik sıranıza göre otomatik gönderilir: tesisler, altyapı oyuncu alımı, stadyum, antrenörlük kursu ve daha fazlası. Yönetim kurulunun kulüp hedeflerini kabul edebilir ve yönetime iletilen taleplerle ilgili toplantıları reddedebilirsiniz."
+            "öncelik sıranıza göre otomatik gönderilir: tesisler, altyapı oyuncu alımı, stadyum, antrenörlük kursu ve daha fazlası. Yönetim kurulunun kulüp hedeflerini kabul edebilirsiniz. Yönetime iletilen taleplerle ilgili toplantıları reddedebilir veya ilerleme yöntemi olarak Devam düğmesini seçip save scum ile en iyi sonucu arayabilirsiniz."
           ],
           [
             "Rutin işler",
-            "basın toplantıları, kaptan onayı, sakatlıklar, davranış kuralları, toplu primler, forma numaraları, kura çekimleri, müsabaka kaydı, ceza ve çalışma izni itirazları, anlaşılan transferler, yeni transferleri karşılama ve daha fazlası."
+            "basın toplantıları, kaptan onayı, sakatlıklar, davranış kuralları, toplu primler, forma numaraları, kura çekimleri, müsabaka kaydı, ceza ve çalışma izni itirazları, anlaşılan transferler, yeni transferleri karşılama, saha boyutu, sezon beklentileri, takas teklifleri, sezon sonu takım toplantısı ve daha fazlası."
           ],
           [
             "Kadro kaydı ve kamp",
@@ -364,7 +372,11 @@
           ],
           [
             "Gelen kutusu için tek tuş",
-            "Space gelen kutusundaki rutin işleri halleder ve tatil ayarınız tüm teklifleri reddetmekse transfer tekliflerini reddeder. Ctrl+Space oyun saatini ilerletmeden tüm tarihlerdeki gelen kutusu iletilerini gözden geçirir. Alt+Space bir sonraki maça ilerler veya maç hazırlığı ekranındaysanız maçı oynar."
+            "Space gelen kutusundaki rutin işleri halleder ve tatil ayarınız tüm teklifleri reddetmekse TransferRoom üzerinden kulüplere teklif ettiğiniz oyuncular dışındaki transfer tekliflerini reddeder. Ctrl+Space oyun saatini ilerletmeden tüm tarihlerdeki gelen kutusu iletilerini gözden geçirir. Alt+Space bir sonraki maça ilerler veya maç hazırlığı ekranındaysanız maçı oynar."
+          ],
+          [
+            "Transfer teklifleri",
+            "İsterseniz yalnızca istediğiniz bonservisi karşılayan teklifleri kabul edin. TransferRoom üzerinden kulüplere teklif ettiğiniz oyuncular için Super Vacation birden fazla tekliften en yükseğini kabul edebilir; tek teklif varsa kararı size bırakır."
           ],
           [
             "Ayrıntılı raporlar",
@@ -372,7 +384,7 @@
           ],
           [
             "Hatadan sonra otomatik olarak devam et",
-            "Bir hatadan sonra simülasyon sürdürülebiliyorsa otomatik devamı iptal etmek için 15 saniyeniz var."
+            "Bir hatadan sonra simülasyon sürdürülebiliyorsa otomatik devamı iptal etmek için 15 saniyeniz var. FM kapandıktan veya çöktükten sonra da kaydınızı yükleyip simülasyonu sürdürebilirsiniz."
           ],
           [
             "Denemeye gelen oyuncular",
@@ -380,7 +392,11 @@
           ],
           [
             "Daha fazla gelen kutusu görevi",
-            "Tanıtım basın toplantısındaki soruları yanıtlamayı ve deneme günü davetlerini reddetmeyi moda bırakın."
+            "Tanıtım basın toplantısındaki soruları yanıtlamayı, kulübünüzün size sunduğu yeni sözleşmeyi kabul etmeyi ve deneme günü davetlerini reddetmeyi moda bırakın."
+          ],
+          [
+            "Sorun raporları",
+            "Bir şeyler ters gittiğinde simülasyonu, kayıtlarını ve günlükleri içeren tek bir zip dosyası oluşturun. Hiçbir şey otomatik olarak yüklenmez."
           ]
         ]
       }

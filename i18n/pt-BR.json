@@ -106,7 +106,7 @@
       }
     ],
     "first_xi_intro": "Confira a profundidade do elenco e classifique jogadores por posição e membros da comissão técnica por função. Alt+C escala o melhor time disponível e os reservas.",
-    "save_my_time_intro": "Organize treinos, grupos de mentoria, tarefas da comissão técnica e amistosos para suas equipes.",
+    "save_my_time_intro": "Deixe o treino da equipe principal se planejar sozinho e organize treinos, grupos de mentoria, tarefas da comissão técnica e amistosos para suas equipes.",
     "super_vacation_intro": "Simule uma temporada com suas regras de rodízio e repetição de partidas ou pule direto para o próximo jogo.",
     "localizations_p1": "Todos os mods em 12 idiomas: inglês, chinês (simplificado), turco, francês, coreano, alemão, espanhol, italiano, português (Brasil), polonês, romeno e russo.",
     "localizations_p2": "O seletor de idioma na barra de título muda todos os mods instalados de uma vez. Escolha o modo automático para seguir o idioma do FM ou selecione um idioma para os mods.",
@@ -119,7 +119,7 @@
       "BepInEx 6 instalado no jogo.",
       "Uma conexão com a internet pelo menos uma vez a cada 5 dias (veja abaixo)."
     ],
-    "multiplayer_note": "Os recursos online dependem do plugin e das configurações do anfitrião. No Super Vacation, apenas os atalhos da caixa de entrada Espaço e Ctrl+Espaço estão disponíveis online.",
+    "multiplayer_note": "Os recursos online dependem do plugin e das configurações do anfitrião. No Super Vacation, apenas os atalhos da caixa de entrada Espaço e Ctrl+Espaço estão disponíveis online. O treino adaptativo do Save My Time não funciona em carreiras online.",
     "updates_h": "Como funcionam as atualizações",
     "updates_p": "Os quatro plugins de jogo verificam atualizações online pelo menos uma vez a cada cinco dias. Cinco dias após o lançamento de uma nova versão, as versões antigas deixam de aceitar novas operações. Baixe as atualizações no Patreon ou no portal de cliente do Polar.",
     "updates_privacy": "A verificação de atualizações apenas baixa, por HTTPS, uma pequena lista pública e anônima de versões. Os mods não coletam dados pessoais. Veja a <a href=\"privacy.html\">política de privacidade</a>.",
@@ -198,7 +198,7 @@
           ],
           [
             "Super Vacation",
-            "Crie as escalações numeradas que faltam sem substituir as salvas. Em carreiras locais, a promoção dos jogadores selecionados da base e da reserva ao time principal vem ativada."
+            "Crie as escalações numeradas que faltam sem substituir as salvas. Em carreiras locais, a promoção ao time principal dos jogadores selecionados das outras equipes do clube vem ativada."
           ],
           [
             "Apelidos por posição",
@@ -206,7 +206,7 @@
           ],
           [
             "Melhor escalação antes da partida",
-            "Alt+C coloca o melhor onze e banco disponíveis na sua tática, deixando de fora lesionados e listados; Alt+1 a Alt+6 carregam as escolhas salvas."
+            "Alt+C coloca o melhor onze e banco disponíveis na sua tática. Deixa de fora lesionados e listados, poupa jogadores com menos de 95% de condição onde alguém mais descansado pode jogar e segue as regras da partida, como um limite de estrangeiros. Alt+1 a Alt+6 carregam as escolhas salvas."
           ],
           [
             "Seleções nacionais",
@@ -219,6 +219,10 @@
       {
         "h": "Treino para todos os elencos",
         "items": [
+          [
+            "Treino adaptativo",
+            "O Save My Time escolhe cada sessão da equipe principal de acordo com seus jogos, a familiaridade tática e o cansaço, também durante as simulações do Super Vacation. Ele revê o plano a cada semana de jogo. Opcional para clubes e ativado por padrão se você comanda apenas uma seleção. Não disponível em carreiras online."
+          ],
           [
             "Agendas de treino",
             "aplicadas a todas as semanas editáveis, para um elenco ou todos, com um padrão adequado para times principais, base, B, reservas e elencos de meio período."
@@ -319,6 +323,10 @@
           [
             "Reputação dos adversários",
             "No Calendário (Shift+1), veja a reputação de cada clube ao lado do nome."
+          ],
+          [
+            "Seleções nacionais",
+            "Se você comanda apenas uma seleção, Space lê suas mensagens e continua. Alt+Space leva você à próxima partida; pressione de novo ali para jogá-la. A convocação é sempre sua. Comandar um clube e uma seleção ao mesmo tempo ainda não é totalmente compatível."
           ]
         ]
       },
@@ -327,11 +335,11 @@
         "items": [
           [
             "Conversas de contrato e reclamações de jogadores",
-            "responde a pedidos de contrato, reclamações de tempo de jogo e outras preocupações, testando respostas em uma cópia salva e mantendo só a que funciona."
+            "responde a pedidos de contrato, reclamações de tempo de jogo e outras preocupações, testando respostas em uma cópia salva e mantendo só a que funciona. Também pode pedir a um companheiro de equipe que converse com um jogador insatisfeito com o tempo de jogo. Nunca promete tempo de jogo, empréstimo ou saída, então alguns jogadores podem continuar insatisfeitos."
           ],
           [
             "Renovações",
-            "renova jogadores-chave antes que possam sair de graça, descontentes que querem um novo acordo e jogadores que receberam promessa de novo contrato (com o Save My Time)."
+            "renova jogadores-chave antes que possam sair de graça, descontentes que querem um novo acordo e jogadores que receberam promessa de novo contrato (com o Save My Time). Primeiro tenta deixar de fora a promessa de escalar o jogador na posição e função preferidas, mas a aceita se ele insistir ou não assinar sem ela."
           ],
           [
             "Categorias de base",
@@ -352,11 +360,11 @@
         "items": [
           [
             "Pedidos à diretoria",
-            "enviados automaticamente na sua ordem de prioridade: instalações, recrutamento de jovens, estádio, curso de treinador e mais. Você pode aceitar a visão do clube da diretoria e recusar reuniões sobre pedidos à diretoria."
+            "enviados automaticamente na sua ordem de prioridade: instalações, recrutamento de jovens, estádio, curso de treinador e mais. Você pode aceitar a visão do clube da diretoria e recusar reuniões sobre pedidos à diretoria, ou buscar o melhor resultado com save scumming usando o botão Continuar como mecanismo de avanço."
           ],
           [
             "Tarefas de rotina",
-            "coletivas de imprensa, confirmação dos capitães, lesões, código de conduta, bônus coletivos, números de camisa, sorteios, inscrição em competições, recursos de suspensão e de autorização de trabalho, transferências acordadas, boas-vindas aos novos contratados e mais."
+            "coletivas de imprensa, confirmação dos capitães, lesões, código de conduta, bônus coletivos, números de camisa, sorteios, inscrição em competições, recursos de suspensão e de autorização de trabalho, transferências acordadas, boas-vindas aos novos contratados, tamanho do campo, expectativas da temporada, propostas de troca, reunião de fim de temporada e mais."
           ],
           [
             "Inscrições e pré-temporada",
@@ -364,7 +372,11 @@
           ],
           [
             "Uma tecla para a caixa de entrada",
-            "Space resolve as tarefas de rotina da caixa de entrada e recusa propostas de transferência quando sua configuração de férias recusa todas as propostas. Ctrl+Space revisa a caixa de entrada de todas as datas sem avançar o relógio do jogo. Alt+Space leva você à próxima partida ou joga se você já estiver na preparação para o jogo."
+            "Space resolve as tarefas de rotina da caixa de entrada e recusa propostas de transferência quando sua configuração de férias recusa todas as propostas, exceto por jogadores que você ofereceu pelo TransferRoom. Ctrl+Space revisa a caixa de entrada de todas as datas sem avançar o relógio do jogo. Alt+Space leva você à próxima partida ou joga se você já estiver na preparação para o jogo."
+          ],
+          [
+            "Propostas de transferência",
+            "Se quiser, aceite só propostas que atinjam o seu preço exigido. Para jogadores que você ofereceu pelo TransferRoom, o Super Vacation pode aceitar a maior de várias propostas; se houver só uma, a decisão é sua."
           ],
           [
             "Relatórios detalhados",
@@ -372,7 +384,7 @@
           ],
           [
             "Continuar automaticamente após uma falha",
-            "Se for possível retomar a simulação após um erro, você tem 15 segundos para cancelar a retomada automática."
+            "Se for possível retomar a simulação após um erro, você tem 15 segundos para cancelar a retomada automática. Você também pode carregar seu jogo salvo e retomar uma simulação depois que o FM foi fechado ou travou."
           ],
           [
             "Jogadores em teste",
@@ -380,7 +392,11 @@
           ],
           [
             "Mais tarefas da caixa de entrada",
-            "Deixe o mod responder à coletiva de apresentação e recusar convites para dias de testes."
+            "Deixe o mod responder à coletiva de apresentação, aceitar um novo contrato que o clube oferecer a você e recusar convites para dias de testes."
+          ],
+          [
+            "Relatórios de problemas",
+            "Crie um zip com a simulação, seus jogos salvos e os logs quando algo der errado. Nada é enviado automaticamente."
           ]
         ]
       }

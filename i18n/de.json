@@ -106,7 +106,7 @@
       }
     ],
     "first_xi_intro": "Prüfe die Kadertiefe und vergleiche Spieler nach Position und Mitarbeiter nach Aufgabe. Alt+C wählt deine beste verfügbare Elf samt Ersatzbank.",
-    "save_my_time_intro": "Organisiere Training, Mentoring-Gruppen, Mitarbeiteraufgaben und Testspiele für deine Mannschaften.",
+    "save_my_time_intro": "Lass das Training deiner ersten Mannschaft automatisch planen und organisiere Training, Mentoring-Gruppen, Mitarbeiteraufgaben und Testspiele für deine Mannschaften.",
     "super_vacation_intro": "Simuliere eine Saison mit eigenen Regeln für Rotation und Spielwiederholungen oder spring direkt zum nächsten Spiel.",
     "localizations_p1": "Jeder Mod in 12 Sprachen: Englisch, Chinesisch (vereinfacht), Türkisch, Französisch, Koreanisch, Deutsch, Spanisch, Italienisch, Portugiesisch (Brasilien), Polnisch, Rumänisch und Russisch.",
     "localizations_p2": "Die Sprachwahl in der Titelleiste schaltet alle installierten Mods gleichzeitig um. Wähle die automatische Einstellung, um der Sprache von FM zu folgen, oder lege eine Sprache für die Mods fest.",
@@ -119,7 +119,7 @@
       "BepInEx 6, im Spiel installiert.",
       "Mindestens alle 5 Tage eine Internetverbindung (siehe unten)."
     ],
-    "multiplayer_note": "Die Online-Funktionen hängen vom Plugin und den Einstellungen des Hosts ab. In Super Vacation sind online nur die Posteingangs-Tastenkürzel Leertaste und Strg+Leertaste verfügbar.",
+    "multiplayer_note": "Die Online-Funktionen hängen vom Plugin und den Einstellungen des Hosts ab. In Super Vacation sind online nur die Posteingangs-Tastenkürzel Leertaste und Strg+Leertaste verfügbar. Das adaptive Training von Save My Time läuft nicht in Online-Karrieren.",
     "updates_h": "So funktionieren Updates",
     "updates_p": "Die vier Gameplay-Plugins prüfen mindestens alle fünf Tage online auf Updates. Fünf Tage nach Erscheinen einer neueren Version lassen ältere Versionen keine neuen Aktionen mehr zu. Updates findest du auf Patreon oder in deinem Polar-Kundenportal.",
     "updates_privacy": "Die Update-Prüfung lädt nur eine kleine, anonyme, öffentliche Versionsliste per HTTPS herunter. Die Mods erheben keine personenbezogenen Daten. Siehe die <a href=\"privacy.html\">Datenschutzerklärung</a>.",
@@ -198,7 +198,7 @@
           ],
           [
             "Super Vacation",
-            "Ergänzen Sie fehlende nummerierte Aufstellungen, ohne gespeicherte zu überschreiben. In lokalen Karrieren können ausgewählte Jugend- und Reservespieler standardmäßig in die erste Mannschaft aufrücken."
+            "Ergänzen Sie fehlende nummerierte Aufstellungen, ohne gespeicherte zu überschreiben. In lokalen Karrieren können ausgewählte Spieler aus den anderen Mannschaften Ihres Vereins standardmäßig in die erste Mannschaft aufrücken."
           ],
           [
             "Positionsbasierte Spitznamen",
@@ -206,7 +206,7 @@
           ],
           [
             "Beste Aufstellung vor dem Spiel",
-            "Alt+C setzt die beste verfügbare Elf samt Bank in Ihre Taktik und lässt verletzte und gelistete Spieler weg; Alt+1 bis Alt+6 laden gespeicherte Auswahlen."
+            "Alt+C setzt die beste verfügbare Elf und Bank in Ihre Taktik. Verletzte und gelistete Spieler bleiben außen vor, Spieler mit weniger als 95 % Frische werden geschont, wo ein frischerer spielen kann, und Spielregeln wie eine Begrenzung ausländischer Spieler werden beachtet. Alt+1 bis Alt+6 laden gespeicherte Aufstellungen."
           ],
           [
             "Nationalteams",
@@ -219,6 +219,10 @@
       {
         "h": "Training für jeden Kader",
         "items": [
+          [
+            "Adaptives Training",
+            "Save My Time wählt jede Einheit Ihrer ersten Mannschaft nach Spielplan, taktischer Vertrautheit und Müdigkeit, auch während Super Vacation läuft. Der Plan wird jede Spielwoche neu geprüft. Für Vereine optional; standardmäßig aktiv, wenn Sie nur eine Nationalmannschaft trainieren. Nicht in Online-Karrieren verfügbar."
+          ],
           [
             "Trainingspläne",
             "auf jede bearbeitbare Woche angewendet, für einen Kader oder alle, mit passender Vorgabe für erste Mannschaft, Jugend, B-Team, Reserve und Teilzeit-Kader."
@@ -319,6 +323,10 @@
           [
             "Ansehen der Gegner",
             "Unter Begegnungen (Shift+1) steht das Vereinsansehen neben dem Namen des Gegners."
+          ],
+          [
+            "Nationalmannschaften",
+            "Wenn Sie nur eine Nationalmannschaft trainieren, liest Space Ihre Nachrichten und fährt fort. Alt+Space führt zum nächsten Spiel; drücken Sie es dort erneut, um das Spiel auszutragen. Den Kader wählen immer Sie. Ein Verein und eine Nationalmannschaft zugleich werden noch nicht vollständig unterstützt."
           ]
         ]
       },
@@ -327,11 +335,11 @@
         "items": [
           [
             "Vertragsgespräche und Spielerbeschwerden",
-            "beantwortet Vertragsanfragen, Beschwerden über Spielzeit und andere Anliegen, probiert Antworten an einer gespeicherten Kopie aus und behält nur eine, die funktioniert."
+            "beantwortet Vertragsanfragen, Beschwerden über Spielzeit und andere Anliegen, probiert Antworten an einer gespeicherten Kopie aus und behält nur eine, die funktioniert. Super Vacation kann auch einen Mitspieler bitten, mit einem Spieler zu reden, der mit seiner Spielzeit unzufrieden ist. Spielzeit, eine Leihe oder einen Wechsel verspricht die Mod nie, daher können manche Spieler unzufrieden bleiben."
           ],
           [
             "Verlängerungen",
-            "verlängert Schlüsselspieler, bevor sie ablösefrei gehen können, unzufriedene Spieler, die einen neuen Vertrag wollen, und Spieler, denen ein neuer Vertrag versprochen wurde (mit Save My Time)."
+            "verlängert Schlüsselspieler, bevor sie ablösefrei gehen können, unzufriedene Spieler, die einen neuen Vertrag wollen, und Spieler, denen ein neuer Vertrag versprochen wurde (mit Save My Time). Dabei versucht Super Vacation zuerst, das Versprechen wegzulassen, den Spieler auf seiner bevorzugten Position und in seiner bevorzugten Rolle einzusetzen, nimmt es aber an, wenn er darauf besteht oder sonst nicht unterschreibt."
           ],
           [
             "Aufnahme von Jugendspielern",
@@ -352,11 +360,11 @@
         "items": [
           [
             "Vorstandsanfragen",
-            "automatisch in Ihrer Prioritätenreihenfolge gesendet: Einrichtungen, Jugendrekrutierung, Stadion, Trainerlehrgang und mehr. Auf Wunsch die Vereinsziele des Vorstands akzeptieren und Sitzungen zu Vorstandsanfragen ablehnen."
+            "automatisch in Ihrer Prioritätenreihenfolge gesendet: Einrichtungen, Jugendrekrutierung, Stadion, Trainerlehrgang und mehr. Auf Wunsch die Vereinsziele des Vorstands akzeptieren und Sitzungen zu Vorstandsanfragen ablehnen oder per Save-Scumming das beste Ergebnis suchen (mit der „Fortfahren“-Schaltfläche als Fortschritts-Engine)."
           ],
           [
             "Routineaufgaben",
-            "Pressekonferenzen, Kapitänsbestätigung, Verletzungen, Strafenkatalog, Kollektivprämien, Rückennummern, Auslosungen, Wettbewerbsmeldung, Einsprüche gegen Sperren und Arbeitserlaubnisse, vereinbarte Transfers, Begrüßung neuer Spieler und mehr."
+            "Pressekonferenzen, Kapitänsbestätigung, Verletzungen, Strafenkatalog, Kollektivprämien, Rückennummern, Auslosungen, Wettbewerbsmeldung, Einsprüche gegen Sperren und Arbeitserlaubnisse, vereinbarte Transfers, Begrüßung neuer Spieler, Platzgröße, Saisonziele, Trade-Angebote, Saisonabschlusssitzung und mehr."
           ],
           [
             "Meldung und Trainingslager",
@@ -364,7 +372,11 @@
           ],
           [
             "Eine Taste für den Posteingang",
-            "Space erledigt Routineaufgaben im Posteingang und lehnt Transferangebote ab, wenn Ihre Urlaubseinstellung alle Angebote ablehnt. Ctrl+Space prüft den Posteingang über alle Tage hinweg, ohne die Spielzeit voranzubringen. Alt+Space führt zum nächsten Spiel oder spielt es, wenn Sie bereits in der Spielvorbereitung sind."
+            "Space erledigt Routineaufgaben im Posteingang und lehnt Transferangebote ab, wenn Ihre Urlaubseinstellung alle Angebote ablehnt, außer bei Spielern, die Sie über TransferRoom angeboten haben. Ctrl+Space prüft den Posteingang über alle Tage hinweg, ohne die Spielzeit voranzubringen. Alt+Space führt zum nächsten Spiel oder spielt es, wenn Sie bereits in der Spielvorbereitung sind."
+          ],
+          [
+            "Transferangebote",
+            "Auf Wunsch nur Angebote annehmen, die Ihre Ablöseforderung erfüllen. Bei Spielern, die Sie über TransferRoom angeboten haben, kann Super Vacation das höchste von mehreren Geboten annehmen; ein einzelnes Gebot überlässt es Ihnen."
           ],
           [
             "Detaillierte Berichte",
@@ -372,7 +384,7 @@
           ],
           [
             "Nach einem Fehler automatisch fortsetzen",
-            "Nach einem behebbaren Fehler haben Sie 15 Sekunden Zeit, den automatischen Neustart abzubrechen."
+            "Nach einem behebbaren Fehler haben Sie 15 Sekunden Zeit, den automatischen Neustart abzubrechen. Wurde FM geschlossen oder ist es abgestürzt, können Sie auch Ihren Spielstand laden und den Lauf fortsetzen."
           ],
           [
             "Probetraining",
@@ -380,7 +392,11 @@
           ],
           [
             "Weitere Posteingangsaufgaben",
-            "Lassen Sie die Mod die Fragen der Antritts-Pressekonferenz beantworten und Einladungen zum Sichtungstag ablehnen."
+            "Lassen Sie die Mod die Fragen der Antritts-Pressekonferenz beantworten, einen neuen Vertrag annehmen, den Ihr Verein Ihnen anbietet, und Einladungen zum Sichtungstag ablehnen."
+          ],
+          [
+            "Problemberichte",
+            "Erstellen Sie eine ZIP-Datei mit dem Lauf, seinen Spielständen und den Protokollen, wenn etwas schiefgeht. Es wird nichts für Sie hochgeladen."
           ]
         ]
       }

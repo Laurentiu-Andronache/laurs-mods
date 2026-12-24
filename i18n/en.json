@@ -106,7 +106,7 @@
       }
     ],
     "first_xi_intro": "Check squad depth and rank players by position and staff by job. Press Alt+C to pick your best available XI and bench.",
-    "save_my_time_intro": "Set up training, mentoring groups, staff duties and friendlies across your squads.",
+    "save_my_time_intro": "Let your main team’s training plan itself, and set up training, mentoring groups, staff duties and friendlies across your squads.",
     "super_vacation_intro": "Simulate a season with your own rotation and retry rules, or skip straight to the next match.",
     "localizations_p1": "Every mod in 12 languages: English, Chinese (Simplified), Turkish, French, Korean, German, Spanish, Italian, Portuguese (Brazil), Polish, Romanian and Russian.",
     "localizations_p2": "The title bar language selector switches all installed mods at once. Choose Auto to follow FM’s language or select a language for the mods.",
@@ -119,7 +119,7 @@
       "BepInEx 6 installed in the game.",
       "An internet connection at least once every 5 days (see below)."
     ],
-    "multiplayer_note": "Online features depend on the plugin and host settings. In Super Vacation, only the Space and Ctrl+Space inbox shortcuts are available online.",
+    "multiplayer_note": "Online features depend on the plugin and host settings. In Super Vacation, only the Space and Ctrl+Space inbox shortcuts are available online. Save My Time’s adaptive training doesn’t run in online careers.",
     "updates_h": "How updates work",
     "updates_p": "The four gameplay plugins check online at least once every five days. Older versions stop accepting new operations five days after a newer version is published. Download updates from Patreon or your Polar customer portal.",
     "updates_privacy": "The update check only downloads a small, anonymous public version list over HTTPS. The mods do not collect personal data. See the <a href=\"privacy.html\">privacy policy</a>.",
@@ -198,7 +198,7 @@
           ],
           [
             "Super Vacation",
-            "Fill missing numbered lineups without overwriting saved ones. In local careers, selected youth and reserve players can move to the senior squad by default."
+            "Fill missing numbered lineups without overwriting saved ones. In local careers, selected players from your club’s other squads can move to the senior squad by default."
           ],
           [
             "Position-based nicknames",
@@ -206,7 +206,7 @@
           ],
           [
             "Best lineup before a match",
-            "Alt+C puts the best available eleven and bench into your tactic, leaving out injured and listed players; Alt+1 to Alt+6 load saved selections."
+            "Alt+C puts the best available eleven and bench into your tactic. It leaves out injured and listed players, rests players below 95% condition where someone fitter can play, and follows match rules such as a limit on foreign players. Alt+1 to Alt+6 load saved selections."
           ],
           [
             "National teams",
@@ -219,6 +219,10 @@
       {
         "h": "Training for every squad",
         "items": [
+          [
+            "Adaptive training",
+            "Let Save My Time choose every session for your main team from your fixtures, tactical familiarity and tiredness, also during Super Vacation runs. It checks the plan again every game week. Optional for clubs, on by default if you manage only a national team. Not available in online careers."
+          ],
           [
             "Training schedules",
             "applied to every editable week, for one squad or all of them, with a suitable default for first teams, youth, B, reserve and part-time squads."
@@ -319,6 +323,10 @@
           [
             "Opponent reputation",
             "See each club’s reputation beside its name in Fixtures (Shift+1)."
+          ],
+          [
+            "National teams",
+            "If you manage only a national team, Space reads your messages and continues. Alt+Space takes you to the next match; press it again there to play it. You always pick the squad. Managing a club and a national team together is not fully supported yet."
           ]
         ]
       },
@@ -327,11 +335,11 @@
         "items": [
           [
             "Contract talks and player complaints",
-            "answers contract requests, playing-time complaints and other concerns, trying replies on a saved copy and keeping only one that works."
+            "answers contract requests, playing-time complaints and other concerns, trying replies on a saved copy and keeping only one that works. It can also ask a teammate to talk to a player who is unhappy about playing time. It never promises playing time, a loan or a move, so some players may stay unhappy."
           ],
           [
             "Renewals",
-            "renews key players before they can leave on a free, unhappy players who want a new deal, and players promised a new contract (with Save My Time)."
+            "renews key players before they can leave on a free, unhappy players who want a new deal, and players promised a new contract (with Save My Time). In each renewal, it first tries to leave out the promise to play the player in his preferred position and role, but accepts it if he insists or won’t sign without it."
           ],
           [
             "Youth intakes",
@@ -352,11 +360,11 @@
         "items": [
           [
             "Board requests",
-            "sent automatically in your order of priority: facilities, youth recruitment, stadium, coaching course and more. Optionally accept the board’s club vision and decline meetings about board requests."
+            "sent automatically in your order of priority: facilities, youth recruitment, stadium, coaching course and more. Optionally accept the board’s club vision, and decline meetings about board requests or save scum them with the Continue button as the progression engine."
           ],
           [
             "Routine tasks",
-            "press conferences, captain confirmation, injuries, code of conduct, collective bonuses, squad numbers, draws, competition registration, suspension and work permit appeals, agreed transfers, welcoming new signings, and more."
+            "press conferences, captain confirmation, injuries, code of conduct, collective bonuses, squad numbers, draws, competition registration, suspension and work permit appeals, agreed transfers, welcoming new signings, pitch size, season expectations, trade proposals, the end-of-season team meeting, and more."
           ],
           [
             "Registration and training camps",
@@ -364,7 +372,11 @@
           ],
           [
             "One key for the inbox",
-            "Space handles routine inbox tasks and rejects transfer bids when your vacation setting rejects all offers. Ctrl+Space reviews the inbox across all dates without moving the game clock. Alt+Space takes you to the next match or plays it if you’re already at match preparation."
+            "Space handles routine inbox tasks and rejects transfer bids when your vacation setting rejects all offers, except for players you offered out through TransferRoom. Ctrl+Space reviews the inbox across all dates without moving the game clock. Alt+Space takes you to the next match or plays it if you’re already at match preparation."
+          ],
+          [
+            "Transfer offers",
+            "Optionally accept only offers that meet your asking price. For players you offered out through TransferRoom, Super Vacation can take the highest of several bids and leaves a single bid to you."
           ],
           [
             "Detailed reports",
@@ -372,7 +384,7 @@
           ],
           [
             "Continue automatically after a failure",
-            "After a recoverable failure, you have 15 seconds to cancel the automatic restart."
+            "After a recoverable failure, you have 15 seconds to cancel the automatic restart. You can also load your save and resume a run after FM was closed or crashed."
           ],
           [
             "Incoming trials",
@@ -380,7 +392,11 @@
           ],
           [
             "More inbox tasks",
-            "Let the mod answer your unveiling press conference and decline Trial Day invitations."
+            "Let the mod answer your unveiling press conference, accept a new contract your club offers you, and decline Trial Day invitations."
+          ],
+          [
+            "Problem reports",
+            "Create one zip with a run, its saves and the logs when something goes wrong. Nothing is uploaded for you."
           ]
         ]
       }

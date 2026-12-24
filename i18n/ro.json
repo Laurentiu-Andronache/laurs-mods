@@ -106,7 +106,7 @@
       }
     ],
     "first_xi_intro": "Vezi cum stai pe fiecare post și compară jucătorii după post și membrii staffului după funcție. Alt+C alege cel mai bun unsprezece disponibil și rezervele.",
-    "save_my_time_intro": "Organizează antrenamentele, grupele de mentorat, responsabilitățile staffului și amicalele pentru echipele tale.",
+    "save_my_time_intro": "Lasă antrenamentul primei echipe să se planifice singur și organizează antrenamentele, grupele de mentorat, responsabilitățile staffului și amicalele pentru echipele tale.",
     "super_vacation_intro": "Simulează un sezon cu propriile reguli de rotație și rejucare a meciurilor sau treci direct la următoarea partidă.",
     "localizations_p1": "Fiecare mod în 12 limbi: engleză, chineză (simplificată), turcă, franceză, coreeană, germană, spaniolă, italiană, portugheză (Brazilia), poloneză, română și rusă.",
     "localizations_p2": "Selectorul de limbă din bara de titlu schimbă simultan limba tuturor modurilor instalate. Cu Auto, modurile urmează limba din FM. Poți alege și o limbă pentru moduri.",
@@ -119,7 +119,7 @@
       "BepInEx 6 instalat în joc.",
       "O conexiune la internet cel puțin o dată la 5 zile (vezi mai jos)."
     ],
-    "multiplayer_note": "Funcțiile online depind de plugin și de setările gazdei. În Super Vacation, online sunt disponibile doar scurtăturile Space și Ctrl+Space pentru inbox.",
+    "multiplayer_note": "Funcțiile online depind de plugin și de setările gazdei. În Super Vacation, online sunt disponibile doar scurtăturile Space și Ctrl+Space pentru inbox. Antrenamentul adaptiv din Save My Time nu funcționează în carierele online.",
     "updates_h": "Cum funcționează actualizările",
     "updates_p": "Cele patru pluginuri de joc verifică online actualizările cel puțin o dată la cinci zile. Versiunile vechi nu mai acceptă operațiuni noi la cinci zile după publicarea unei versiuni mai recente. Descarcă actualizările de pe Patreon sau din portalul de client Polar.",
     "updates_privacy": "Verificarea actualizărilor descarcă doar o mică listă publică și anonimă de versiuni, prin HTTPS. Modurile nu colectează date personale. Vezi <a href=\"privacy.html\">politica de confidențialitate</a>.",
@@ -198,7 +198,7 @@
           ],
           [
             "Super Vacation",
-            "Creează selecțiile numerotate care lipsesc și păstrează-le pe cele salvate. În carierele locale, promovarea juniorilor și rezervelor selectate la prima echipă este activată implicit."
+            "Creează selecțiile numerotate care lipsesc și păstrează-le pe cele salvate. În carierele locale, promovarea la prima echipă a jucătorilor selectați din celelalte echipe ale clubului este activată implicit."
           ],
           [
             "Porecle bazate pe poziție",
@@ -206,7 +206,7 @@
           ],
           [
             "Cea mai bună echipă înainte de meci",
-            "Alt+C pune în tactica ta cel mai bun unsprezece și banca disponibile, fără accidentați și jucători de pe lista de transferuri; Alt+1 până la Alt+6 încarcă selecțiile salvate."
+            "Alt+C pune în tactica ta cel mai bun unsprezece și banca disponibile. Lasă pe dinafară accidentații și jucătorii de pe lista de transferuri, îi odihnește pe cei cu condiția sub 95% acolo unde poate juca cineva mai odihnit și respectă regulile meciului, cum ar fi o limită de jucători străini. Alt+1 până la Alt+6 încarcă selecțiile salvate."
           ],
           [
             "Echipe naționale",
@@ -219,6 +219,10 @@
       {
         "h": "Antrenament pentru fiecare lot",
         "items": [
+          [
+            "Antrenament adaptiv",
+            "Save My Time alege fiecare sesiune a primei echipe în funcție de meciuri, familiaritatea tactică și oboseală, inclusiv în timpul simulărilor Super Vacation. Verifică din nou planul în fiecare săptămână de joc. Opțional pentru cluburi, activat implicit dacă antrenezi doar o echipă națională. Nu este disponibil în carierele online."
+          ],
           [
             "Programe de antrenament",
             "aplicate fiecărei săptămâni editabile, pentru un lot sau pentru toate, cu o setare implicită potrivită pentru prima echipă, tineret, echipa B, rezerve și loturi part-time."
@@ -319,6 +323,10 @@
           [
             "Reputația adversarilor",
             "În calendarul meciurilor (Shift+1), vezi reputația fiecărui club lângă numele său."
+          ],
+          [
+            "Echipe naționale",
+            "Dacă antrenezi doar o echipă națională, Space îți citește mesajele și continuă. Alt+Space te duce la următorul meci; apasă din nou acolo ca să îl joci. Lotul îl alegi mereu tu. Un club și o echipă națională în același timp nu sunt încă suportate complet."
           ]
         ]
       },
@@ -327,11 +335,11 @@
         "items": [
           [
             "Negocieri de contract și plângeri ale jucătorilor",
-            "răspunde la cereri de contract, plângeri legate de timpul de joc și alte nemulțumiri, încercând răspunsurile pe o copie salvată și păstrând doar unul care funcționează."
+            "răspunde la cereri de contract, plângeri legate de timpul de joc și alte nemulțumiri, încercând răspunsurile pe o copie salvată și păstrând doar unul care funcționează. Poate și să roage un coechipier să vorbească cu un jucător nemulțumit de timpul de joc. Nu promite niciodată timp de joc, un împrumut sau un transfer, așa că unii jucători pot rămâne nemulțumiți."
           ],
           [
             "Prelungiri",
-            "prelungește contractele jucătorilor-cheie înainte să poată pleca gratis, ale jucătorilor nemulțumiți care vor o înțelegere nouă și ale celor cărora li s-a promis un contract nou (cu Save My Time)."
+            "prelungește contractele jucătorilor-cheie înainte să poată pleca gratis, ale jucătorilor nemulțumiți care vor o înțelegere nouă și ale celor cărora li s-a promis un contract nou (cu Save My Time). Încearcă mai întâi să evite promisiunea că jucătorul va fi folosit pe poziția și în rolul preferate, dar o acceptă dacă el insistă sau nu semnează fără ea."
           ],
           [
             "Generații de juniori",
@@ -352,11 +360,11 @@
         "items": [
           [
             "Cereri către conducere",
-            "trimise automat în ordinea ta de prioritate: facilități, recrutare de juniori, stadion, curs de antrenori și altele. Poți accepta viziunea clubului propusă de conducere și refuza întâlnirile legate de cererile adresate conducerii."
+            "trimise automat în ordinea ta de prioritate: facilități, recrutare de juniori, stadion, curs de antrenori și altele. Poți accepta viziunea clubului propusă de conducere, iar întâlnirile legate de cererile adresate conducerii le poți refuza sau poți căuta cel mai bun rezultat prin save scumming, cu butonul „Continue” ca motor de avansare."
           ],
           [
             "Sarcini de rutină",
-            "conferințe de presă, confirmarea căpitanilor, accidentări, cod de conduită, bonusuri colective, numere de tricou, trageri la sorți, înscrierea în competiții, contestații pentru suspendări și permise de muncă, transferuri convenite, bun venit pentru noii transferați și altele."
+            "conferințe de presă, confirmarea căpitanilor, accidentări, cod de conduită, bonusuri colective, numere de tricou, trageri la sorți, înscrierea în competiții, contestații pentru suspendări și permise de muncă, transferuri convenite, bun venit pentru noii transferați, dimensiunea terenului, așteptările pentru sezon, propuneri de schimb, ședința de final de sezon și altele."
           ],
           [
             "Înscrieri și cantonamente",
@@ -364,7 +372,11 @@
           ],
           [
             "O tastă pentru inbox",
-            "Space rezolvă sarcinile de rutină din inbox și respinge ofertele de transfer când setarea ta de vacanță respinge toate ofertele. Ctrl+Space verifică mesajele din toate datele fără să avanseze timpul în joc. Alt+Space te duce la următorul meci sau îl joacă dacă ești deja la pregătirea meciului."
+            "Space rezolvă sarcinile de rutină din inbox și respinge ofertele de transfer când setarea ta de vacanță respinge toate ofertele, cu excepția celor pentru jucătorii propuși de tine prin TransferRoom. Ctrl+Space verifică mesajele din toate datele fără să avanseze timpul în joc. Alt+Space te duce la următorul meci sau îl joacă dacă ești deja la pregătirea meciului."
+          ],
+          [
+            "Oferte de transfer",
+            "Dacă vrei, acceptă doar ofertele care ating prețul cerut de tine. Pentru jucătorii propuși de tine prin TransferRoom, Super Vacation poate accepta cea mai mare dintre mai multe oferte; dacă e una singură, decizi tu."
           ],
           [
             "Rapoarte detaliate",
@@ -372,7 +384,7 @@
           ],
           [
             "Continuă automat după o eroare",
-            "Dacă simularea poate continua după o eroare, ai 15 secunde să anulezi reluarea automată."
+            "Dacă simularea poate continua după o eroare, ai 15 secunde să anulezi reluarea automată. Poți și să încarci salvarea și să reiei o simulare după ce FM a fost închis sau s-a blocat."
           ],
           [
             "Jucători în probe",
@@ -380,7 +392,11 @@
           ],
           [
             "Mai multe sarcini din inbox",
-            "Lasă modul să răspundă la conferința de presă de prezentare și să refuze invitațiile la „Trial Day”."
+            "Lasă modul să răspundă la conferința de presă de prezentare, să accepte un contract nou pe care clubul ți-l oferă ție și să refuze invitațiile la „Trial Day”."
+          ],
+          [
+            "Rapoarte de problemă",
+            "Creează un fișier zip cu simularea, salvările ei și jurnalele când ceva nu merge bine. Nimic nu se încarcă automat."
           ]
         ]
       }

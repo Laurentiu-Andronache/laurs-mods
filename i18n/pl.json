@@ -106,7 +106,7 @@
       }
     ],
     "first_xi_intro": "Sprawdź głębię składu i porównaj piłkarzy według pozycji, a członków sztabu według funkcji. Alt+C wybiera najlepszą dostępną jedenastkę i rezerwowych.",
-    "save_my_time_intro": "Zaplanuj treningi, grupy mentoringowe, obowiązki sztabu i sparingi swoich zespołów.",
+    "save_my_time_intro": "Pozwól, by trening pierwszego zespołu planował się sam, i ustaw treningi, grupy mentoringowe, obowiązki sztabu i sparingi swoich zespołów.",
     "super_vacation_intro": "Symuluj sezon według własnych zasad rotacji i powtarzania meczów albo przejdź prosto do następnego spotkania.",
     "localizations_p1": "Każdy mod w 12 językach: angielskim, chińskim (uproszczonym), tureckim, francuskim, koreańskim, niemieckim, hiszpańskim, włoskim, portugalskim (Brazylia), polskim, rumuńskim i rosyjskim.",
     "localizations_p2": "Selektor języka na pasku tytułowym zmienia język wszystkich zainstalowanych modów jednocześnie. Wybierz ustawienie automatyczne, aby używać języka FM, albo ustaw język modów.",
@@ -119,7 +119,7 @@
       "BepInEx 6 zainstalowany w grze.",
       "Połączenie z internetem co najmniej raz na 5 dni (patrz niżej)."
     ],
-    "multiplayer_note": "Funkcje online zależą od pluginu i ustawień gospodarza. W Super Vacation online dostępne są tylko skróty skrzynki odbiorczej Spacja i Ctrl+Spacja.",
+    "multiplayer_note": "Funkcje online zależą od pluginu i ustawień gospodarza. W Super Vacation online dostępne są tylko skróty skrzynki odbiorczej Spacja i Ctrl+Spacja. Trening adaptacyjny Save My Time nie działa w karierach online.",
     "updates_h": "Jak działają aktualizacje",
     "updates_p": "Cztery pluginy wpływające na rozgrywkę sprawdzają aktualizacje online co najmniej raz na pięć dni. Starsze wersje przestają przyjmować nowe operacje pięć dni po wydaniu nowszej wersji. Pobierz aktualizację z Patreona lub portalu klienta Polar.",
     "updates_privacy": "Sprawdzanie aktualizacji pobiera przez HTTPS wyłącznie niewielką, anonimową, publiczną listę wersji. Mody nie zbierają danych osobowych. Zobacz <a href=\"privacy.html\">politykę prywatności</a>.",
@@ -198,7 +198,7 @@
           ],
           [
             "Super Vacation",
-            "Uzupełnij brakujące numerowane składy, zachowując już zapisane. W karierach lokalnych domyślnie włączony jest awans wybranych juniorów i rezerwowych do pierwszego zespołu."
+            "Uzupełnij brakujące numerowane składy, zachowując już zapisane. W karierach lokalnych domyślnie włączony jest awans wybranych zawodników z pozostałych drużyn klubu do pierwszego zespołu."
           ],
           [
             "Przydomki według pozycji",
@@ -206,7 +206,7 @@
           ],
           [
             "Najlepszy skład przed meczem",
-            "Alt+C wstawia do taktyki najlepszą dostępną jedenastkę i ławkę, pomijając kontuzjowanych i wystawionych na listę; Alt+1 do Alt+6 wczytują zapisane składy."
+            "Alt+C wstawia do taktyki najlepszą dostępną jedenastkę i ławkę. Pomija kontuzjowanych i wystawionych na listę, daje odpocząć zawodnikom z kondycją poniżej 95% tam, gdzie może zagrać ktoś bardziej wypoczęty, i przestrzega zasad meczu, takich jak limit obcokrajowców. Alt+1 do Alt+6 wczytują zapisane składy."
           ],
           [
             "Reprezentacje narodowe",
@@ -219,6 +219,10 @@
       {
         "h": "Trening dla każdej kadry",
         "items": [
+          [
+            "Trening adaptacyjny",
+            "Save My Time dobiera każdą sesję pierwszego zespołu na podstawie terminarza, znajomości taktyki i zmęczenia, także podczas symulacji Super Vacation. Sprawdza plan ponownie w każdym tygodniu gry. Opcjonalny w klubach, domyślnie włączony, jeśli prowadzisz tylko reprezentację. Niedostępny w karierach online."
+          ],
           [
             "Plany treningowe",
             "stosowane do każdego edytowalnego tygodnia, dla jednej kadry lub wszystkich, z odpowiednią wartością domyślną dla pierwszego zespołu, młodzieży, drużyny B, rezerw i kadr niepełnoetatowych."
@@ -319,6 +323,10 @@
           [
             "Reputacja rywali",
             "W terminarzu (Shift+1) obok nazwy każdego klubu zobaczysz jego reputację."
+          ],
+          [
+            "Reprezentacje narodowe",
+            "Jeśli prowadzisz tylko reprezentację, Space czyta wiadomości i kontynuuje grę. Alt+Space przechodzi do następnego meczu; naciśnij ponownie, aby go rozegrać. Kadrę zawsze wybierasz Ty. Jednoczesne prowadzenie klubu i reprezentacji nie jest jeszcze w pełni obsługiwane."
           ]
         ]
       },
@@ -327,11 +335,11 @@
         "items": [
           [
             "Negocjacje kontraktowe i skargi zawodników",
-            "odpowiada na prośby o kontrakt, skargi na czas gry i inne problemy; testuje odpowiedzi na zapisanej kopii i zachowuje tylko tę, która działa."
+            "odpowiada na prośby o kontrakt, skargi na czas gry i inne problemy; testuje odpowiedzi na zapisanej kopii i zachowuje tylko tę, która działa. Może też poprosić kolegę z drużyny o rozmowę z zawodnikiem niezadowolonym z czasu gry. Nigdy nie obiecuje czasu gry, wypożyczenia ani odejścia, więc niektórzy zawodnicy mogą pozostać niezadowoleni."
           ],
           [
             "Przedłużenia",
-            "przedłuża kontrakty kluczowych zawodników, zanim odejdą za darmo, niezadowolonych zawodników chcących nowej umowy oraz zawodników, którym obiecano nowy kontrakt (z Save My Time)."
+            "przedłuża kontrakty kluczowych zawodników, zanim odejdą za darmo, niezadowolonych zawodników chcących nowej umowy oraz zawodników, którym obiecano nowy kontrakt (z Save My Time). Najpierw próbuje pominąć obietnicę gry na preferowanej pozycji i w preferowanej roli, ale przyjmuje ją, jeśli zawodnik nalega lub nie chce bez niej podpisać umowy."
           ],
           [
             "Nabór juniorów",
@@ -352,11 +360,11 @@
         "items": [
           [
             "Prośby do zarządu",
-            "wysyłane automatycznie według Twojej kolejności priorytetów: obiekty, rekrutacja młodzieży, stadion, kurs trenerski i więcej. Możesz zaakceptować strategię klubu proponowaną przez zarząd i odrzucać spotkania w sprawie próśb do zarządu."
+            "wysyłane automatycznie według Twojej kolejności priorytetów: obiekty, rekrutacja młodzieży, stadion, kurs trenerski i więcej. Możesz zaakceptować strategię klubu proponowaną przez zarząd, a spotkania w sprawie próśb do zarządu odrzucać albo szukać w nich najlepszego wyniku przez save scumming, z przyciskiem Kontynuuj jako silnikiem postępu gry."
           ],
           [
             "Rutynowe zadania",
-            "konferencje prasowe, potwierdzanie kapitanów, kontuzje, kodeks postępowania, premie zbiorowe, numery na koszulkach, losowania, rejestracja do rozgrywek, odwołania od zawieszeń i w sprawie pozwoleń na pracę, uzgodnione transfery, witanie nowych zawodników i więcej."
+            "konferencje prasowe, potwierdzanie kapitanów, kontuzje, kodeks postępowania, premie zbiorowe, numery na koszulkach, losowania, rejestracja do rozgrywek, odwołania od zawieszeń i w sprawie pozwoleń na pracę, uzgodnione transfery, witanie nowych zawodników, rozmiar boiska, oczekiwania na sezon, propozycje wymiany, posezonowe zebranie zespołu i więcej."
           ],
           [
             "Rejestracja i zgrupowania",
@@ -364,7 +372,11 @@
           ],
           [
             "Jeden klawisz do skrzynki",
-            "Space obsługuje rutynowe zadania w skrzynce i odrzuca oferty transferowe, gdy Twoje ustawienie urlopu odrzuca wszystkie oferty. Ctrl+Space sprawdza skrzynkę ze wszystkich dni bez przesuwania czasu w grze. Alt+Space przechodzi do następnego meczu lub rozgrywa go, jeśli trwa już przygotowanie do spotkania."
+            "Space obsługuje rutynowe zadania w skrzynce i odrzuca oferty transferowe, gdy Twoje ustawienie urlopu odrzuca wszystkie oferty, z wyjątkiem ofert za zawodników zaoferowanych przez TransferRoom. Ctrl+Space sprawdza skrzynkę ze wszystkich dni bez przesuwania czasu w grze. Alt+Space przechodzi do następnego meczu lub rozgrywa go, jeśli trwa już przygotowanie do spotkania."
+          ],
+          [
+            "Oferty transferowe",
+            "Możesz przyjmować tylko oferty, które spełniają Twoje oczekiwania finansowe. W przypadku zawodników zaoferowanych przez TransferRoom Super Vacation może przyjąć najwyższą z kilku ofert, a pojedynczą pozostawia Tobie."
           ],
           [
             "Szczegółowe raporty",
@@ -372,7 +384,7 @@
           ],
           [
             "Kontynuuj automatycznie po błędzie",
-            "Jeśli po błędzie można wznowić symulację, masz 15 sekund na anulowanie automatycznego wznowienia."
+            "Jeśli po błędzie można wznowić symulację, masz 15 sekund na anulowanie automatycznego wznowienia. Możesz też wczytać zapis i wznowić symulację po zamknięciu lub awarii FM."
           ],
           [
             "Zawodnicy na testach",
@@ -380,7 +392,11 @@
           ],
           [
             "Więcej zadań ze skrzynki",
-            "Pozwól modowi odpowiadać na pytania podczas konferencji powitalnej i odrzucać zaproszenia na dni testów."
+            "Pozwól modowi odpowiadać na pytania podczas konferencji powitalnej, przyjąć nową umowę, którą klub zaproponuje Tobie, i odrzucać zaproszenia na dni testów."
+          ],
+          [
+            "Raporty o problemach",
+            "Gdy coś pójdzie nie tak, utwórz jeden plik zip z symulacją, jej zapisami i logami. Nic nie jest wysyłane za Ciebie."
           ]
         ]
       }
