@@ -22,7 +22,10 @@
   },
   {
     "country": "China",
-    "bytes": 186219974
+    "version": "v1.0",
+    "bytes": 186219974,
+    "updated": "2026-12-24",
+    "url": "https://www.patreon.com/LaurMods/posts/fm27-china-v1-0-179273100"
   },
   {
     "country": "South Korea",
