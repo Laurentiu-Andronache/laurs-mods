@@ -547,5 +547,36 @@
       "FM 기본 선수단 표와 선수 프로필 링크를 유지하세요. Super Vacation은 계약 작업 후 같은 선수의 프로필을 다시 열 수 있어야 합니다. First XI를 위해 프로필의 기본 기량 항목을 유지하고 밝은 배경과 어두운 배경 모두에서 평점 색상을 확인하세요.",
       "FM의 기본 조작 요소를 그대로 쓰는 인기 스킨을 우선 지원합니다. 스킨이 업데이트될 때마다 바뀌는 메뉴, 버튼 ID, 훅에 맞춰 별도의 플러그인 수정판을 유지하지는 않습니다."
     ]
+  },
+  "packs": {
+    "title": "국가별 팩",
+    "intro": "Windows와 Mac용 Steam 버전 FM27에서 무료로 이용하세요. 국가별 리그와 그래픽을 한 번에 설치할 수 있습니다.",
+    "updated": "업데이트",
+    "soon": "출시 예정",
+    "more": "더 많은 다운로드",
+    "countries": {
+      "Italy": "이탈리아",
+      "Romania": "루마니아",
+      "Poland": "폴란드",
+      "China": "중국",
+      "South Korea": "대한민국",
+      "Turkey": "튀르키예",
+      "France": "프랑스",
+      "Germany": "독일",
+      "Spain": "스페인",
+      "Brazil": "브라질",
+      "Portugal": "포르투갈",
+      "England": "잉글랜드",
+      "Russia": "러시아",
+      "Scotland": "스코틀랜드",
+      "Netherlands": "네덜란드",
+      "Belgium": "벨기에",
+      "Greece": "그리스",
+      "Argentina": "아르헨티나",
+      "Japan": "일본",
+      "Serbia": "세르비아",
+      "Czechia": "체코",
+      "Indonesia": "인도네시아"
+    }
   }
 }

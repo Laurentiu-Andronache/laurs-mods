@@ -547,5 +547,36 @@
       "FM’nin kendi kadro tablosuna ve oyuncu profili bağlantılarına erişimi koruyun. Super Vacation, sözleşme işleminden sonra aynı oyuncunun profilini yeniden açabilmeli. First XI için profillerdeki yerleşik yetenek alanlarını koruyun ve puan renklerini hem açık hem koyu arka planlarda kontrol edin.",
       "FM’nin standart kontrolleriyle çalışan popüler temalara öncelik veriyorum. Her tema sürümünde değişen menüler, düğme kimlikleri veya hook’lar için ayrı eklenti düzeltmeleri hazırlamayacağım."
     ]
+  },
+  "packs": {
+    "title": "Ülke paketleri",
+    "intro": "Steam'deki FM27 için ücretsiz paketler (Windows ve Mac). Her ülkenin liglerini ve grafiklerini tek seferde kurun.",
+    "updated": "Son güncelleme",
+    "soon": "Yakında",
+    "more": "Diğer indirmeler",
+    "countries": {
+      "Italy": "İtalya",
+      "Romania": "Romanya",
+      "Poland": "Polonya",
+      "China": "Çin",
+      "South Korea": "Güney Kore",
+      "Turkey": "Türkiye",
+      "France": "Fransa",
+      "Germany": "Almanya",
+      "Spain": "İspanya",
+      "Brazil": "Brezilya",
+      "Portugal": "Portekiz",
+      "England": "İngiltere",
+      "Russia": "Rusya",
+      "Scotland": "İskoçya",
+      "Netherlands": "Hollanda",
+      "Belgium": "Belçika",
+      "Greece": "Yunanistan",
+      "Argentina": "Arjantin",
+      "Japan": "Japonya",
+      "Serbia": "Sırbistan",
+      "Czechia": "Çekya",
+      "Indonesia": "Endonezya"
+    }
   }
 }

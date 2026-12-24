@@ -547,5 +547,36 @@
       "Keep FM’s native squad table and player links available. Super Vacation needs to reopen the same player after a contract action. For First XI, preserve the native ability fields on profiles and check rating colours against both light and dark backgrounds.",
       "I prioritise popular skins that work with FM’s standard controls. I won’t maintain separate plugin fixes for menus, button IDs or hooks that change with every skin release."
     ]
+  },
+  "packs": {
+    "title": "Country Packs",
+    "intro": "Free FM27 packs for Steam on Windows and Mac. Each installer includes local leagues and graphics.",
+    "updated": "Updated",
+    "soon": "Coming soon",
+    "more": "More downloads",
+    "countries": {
+      "Italy": "Italy",
+      "Romania": "Romania",
+      "Poland": "Poland",
+      "China": "China",
+      "South Korea": "South Korea",
+      "Turkey": "Turkey",
+      "France": "France",
+      "Germany": "Germany",
+      "Spain": "Spain",
+      "Brazil": "Brazil",
+      "Portugal": "Portugal",
+      "England": "England",
+      "Russia": "Russia",
+      "Scotland": "Scotland",
+      "Netherlands": "Netherlands",
+      "Belgium": "Belgium",
+      "Greece": "Greece",
+      "Argentina": "Argentina",
+      "Japan": "Japan",
+      "Serbia": "Serbia",
+      "Czechia": "Czechia",
+      "Indonesia": "Indonesia"
+    }
   }
 }

@@ -547,5 +547,36 @@
       "Conserva la tabla nativa de la plantilla y los enlaces a jugadores de FM. Super Vacation tiene que poder volver a abrir el perfil del mismo jugador tras una acción sobre su contrato. Para First XI, conserva los campos nativos de calidad en los perfiles y comprueba los colores de las valoraciones sobre fondos claros y oscuros.",
       "Doy prioridad a los skins populares que funcionan con los controles estándar de FM. No mantendré correcciones específicas del plugin para menús, identificadores de botones o hooks que cambien con cada versión del skin."
     ]
+  },
+  "packs": {
+    "title": "Packs por país",
+    "intro": "Packs gratuitos para FM27 en Steam (Windows y Mac). Cada instalador incluye ligas y gráficos del país.",
+    "updated": "Actualizado",
+    "soon": "Próximamente",
+    "more": "Más descargas",
+    "countries": {
+      "Italy": "Italia",
+      "Romania": "Rumanía",
+      "Poland": "Polonia",
+      "China": "China",
+      "South Korea": "Corea del Sur",
+      "Turkey": "Turquía",
+      "France": "Francia",
+      "Germany": "Alemania",
+      "Spain": "España",
+      "Brazil": "Brasil",
+      "Portugal": "Portugal",
+      "England": "Inglaterra",
+      "Russia": "Rusia",
+      "Scotland": "Escocia",
+      "Netherlands": "Países Bajos",
+      "Belgium": "Bélgica",
+      "Greece": "Grecia",
+      "Argentina": "Argentina",
+      "Japan": "Japón",
+      "Serbia": "Serbia",
+      "Czechia": "Chequia",
+      "Indonesia": "Indonesia"
+    }
   }
 }

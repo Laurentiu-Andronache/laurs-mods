@@ -547,5 +547,36 @@
       "Erhalte die native Kadertabelle und die Links zu Spielerprofilen in FM. Super Vacation muss nach einer Vertragsaktion das Profil desselben Spielers erneut öffnen können. Behalte für First XI die nativen Fähigkeitsfelder in Profilen bei und prüfe die Bewertungsfarben sowohl auf hellem als auch auf dunklem Hintergrund.",
       "Ich priorisiere beliebte Skins, die mit den Standard-Bedienelementen von FM funktionieren. Ich pflege keine separaten Plugin-Korrekturen für Menüs, Schaltflächen-IDs oder Hooks, die sich mit jeder Skin-Version ändern."
     ]
+  },
+  "packs": {
+    "title": "Länderpakete",
+    "intro": "Kostenlose FM27-Pakete für Steam auf Windows und Mac. Ein Installer pro Land mit Ligen und Grafiken.",
+    "updated": "Aktualisiert",
+    "soon": "Demnächst",
+    "more": "Weitere Downloads",
+    "countries": {
+      "Italy": "Italien",
+      "Romania": "Rumänien",
+      "Poland": "Polen",
+      "China": "China",
+      "South Korea": "Südkorea",
+      "Turkey": "Türkei",
+      "France": "Frankreich",
+      "Germany": "Deutschland",
+      "Spain": "Spanien",
+      "Brazil": "Brasilien",
+      "Portugal": "Portugal",
+      "England": "England",
+      "Russia": "Russland",
+      "Scotland": "Schottland",
+      "Netherlands": "Niederlande",
+      "Belgium": "Belgien",
+      "Greece": "Griechenland",
+      "Argentina": "Argentinien",
+      "Japan": "Japan",
+      "Serbia": "Serbien",
+      "Czechia": "Tschechien",
+      "Indonesia": "Indonesien"
+    }
   }
 }

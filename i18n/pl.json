@@ -547,5 +547,36 @@
       "Zachowaj dostęp do natywnej tabeli składu FM i linków do profili zawodników. Super Vacation musi móc ponownie otworzyć profil tego samego zawodnika po akcji dotyczącej kontraktu. Na potrzeby First XI zachowaj natywne pola umiejętności w profilach i sprawdź kolory ocen na jasnym i ciemnym tle.",
       "Pierwszeństwo mają popularne skórki, które działają ze standardowymi elementami sterującymi FM. Nie będę utrzymywać osobnych poprawek wtyczek dla menu, identyfikatorów przycisków ani hooków, które zmieniają się z każdym wydaniem skórki."
     ]
+  },
+  "packs": {
+    "title": "Paczki krajowe",
+    "intro": "Darmowe paczki do FM27 na Steamie (Windows i Mac). Jeden instalator zawiera ligi i grafiki z danego kraju.",
+    "updated": "Aktualizacja",
+    "soon": "Wkrótce",
+    "more": "Więcej do pobrania",
+    "countries": {
+      "Italy": "Włochy",
+      "Romania": "Rumunia",
+      "Poland": "Polska",
+      "China": "Chiny",
+      "South Korea": "Korea Południowa",
+      "Turkey": "Turcja",
+      "France": "Francja",
+      "Germany": "Niemcy",
+      "Spain": "Hiszpania",
+      "Brazil": "Brazylia",
+      "Portugal": "Portugalia",
+      "England": "Anglia",
+      "Russia": "Rosja",
+      "Scotland": "Szkocja",
+      "Netherlands": "Holandia",
+      "Belgium": "Belgia",
+      "Greece": "Grecja",
+      "Argentina": "Argentyna",
+      "Japan": "Japonia",
+      "Serbia": "Serbia",
+      "Czechia": "Czechy",
+      "Indonesia": "Indonezja"
+    }
   }
 }

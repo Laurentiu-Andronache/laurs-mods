@@ -547,5 +547,36 @@
       "请保留 FM 原生的阵容表格和球员资料链接。Super Vacation 在执行合同操作后需要重新打开同一名球员的个人资料。为兼容 First XI，请保留球员资料中的原生能力字段，并在浅色和深色背景下检查评分颜色。",
       "我优先支持使用 FM 标准控件的热门皮肤。如果菜单、按钮 ID 或挂钩随皮肤版本变动，我不会为它们单独维护插件补丁。"
     ]
+  },
+  "packs": {
+    "title": "国家补丁包",
+    "intro": "适用于 Windows 和 Mac 上的 Steam 版 FM27。免费下载，一次安装当地联赛和图像资源。",
+    "updated": "更新于",
+    "soon": "即将推出",
+    "more": "更多下载",
+    "countries": {
+      "Italy": "意大利",
+      "Romania": "罗马尼亚",
+      "Poland": "波兰",
+      "China": "中国",
+      "South Korea": "韩国",
+      "Turkey": "土耳其",
+      "France": "法国",
+      "Germany": "德国",
+      "Spain": "西班牙",
+      "Brazil": "巴西",
+      "Portugal": "葡萄牙",
+      "England": "英格兰",
+      "Russia": "俄罗斯",
+      "Scotland": "苏格兰",
+      "Netherlands": "荷兰",
+      "Belgium": "比利时",
+      "Greece": "希腊",
+      "Argentina": "阿根廷",
+      "Japan": "日本",
+      "Serbia": "塞尔维亚",
+      "Czechia": "捷克",
+      "Indonesia": "印度尼西亚"
+    }
   }
 }

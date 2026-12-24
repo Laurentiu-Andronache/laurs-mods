@@ -547,5 +547,36 @@
       "Păstrează tabelul nativ al lotului și linkurile către jucători din FM. Super Vacation trebuie să poată redeschide profilul aceluiași jucător după o acțiune asupra contractului. Pentru First XI, păstrează câmpurile native de abilitate din profiluri și verifică lizibilitatea valorilor colorate pe fundaluri deschise și închise.",
       "Acord prioritate skinurilor populare care funcționează cu comenzile standard din FM. Nu voi întreține remedieri separate ale pluginurilor pentru meniuri, ID-uri de butoane sau hook-uri care se schimbă la fiecare versiune a skinului."
     ]
+  },
+  "packs": {
+    "title": "Pachete pe țări",
+    "intro": "Pachete gratuite pentru FM27 pe Steam (Windows și Mac). Instalezi dintr-o dată ligile și elementele grafice ale țării alese.",
+    "updated": "Actualizat la",
+    "soon": "În curând",
+    "more": "Mai multe descărcări",
+    "countries": {
+      "Italy": "Italia",
+      "Romania": "România",
+      "Poland": "Polonia",
+      "China": "China",
+      "South Korea": "Coreea de Sud",
+      "Turkey": "Turcia",
+      "France": "Franța",
+      "Germany": "Germania",
+      "Spain": "Spania",
+      "Brazil": "Brazilia",
+      "Portugal": "Portugalia",
+      "England": "Anglia",
+      "Russia": "Rusia",
+      "Scotland": "Scoția",
+      "Netherlands": "Țările de Jos",
+      "Belgium": "Belgia",
+      "Greece": "Grecia",
+      "Argentina": "Argentina",
+      "Japan": "Japonia",
+      "Serbia": "Serbia",
+      "Czechia": "Cehia",
+      "Indonesia": "Indonezia"
+    }
   }
 }

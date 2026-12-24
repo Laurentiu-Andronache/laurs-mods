@@ -5,6 +5,7 @@ English goes to the site root, every other language to <code>/.
 Commit the generated HTML; GitHub Pages serves it as is.
 """
 import base64
+from datetime import date
 import html
 import json
 import re
@@ -185,9 +186,105 @@ def skin_guide():
 """
 
 
+def load_packs():
+    packs = json.loads((ROOT / "packs/catalog.json").read_text(encoding="utf-8"))
+    seen, urls = set(), set()
+    for p in packs:
+        name = p["country"]
+        slug = name.lower().replace(" ", "-")
+        image = f"packs/{slug}.webp"
+        if name in seen or not re.fullmatch(r"[a-z-]+", slug) or not (ROOT / image).is_file():
+            raise ValueError(f"Duplicate country or missing artwork for {name}")
+        seen.add(name)
+        if not isinstance(p["bytes"], int) or p["bytes"] <= 0:
+            raise ValueError(f"Invalid download size for {name}")
+        if set(p) != {"country", "bytes"}:
+            url = p["url"]
+            if url in urls or not re.fullmatch(r"https://www\.patreon\.com/LaurMods/posts/[\w-]+-\d+", url):
+                raise ValueError(f"Invalid or duplicate Patreon post for {name}")
+            urls.add(url)
+            if not re.fullmatch(r"v\d+(?:\.\d+)+", p["version"]):
+                raise ValueError(f"Invalid pack version for {name}")
+            p["date"] = date.fromisoformat(p["updated"])
+        p["image"] = image
+    return packs
+
+
+def pack_size(code, size):
+    mb, gb = {"fr": ("Mo", "Go"), "ru": ("МБ", "ГБ")}.get(code, ("MB", "GB"))
+    if size < 10**9:
+        return f"{size / 10**6:.0f} {mb}"
+    amount = f"{size / 10**9:.2f}"
+    if code not in ("en", "ko", "zh-Hans"):
+        amount = amount.replace(".", ",")
+    return f"{amount} {gb}"
+
+
+def pack_date(code, d):
+    if code == "en":
+        return f"{d.day} {'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()[d.month-1]} {d.year}"
+    if code == "zh-Hans":
+        return f"{d.year}年{d.month}月{d.day}日"
+    if code == "ko":
+        return f"{d.year}. {d.month}. {d.day}."
+    return d.strftime("%d/%m/%Y" if code in ("fr", "it", "es", "pt-BR") else "%d.%m.%Y")
+
+
+def country_packs(code):
+    t = T["packs"]
+    up = "" if code == "en" else "../"
+    if set(t["countries"]) != {p["country"] for p in PACKS}:
+        raise ValueError(f"Check pack translations for {code}")
+
+    def name(p):
+        return esc(t["countries"][p["country"]])
+
+    def image(p):
+        return f'<img src="{up}{p["image"]}" alt="" loading="lazy" decoding="async" width="560" height="316">'
+
+    def card(p):
+        size = pack_size(code, p["bytes"])
+        if "url" not in p:
+            return f'<div class="pack">{image(p)}<b>{name(p)}</b><small>{size}</small></div>'
+        return (
+            f'<a class="pack" href="{esc(p["url"])}">{image(p)}'
+            f'<span><strong>{name(p)}</strong> {esc(p["version"])}</span>'
+            f'<small>{esc(t["updated"])} <time datetime="{p["updated"]}">{pack_date(code, p["date"])}</time></small>'
+            f'<span class="pack-link">Patreon <span aria-hidden="true">↗</span> <b>{size}</b></span></a>'
+        )
+
+    def grid(items):
+        return '<div class="pack-grid">' + "\n".join(map(card, items)) + '</div>'
+
+    # Several releases can land on one UTC day. The newest Patreon post wins ties.
+    live = sorted((p for p in PACKS if "url" in p),
+                  key=lambda p: (p["date"], int(p["url"].rsplit("-", 1)[1])), reverse=True)
+    upcoming = [p for p in PACKS if "url" not in p]
+    groups = [grid(live[:3])] if live else []
+    if len(live) > 3:
+        groups.append(f'<details><summary>{esc(t["more"])} ({len(live)-3})</summary>{grid(live[3:])}</details>')
+    if upcoming:
+        preview = "".join(image(p) for p in upcoming[:3])
+        names = " · ".join(map(name, upcoming))
+        groups.append(
+            f'<details class="upcoming"><summary><span class="pack-preview">{preview}</span>'
+            f'{esc(t["soon"])} ({len(upcoming)})<span class="pack-list">{names}</span></summary>'
+            f'{grid(upcoming)}</details>'
+        )
+    return f"""
+  <section id="country-packs" aria-labelledby="packs-title">
+    <h2 id="packs-title">{esc(t["title"])}</h2>
+    <p class="muted">{esc(t["intro"])}</p>
+    {"".join(groups)}
+  </section>
+"""
+
+
 def index_page(code):
     t, c = T["index"], T["common"]
-    links = [("#mods", c["nav_mods"]), ("#pricing", c["nav_pricing"]), ("#skins", T["skins"]["nav"]), ("#updates", c["nav_updates"]), ("#support", c["nav_support"]), (DISCORD, "Discord")]
+    links = [("#mods", c["nav_mods"]), ("#pricing", c["nav_pricing"]), ("#skins", T["skins"]["nav"]),
+             ("#updates", c["nav_updates"]), ("#country-packs", T["packs"]["title"]),
+             ("#support", c["nav_support"]), (DISCORD, "Discord")]
     def card(name, intro, body):
         """A mod card that shows its name and intro and expands to the full feature list on click."""
         return (f'<details class="card mod"><summary><h3>{name}</h3><p>{intro}</p>'
@@ -271,6 +368,7 @@ def index_page(code):
     <p><a href="https://www.youtube.com/watch?v={VIDEO_ID}">{esc(t["video_link"])}</a></p>
   </section>
 
+{country_packs(code)}
   <section id="support">
     <h2>{esc(t["support_h"])}</h2>
     <div class="card">
@@ -339,6 +437,7 @@ def hide_email(html, label):
 
 
 if __name__ == "__main__":
+    PACKS = load_packs()
     en = json.loads((ROOT / "i18n" / "en.json").read_text(encoding="utf-8"))
     for code, _, _ in LANGS:
         T = json.loads((ROOT / "i18n" / f"{code}.json").read_text(encoding="utf-8").replace("@@EMAIL@@", EMAIL))
