@@ -247,7 +247,7 @@ def country_packs(code):
         if "url" not in p:
             return f'<div class="pack">{image(p)}<b>{name(p)}</b><small>{size}</small></div>'
         return (
-            f'<a class="pack" href="{esc(p["url"])}">{image(p)}'
+            f'<a class="pack" href="{esc(p["url"])}" target="_blank" rel="noopener noreferrer">{image(p)}'
             f'<span><strong>{name(p)}</strong> {esc(p["version"])}</span>'
             f'<small>{esc(t["updated"])} <time datetime="{p["updated"]}">{pack_date(code, p["date"])}</time></small>'
             f'<span class="pack-link">Patreon <span aria-hidden="true">↗</span> <b>{size}</b></span></a>'
@@ -306,7 +306,7 @@ def index_page(code):
         cards.append(card(name, esc(t[key + "_intro"]), body))
     cards.append(card("Laur Mods Localizations", esc(t["localizations_p1"]), f'<p>{esc(t["localizations_p2"])}</p>'))
     buy = (
-        f'<a class="btn primary" href="{PATREON}">{esc(t["btn_patreon"])}<small>{esc(t["btn_patreon_small"])}</small></a>\n'
+        f'<a class="btn primary" href="{PATREON}" target="_blank" rel="noopener noreferrer">{esc(t["btn_patreon"])}<small>{esc(t["btn_patreon_small"])}</small></a>\n'
         f'      <a class="btn secondary" href="{POLAR}">{esc(t["btn_polar"])}<small>{esc(t["btn_polar_price"])} · {esc(t["btn_polar_small"])}</small></a>'
     )
     buy_notice = (
