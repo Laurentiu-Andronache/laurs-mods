@@ -18,6 +18,8 @@ POLAR = "https://buy.polar.sh/polar_cl_rU31DsLG0XD5K8KkWP06vA6AJAah1IXu6US501orl
 DISCORD = "https://discord.gg/cGh8Tpk8Xj"  # permanent invite; lands in #start-here (free channels; member channels need a role)
 EMAIL_B64 = "bW9jLmxpYW1nQGVoY2Fub3JkbmEudWl0bmVydWFs"  # support address, reversed + base64 so the repo source has no plain address
 EMAIL = base64.b64decode(EMAIL_B64).decode()[::-1]
+INSTALL = "https://www.patreon.com/LaurMods/posts/installation-175792932"
+RESEARCH = "https://www.patreon.com/LaurMods/posts/fm27-research-175468082"
 VIDEO_ID = "uZjoiTYCtG0"  # presentation video of all the mods
 DISCLAIMER = "Not affiliated with SEGA or Sports Interactive."
 
@@ -64,8 +66,11 @@ def selector(code, page):
             f'<li><a href="{rel(code, c, page)}" hreflang="{c}" lang="{c}" data-lang="{c}"{attrs}>'
             f'<img src="{up}flags/{flag}.svg" alt="" width="20" height="14"> {esc(name)}</a></li>'
         )
+    label = T["common"]["language"]
+    if page == "index.html":
+        label += f" · {cur[1]}"
     return (
-        f'<details class="lang"><summary aria-label="{esc(T["common"]["language"])}">'
+        f'<details class="lang"><summary aria-label="{esc(label)}">'
         f'<img src="{up}flags/{cur[2]}.svg" alt="" width="20" height="14"> {esc(cur[1])}</summary>'
         f'<ul>{"".join(items)}</ul></details>'
     )
@@ -78,6 +83,14 @@ def head(code, page, title, description=""):
     )
     alts += f'\n<link rel="alternate" hreflang="x-default" href="{BASE_URL}{page_url("en", page)}">'
     desc = f'\n<meta name="description" content="{esc(description)}">' if description else ""
+    if page == "index.html":
+        desc += f'\n<link rel="icon" type="image/svg+xml" href="{up}mark.svg">'
+        desc += f'\n<meta property="og:type" content="website">'
+        desc += f'\n<meta property="og:title" content="{esc(title)}">'
+        desc += f'\n<meta property="og:description" content="{esc(description)}">'
+        desc += f'\n<meta property="og:url" content="{BASE_URL}{page_url(code, page)}">'
+        desc += f'\n<meta property="og:image" content="{BASE_URL}stadium.webp">'
+        desc += '\n<meta name="twitter:card" content="summary_large_image">'
     return f"""<!DOCTYPE html>
 <html lang="{code}">
 <head>
@@ -167,8 +180,8 @@ def skin_guide():
             )
         groups.append(f'<tbody id="skins-{status}">' + "\n".join(rows) + '</tbody>')
     return f"""
-  <section id="skins" aria-labelledby="skins-title">
-    <h2 id="skins-title">{esc(t["title"])}</h2>
+    <details class="guide" id="skins">
+    <summary id="skins-title">{esc(t["title"])}<span class="chev" aria-hidden="true"></span></summary>
     <p class="recommendation">{esc(t["default"])}</p>
     <p class="muted"><strong>FM27 27.2.0+2531741 · Windows Steam · 27154886</strong><br>{esc(t["scope"])}</p>
     <div class="skin-links">{"".join(jumps)}<a href="#skin-creators">{esc(t["creators"])} ↓</a></div>
@@ -182,7 +195,7 @@ def skin_guide():
       <code>{log_path}</code>
       {ul(t["guidance"][1:])}
     </div>
-  </section>
+    </details>
 """
 
 
@@ -280,103 +293,152 @@ def country_packs(code):
 """
 
 
+ICONS = {
+    "monitor": '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/>',
+    "menu": '<path d="M3 5h18M3 12h18M3 19h18"/>',
+    "arrow": '<path d="M3 12h18m-7-7 7 7-7 7"/>',
+    "external": '<path d="M5 19 19 5M6 5h13v13"/>',
+    "play": '<path stroke="none" fill="currentColor" d="M5 4a1.4 1.4 0 0 1 2-1.2l14 8a1.4 1.4 0 0 1 0 2.4l-14 8A1.4 1.4 0 0 1 5 20Z"/>',
+    "super_vacation": '<path d="M12 19q3-5 0-12M3 21q9-4 18 0M12 7Q5 3 2 11q5-4 10-4Zm0 0q1-6 10-3-7 1-10 3Zm0 0q9-2 10 7-5-6-10-7ZM5 2q6-1 7 5m0 0q-6 2-5 8"/>',
+    "first_xi": '<path d="M8 3 2 6l1 5 3-1v11h12V10l3 1 1-5-6-3a4 4 0 0 1-8 0Z"/><path d="m9 12 3 5m0-5-3 5m6-5v5"/>',
+    "better_ai": '<path d="M4 20C4 8 19 16 19 3m-4 4 4-4 4 4M3 3l5 5m0-5L3 8"/><circle cx="18" cy="18" r="3"/>',
+    "save_my_time": '<circle cx="12" cy="14" r="8.5"/><path d="M9 2h6m-3 0v3m6 3 2-2m-8 8 4-4"/>',
+    "localizations": '<circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/>',
+}
+
+
+def icon(key):
+    return (f'<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+            f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{ICONS[key]}</svg>')
+
+
 def index_page(code):
     t, c = T["index"], T["common"]
+    up = "" if code == "en" else "../"
     links = [("#mods", c["nav_mods"]), ("#pricing", c["nav_pricing"]), ("#skins", T["skins"]["nav"]),
              ("#updates", c["nav_updates"]), ("#country-packs", T["packs"]["title"]),
              ("#support", c["nav_support"]), (DISCORD, "Discord")]
-    def card(name, intro, body):
-        """A mod card that shows its name and intro and expands to the full feature list on click."""
-        return (f'<details class="card mod"><summary><h3>{name}</h3><p>{intro}</p>'
-                f'<span class="chev" aria-hidden="true"></span></summary><div class="body">{body}</div></details>')
-
+    nav = "".join(f'<a href="{h}">{esc(label)}</a>' for h, label in links)
     tutorials = {
         "better_ai": "https://youtu.be/6GGdWg_SYMU",
-        "first_xi": "https://youtu.be/6GGdWg_SYMU",
+        "first_xi": "https://youtu.be/eNrbFK3c-TA",
         "save_my_time": "https://youtu.be/eZarhebEVig",
         "super_vacation": "https://youtu.be/sS4x1pJgb_c",
     }
     cards = []
-    for name, key in [("Better AI", "better_ai"), ("First XI", "first_xi"),
-                      ("Save My Time", "save_my_time"), ("Super Vacation", "super_vacation")]:
-        groups = "".join(f'<div><h4>{esc(g["h"])}</h4>{bullets(g["items"])}</div>' for g in t[key + "_groups"])
-        body = f'<div class="groups">{groups}</div>'
+    for key, name in [("super_vacation", "Super Vacation"), ("first_xi", "First XI"),
+                      ("better_ai", "Better AI"), ("save_my_time", "Save My Time"),
+                      ("localizations", "Laur Mods Localizations")]:
+        tutorial = ""
         if key in tutorials:
-            body += f'<p><a href="{tutorials[key]}">{esc(t["tutorials"][key])}</a></p>'
-        cards.append(card(name, esc(t[key + "_intro"]), body))
-    cards.append(card("Laur Mods Localizations", esc(t["localizations_p1"]), f'<p>{esc(t["localizations_p2"])}</p>'))
-    buy = (
-        f'<a class="btn primary" href="{PATREON}" target="_blank" rel="noopener noreferrer">{esc(t["btn_patreon"])}<small>{esc(t["btn_patreon_small"])}</small></a>\n'
-        f'      <a class="btn secondary" href="{POLAR}">{esc(t["btn_polar"])}<small>{esc(t["btn_polar_price"])} · {esc(t["btn_polar_small"])}</small></a>'
-    )
-    buy_notice = (
-        f'<p class="buy-notice">{esc(t["buy_thanks"])}<br>'
-        f'<strong>{esc(t["buy_renewal"])}</strong> {esc(t["buy_cancel"])}</p>'
-    )
+            tutorial = (f'\n        <a class="tutorial" href="{tutorials[key]}" target="_blank" rel="noopener noreferrer" '
+                        f'aria-label="{esc(t["tutorial"])} · {name}" title="{esc(t["tutorials"][key])}">'
+                        f'{icon("play")}{esc(t["tutorial"])}</a>')
+            groups = "".join(f'<div><h3>{esc(g["h"])}</h3>{bullets(g["items"])}</div>' for g in t[key + "_groups"])
+            body = f'<div class="groups">{groups}</div>'
+        else:
+            body = f'<p>{esc(t["localizations_p1"])} {esc(t["localizations_p2"])}</p>'
+        cards.append(f"""
+      <div class="plugin {key}" id="{key.replace("_", "-")}">
+        <details class="mod">
+          <summary>
+            <span class="mod-name"><span class="mod-icon">{icon(key)}</span>{name}</span>
+            <span class="intro">{esc(t[key + "_intro"])}</span>
+            <span class="show">{esc(t["features"])}<span class="chev" aria-hidden="true"></span></span>
+          </summary>
+          <div class="body">{body}</div>
+        </details>{tutorial}
+      </div>""")
+
     return (
         head(code, "index.html", t["title"], t["description"])
-        + header(code, "index.html", links)
-        + f"""
-<main class="wrap">
+        + f"""<header class="site home">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="{up}mark.svg" width="43" height="35" alt="">Laur's Mods</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="{esc(t["menu"])}">{icon("menu")}</button>
+    <nav id="navigation">{nav}</nav>
+    {selector(code, "index.html")}
+  </div>
+</header>
+<main class="home">
   <section class="hero">
-    <h1>{esc(t["h1"])}</h1>
-    <p class="lead">{esc(t["lead"])}</p>
-    <div class="buttons">
-      {buy}
+    <img class="stadium" src="{up}stadium.webp" fetchpriority="high" width="1774" height="887" alt="">
+    <div class="wrap">
+      <div class="copy">
+        <div class="platform">{icon("monitor")} Football Manager 27 <span>PC</span></div>
+        <h1>{esc(t["h1"])} <span>{esc(t["h1_accent"])}</span></h1>
+        <p class="lead">{esc(t["lead"])}</p>
+        <div class="buttons">
+          <a class="btn primary" href="#pricing">{esc(t["join"])} {icon("arrow")}</a>
+          <a class="btn secondary" id="video" href="https://www.youtube.com/watch?v={VIDEO_ID}" target="_blank" rel="noopener noreferrer">{icon("play")} {esc(t["video_link"])}</a>
+        </div>
+        <p class="rates"><span>Patreon {esc(t["btn_patreon_small"])}</span> <span>Polar {esc(t["btn_polar_price"])}</span></p>
+      </div>
     </div>
-    {buy_notice}
   </section>
-
+  <div class="wrap">
   <section id="mods">
-    <h2>{esc(t["mods_h"])}</h2>
-    <p class="lead">{esc(t["mods_intro"])}</p>
-    <div class="stack">
-      {"".join(cards)}
+    <div class="section-head">
+      <h2>{esc(t["mods_h"])}</h2>
+      <a href="{INSTALL}" target="_blank" rel="noopener noreferrer">{esc(t["install"])} {icon("external")}</a>
+    </div>
+    <div class="stack">{"".join(cards)}
     </div>
   </section>
 
   <section id="pricing">
-    <h2>{esc(t["pricing_h"])}</h2>
-    <div class="grid">
-      <div class="card">
-        <p class="muted">{esc(t["krw_note"])}</p>
+    <div class="offer">
+      <div>
+        <h2>{esc(t["pricing_h"])}</h2>
         <p>{esc(t["pricing_p"])}</p>
-        <div class="buttons">{buy}</div>
-        {buy_notice}
+        <ul>
+          <li>{esc(t["downloads"])}</li>
+          <li><a href="{RESEARCH}" target="_blank" rel="noopener noreferrer">{esc(t["research"])}</a> {esc(t["reviews"])}</li>
+          <li>{esc(t["extras"])}</li>
+          <li>{esc(t["member_discord"])}</li>
+        </ul>
       </div>
-      <div class="card">
-        <h3>{esc(t["requirements_h"])}</h3>
-        {ul(t["requirements_items"])}
-        <p class="muted">{esc(t["multiplayer_note"])}</p>
-        <a href="#skins">{esc(T["skins"]["title"])} ↓</a>
+      <div class="checkout">
+        <a class="btn primary" href="{PATREON}" target="_blank" rel="noopener noreferrer">{esc(t["btn_patreon"])}<b>{esc(t["btn_patreon_small"])}</b>{icon("external")}</a>
+        <a class="btn secondary" href="{POLAR}">{esc(t["btn_polar"])}<b>{esc(t["btn_polar_price"])}</b>{icon("external")}</a>
+        <p class="muted">Polar · {esc(t["btn_polar_small"])}<br>{esc(t["krw_note"])}</p>
+        <p><strong>{esc(t["buy_renewal"])}</strong> {esc(t["buy_cancel"])}</p>
       </div>
     </div>
-  </section>
-
-{skin_guide()}
-  <section id="updates">
-    <h2>{esc(t["updates_h"])}</h2>
-    <div class="card">
+    <div class="requirements">
+      <h3>{esc(t["requirements_h"])}</h3>
+      {ul(t["requirements_items"])}
+      <p class="muted">{esc(t["multiplayer_note"])}</p>
+    </div>
+    <details class="guide" id="updates">
+      <summary>{esc(t["updates_h"])}<span class="chev" aria-hidden="true"></span></summary>
       <p>{esc(t["updates_p"])}</p>
       <p class="muted">{t["updates_privacy"]}</p>
-    </div>
+    </details>
+{skin_guide()}
   </section>
-
-  <section id="video">
-    <h2>{esc(t["video_h"])}</h2>
-    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{VIDEO_ID}" title="{esc(t["video_title"])}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-    <p><a href="https://www.youtube.com/watch?v={VIDEO_ID}">{esc(t["video_link"])}</a></p>
-  </section>
-
 {country_packs(code)}
   <section id="support">
-    <h2>{esc(t["support_h"])}</h2>
-    <div class="card">
-      <p>{esc(t["support_p"])} <a href="mailto:{EMAIL}">{EMAIL}</a></p>
-      <p class="muted">{esc(t["support_note"])}</p>
+    <div class="author">
+      <img src="{up}studio.webp" loading="lazy" decoding="async" width="1774" height="887" alt="">
+      <div>
+        <h2>{esc(t["about"])}</h2>
+        <p>{esc(t["story"])}</p>
+        <div class="social">
+          <a class="return-offer" href="#pricing">{esc(t["join"])} {icon("arrow")}</a>
+          <a href="{DISCORD}">{esc(t["community"])} {icon("external")}</a>
+          <a href="https://www.youtube.com/@Lauren%C8%9BiuAndronache">YouTube {icon("external")}</a>
+          <a href="https://x.com/laur_science">X {icon("external")}</a>
+        </div>
+      </div>
     </div>
+    <h3>{esc(t["support_h"])}</h3>
+    <p>{esc(t["support_p"])} <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+    <p class="muted">{esc(t["support_note"])}</p>
   </section>
+  </div>
 </main>
+<script src="{up}home.js"></script>
 
 """
         + footer(code)

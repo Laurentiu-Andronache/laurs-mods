@@ -20,14 +20,14 @@
   "index": {
     "title": "Laur's Mods: plugins for Football Manager 27 (PC)",
     "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation and Laur Mods Localizations, BepInEx 6 plugins for Football Manager 27 on PC.",
-    "h1": "Plugins that make Football Manager 27 smarter and faster to play",
-    "lead": "Laur's Mods is a monthly membership that gives you the latest builds of five BepInEx 6 plugins for Football Manager 27 on PC: Better AI, First XI, Save My Time, Super Vacation and Laur Mods Localizations.",
+    "h1": "Less admin.",
+    "lead": "Automate routine tasks, pick your best XI and face smarter opponents with five in-game mods for FM27.",
     "btn_patreon": "Join on Patreon",
     "btn_patreon_small": "$9.99/month",
     "btn_polar": "Buy with Polar",
     "btn_polar_small": "Card, Kakao Pay, Naver Pay, Korean cards",
-    "mods_h": "The mods",
-    "better_ai_intro": "Face stronger AI lineups and get more realistic bids for your players. Choose how opponents rotate, how they set up against you and how FM rates performances.",
+    "mods_h": "Explore the mods",
+    "better_ai_intro": "Face stronger teams, turn up the tactical challenge and find buyers or loan clubs through TransferRoom.",
     "better_ai_groups": [
       {
         "h": "Match day · FM 27.2",
@@ -60,6 +60,10 @@
           [
             "Red cog beside Better AI",
             "Choose settings for each club. Of the four match options, only smarter team selection is on by default."
+          ],
+          [
+            "Match diagnostics",
+            "Alt+B shows how the opponent set up at kick-off in single-player matches."
           ],
           [
             "Show match help",
@@ -101,15 +105,14 @@
         ]
       }
     ],
-    "first_xi_intro": "Shows who your best players and staff really are, position by position, and builds your lineups for you.",
-    "save_my_time_intro": "A single button for the club's repetitive work: everything below can be applied to every squad at once.",
-    "super_vacation_intro": "Play one match or simulate a season. Choose how to rotate your squad, negotiate contracts and handle inbox decisions.",
+    "first_xi_intro": "Check squad depth and rank players by position and staff by job. Press Alt+C to pick your best available XI and bench.",
+    "save_my_time_intro": "Set up training, mentoring groups, staff duties and friendlies across your squads.",
+    "super_vacation_intro": "Simulate a season with your own rotation and retry rules, or skip straight to the next match.",
     "localizations_p1": "Every mod in 12 languages: English, Chinese (Simplified), Turkish, French, Korean, German, Spanish, Italian, Portuguese (Brazil), Polish, Romanian and Russian.",
     "localizations_p2": "The title bar language selector switches all installed mods at once. Choose Auto to follow FM’s language or select a language for the mods.",
-    "pricing_h": "Pricing",
-    "per_month": "/ month",
+    "pricing_h": "One membership",
     "krw_note": "₩14,900 / month for Korean buyers on Polar.",
-    "pricing_p": "While your membership is active you can download the latest version of every mod. Cancel any time; access lasts until the end of the paid month. The Laur's Mods Discord server is free to join; Patreon and Polar members also get the members-only channels (Polar: connect Discord in your customer portal).",
+    "pricing_p": "Patreon and Polar give you the same benefits.",
     "requirements_h": "Requirements",
     "requirements_items": [
       "Your own copy of Football Manager 27 on PC.",
@@ -123,7 +126,6 @@
     "support_h": "Support",
     "support_p": "Questions, problems or refund requests:",
     "support_note": "Laur's Mods is an independent project. Not affiliated with SEGA or Sports Interactive. Football Manager is a trademark of its respective owners.",
-    "mods_intro": "Everything is built into Football Manager's own interface: buttons in FM's title bar, keyboard shortcuts, and extra numbers and columns in FM's own screens. No external tools.",
     "first_xi_groups": [
       {
         "h": "Meta ratings everywhere",
@@ -252,7 +254,7 @@
           ],
           [
             "Friendlies that bring the most income",
-            "checks every free date and requests the home friendly that pays the most after the fee, for every squad; can cancel existing friendlies first, keeping those against affiliated clubs."
+            "Compare projected income after fees, then choose which home games to request."
           ],
           [
             "Transfer and loan lists",
@@ -260,7 +262,7 @@
           ],
           [
             "Normalize contracts",
-            "sets first-team wages to a payroll you choose, shared out by ability (with FM's In-Game Editor). On supported Windows Steam builds, it can also remove loyalty bonuses and eligible cash bonuses."
+            "Set an annual first-team payroll by ability with FM’s In-Game Editor. This saves over the loaded career first."
           ],
           [
             "Tidy views",
@@ -336,8 +338,8 @@
             "signs every prospect, or only those above the potential you set (with FM's In-Game Editor), or stops so you can decide."
           ],
           [
-            "Cheaper contracts",
-            "right-click a player or staff member to negotiate the lowest terms by saving and reloading."
+            "Contract negotiations",
+            "Right-click a player or staff member to test lower offers by saving and reloading with Save My Time."
           ],
           [
             "Contract batches",
@@ -369,8 +371,8 @@
             "a live progress window with your league table, plus full reports of every match, decision and contract."
           ],
           [
-            "Keeps going after errors",
-            "after a failure, the run continues by itself after a 15-second countdown you can cancel, and Super Vacation saves an error report you can send for a fix."
+            "Continue automatically after a failure",
+            "After a recoverable failure, you have 15 seconds to cancel the automatic restart."
           ],
           [
             "Incoming trials",
@@ -378,14 +380,12 @@
           ],
           [
             "More inbox tasks",
-            "Automated Tasks can answer the unveiling press conference, reject other clubs’ trade proposals, delay decisions on contracts set to expire and decline Trial Day invitations."
+            "Let the mod answer your unveiling press conference and decline Trial Day invitations."
           ]
         ]
       }
     ],
-    "video_h": "See the mods in action",
-    "video_title": "Laur's Mods presentation video",
-    "video_link": "Watch on YouTube",
+    "video_link": "Watch demo",
     "tutorials": {
       "better_ai": "Video on how to use Better AI",
       "first_xi": "Video on how to use First XI",
@@ -393,9 +393,23 @@
       "super_vacation": "Video on how to use Super Vacation"
     },
     "btn_polar_price": "$10/month",
-    "buy_thanks": "Thank you for supporting my FM27 work!",
     "buy_renewal": "Monthly subscription. Renews automatically until cancelled.",
-    "buy_cancel": "Cancel anytime through your Patreon or Polar account. Access continues until the end of your paid billing period."
+    "buy_cancel": "Cancel anytime through your Patreon or Polar account. Access continues until the end of your paid billing period.",
+    "h1_accent": "More football.",
+    "join": "Get all 5 mods",
+    "menu": "Menu",
+    "install": "Installation guide",
+    "tutorial": "Video",
+    "features": "Features",
+    "localizations_intro": "Switch all installed mods between 12 languages without changing FM27’s language.",
+    "downloads": "Latest versions of all five mods",
+    "research": "FM27 research",
+    "reviews": "and regular reviews of meta tactics",
+    "extras": "Squad views, filters and set pieces",
+    "member_discord": "Link Discord for private channels, including #downloads. On Polar, connect in your customer portal.",
+    "about": "I’m Laur.",
+    "story": "I’m a Romanian developer in Spain. Your membership helps me test how FM27 works and turn my findings into mods. I’m laurwin on Discord.",
+    "community": "Join the free Discord"
   },
   "terms": {
     "title": "Terms of service",

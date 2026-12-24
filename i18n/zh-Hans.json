@@ -20,14 +20,14 @@
   "index": {
     "title": "Laur's Mods：《足球经理27》（PC）插件",
     "description": "Laur's Mods：Better AI、First XI、Save My Time、Super Vacation 和 Laur Mods Localizations，适用于 PC 版《足球经理27》的 BepInEx 6 插件。",
-    "h1": "让《足球经理27》玩起来更聪明、更高效的插件",
-    "lead": "Laur's Mods 是一项月度会员服务，可获取适用于 PC 版《足球经理27》的五款 BepInEx 6 插件的最新版本：Better AI、First XI、Save My Time、Super Vacation 和 Laur Mods Localizations。",
+    "h1": "少些琐事，",
+    "lead": "五款在 FM27 游戏内运行的模组，帮你自动处理日常事务、选出最佳首发，迎战更聪明的对手。",
     "btn_patreon": "在 Patreon 加入",
     "btn_patreon_small": "$9.99/月",
     "btn_polar": "通过 Polar 购买",
     "btn_polar_small": "银行卡、Kakao Pay、Naver Pay、韩国银行卡",
-    "mods_h": "模组",
-    "better_ai_intro": "迎战更强的首发阵容，为你的球员争取更合理的报价。你可以调整对手的轮换、对阵你时的战术以及比赛评分方式。",
+    "mods_h": "探索模组",
+    "better_ai_intro": "对手排兵布阵更合理。你还可以让对手采用更难应对的战术，或通过 TransferRoom 平台寻找愿意购买或租借球员的俱乐部。",
     "better_ai_groups": [
       {
         "h": "比赛日 · FM 27.2",
@@ -60,6 +60,10 @@
           [
             "Better AI 旁的红色齿轮",
             "设置按俱乐部保存。四个比赛选项中，默认只开启“更智能的 AI 阵容选择”。"
+          ],
+          [
+            "比赛诊断",
+            "单人模式下按 Alt+B，即可查看对手的开场战术。"
           ],
           [
             "显示比赛帮助",
@@ -101,15 +105,14 @@
         ]
       }
     ],
-    "first_xi_intro": "逐个位置展示你最强的球员和职员究竟是谁，并为你自动搭建阵容。",
-    "save_my_time_intro": "一个按钮搞定俱乐部的重复性工作：下面的所有内容都可以一次性应用到每支球队。",
-    "super_vacation_intro": "只踢一场比赛，或模拟整个赛季。自行设置阵容轮换、合同谈判以及需要决策的收件箱消息的处理方式。",
+    "first_xi_intro": "查看阵容深度、球员各位置排名和职员各岗位排名。按 Alt+C 即可从能出场的球员中选出最佳首发和替补。",
+    "save_my_time_intro": "为各支球队安排训练、辅导小组、职员职责和友谊赛。",
+    "super_vacation_intro": "按自己设定的轮换和重赛规则模拟整个赛季，或直接跳到下一场比赛。",
     "localizations_p1": "每个模组都支持 12 种语言：英语、简体中文、土耳其语、法语、韩语、德语、西班牙语、意大利语、葡萄牙语（巴西）、波兰语、罗马尼亚语和俄语。",
     "localizations_p2": "标题栏上的语言选择器可同时切换所有已安装模组的语言。选择自动即可跟随 FM 语言，也可以为模组指定语言。",
-    "pricing_h": "价格",
-    "per_month": "/ 月",
+    "pricing_h": "一份会员订阅",
     "krw_note": "通过 Polar 购买的韩国用户：₩14,900 / 月。",
-    "pricing_p": "会员有效期间，你可以下载每款模组的最新版本。可随时取消；访问权限持续到已付费月份结束。Laur's Mods 的 Discord 服务器可免费加入；Patreon 和 Polar 会员还可进入会员专属频道（Polar 会员请在客户门户中连接 Discord）。",
+    "pricing_p": "通过 Patreon 或 Polar 订阅，享受相同权益。",
     "requirements_h": "系统要求",
     "requirements_items": [
       "你自己的 PC 版《足球经理27》。",
@@ -123,7 +126,6 @@
     "support_h": "支持",
     "support_p": "问题、故障或退款请求：",
     "support_note": "Laur's Mods 是一个独立项目，与 SEGA 或 Sports Interactive 无任何关联。Football Manager 是其各自所有者的商标。",
-    "mods_intro": "一切都内置于 Football Manager 自带的界面：FM 标题栏中的按钮、键盘快捷键，以及 FM 原生界面中额外的数值和列。无需任何外部工具。",
     "first_xi_groups": [
       {
         "h": "处处可见的 Meta 评级",
@@ -252,15 +254,15 @@
           ],
           [
             "收入最高的友谊赛",
-            "检查每个空闲日期，为每支球队申请扣除费用后收入最高的主场友谊赛；可先取消已有的友谊赛，但保留与合作俱乐部的比赛。"
+            "对比扣除费用后的预计收入，再选择要向哪些对手发出主场友谊赛邀请。"
           ],
           [
             "转会名单与租借名单",
             "一步确认即可清空转会名单或租借名单，或结束所有租入或租出的租借（需配合 FM 的游戏内编辑器）。"
           ],
           [
-            "统一合同",
-            "把一线队薪资设为你选定的薪资总额，并按能力分配（需配合 FM 的游戏内编辑器）。在受支持的 Windows Steam 版本中，此功能还可移除忠诚奖金和符合条件的现金奖金。"
+            "规范化合同",
+            "使用游戏内编辑器按能力分配一线队年度工资总额。操作前会覆盖当前载入的存档。"
           ],
           [
             "整理视图",
@@ -336,8 +338,8 @@
             "签下所有新人，或只签潜力高于你所设值的新人（需配合 FM 的游戏内编辑器），或停下来由你决定。"
           ],
           [
-            "更便宜的合同",
-            "右键点击球员或职员，通过存档和重新载入来谈出最低条件。"
+            "合同协商",
+            "搭配 Save My Time，右键点击球员或职员，通过存档和读档尝试更低的报价。"
           ],
           [
             "批量谈判",
@@ -369,8 +371,8 @@
             "带有联赛积分榜的实时进度窗口，以及每场比赛、每项决定和每份合同的完整报告。"
           ],
           [
-            "出错后继续运行",
-            "失败后，经过一个可取消的 15 秒倒计时，运行会自动继续，Super Vacation 还会保存一份错误报告，你可以发送它以便修复。"
+            "故障后自动继续",
+            "发生可恢复的错误后，你有 15 秒时间取消自动继续。"
           ],
           [
             "试训球员",
@@ -378,14 +380,12 @@
           ],
           [
             "更多收件箱任务",
-            "自动化任务可以回答上任新闻发布会、拒绝其他俱乐部的交易提议、推迟对即将到期合同的决定，并拒绝试训日邀请。"
+            "让模组代你回答上任新闻发布会的问题，并拒绝试训日邀请。"
           ]
         ]
       }
     ],
-    "video_h": "观看模组实际效果",
-    "video_title": "Laur's Mods 介绍视频",
-    "video_link": "在 YouTube 上观看",
+    "video_link": "观看演示",
     "tutorials": {
       "better_ai": "Better AI 使用教学视频",
       "first_xi": "First XI 使用教程视频",
@@ -393,9 +393,23 @@
       "super_vacation": "Super Vacation 使用教程视频"
     },
     "btn_polar_price": "$10/月",
-    "buy_thanks": "感谢你支持我的 FM27 创作！",
     "buy_renewal": "按月订阅。取消前每月自动续订。",
-    "buy_cancel": "你可以随时通过 Patreon 或 Polar 账户取消。已付费的计费周期结束前仍可继续访问。"
+    "buy_cancel": "你可以随时通过 Patreon 或 Polar 账户取消。已付费的计费周期结束前仍可继续访问。",
+    "h1_accent": "多踢几场球。",
+    "join": "获取全部 5 款模组",
+    "menu": "菜单",
+    "install": "安装指南",
+    "tutorial": "视频",
+    "features": "功能",
+    "localizations_intro": "在 12 种语言中任选一种，一键切换所有已安装模组的语言，FM27 的游戏语言保持不变。",
+    "downloads": "全部五款模组的最新版本",
+    "research": "FM27 研究成果",
+    "reviews": "及定期更新的主流强势战术评测",
+    "extras": "阵容视图、筛选器和定位球战术",
+    "member_discord": "关联 Discord 账号即可进入 #downloads 等私密频道。Polar 用户可在客户门户中关联。",
+    "about": "你好，我是 Laur",
+    "story": "我是来自罗马尼亚的开发者，现居西班牙。你的订阅支持我研究 FM27 的游戏机制，并把研究成果做成模组。我的 Discord 用户名是 laurwin。",
+    "community": "免费加入 Discord"
   },
   "terms": {
     "title": "服务条款",

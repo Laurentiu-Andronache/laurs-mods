@@ -20,14 +20,14 @@
   "index": {
     "title": "Laur's Mods: Football Manager 27 (PC) için pluginler",
     "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation ve Laur Mods Localizations, PC'deki Football Manager 27 için BepInEx 6 pluginleri.",
-    "h1": "Football Manager 27'yi daha akıllı ve daha hızlı oynatan pluginler",
-    "lead": "Laur's Mods, PC'deki Football Manager 27 için beş BepInEx 6 pluginin en güncel sürümlerine erişim sağlayan aylık bir üyeliktir: Better AI, First XI, Save My Time, Super Vacation ve Laur Mods Localizations.",
+    "h1": "Daha az iş.",
+    "lead": "FM27 içinde çalışan beş modla rutin işleri otomatikleştirin, en iyi on birinizi seçin ve daha akıllı rakiplerle karşılaşın.",
     "btn_patreon": "Patreon'da katıl",
     "btn_patreon_small": "$9.99/ay",
     "btn_polar": "Polar ile satın al",
     "btn_polar_small": "Kart, Kakao Pay, Naver Pay, Kore kartları",
-    "mods_h": "Modlar",
-    "better_ai_intro": "Daha güçlü ilk 11’lere karşı oynayın ve oyuncularınız için daha gerçekçi teklifler alın. Rakiplerin rotasyonunu, size karşı uyguladıkları taktikleri ve maç puanlamasını ayarlayın.",
+    "mods_h": "Modları keşfedin",
+    "better_ai_intro": "Daha iyi seçilmiş kadrolara karşı oynayın, rakipler için daha zorlu taktikleri açın veya satış ve kiralama için TransferRoom üzerinden kulüp arayın.",
     "better_ai_groups": [
       {
         "h": "Maç günü · FM 27.2",
@@ -60,6 +60,10 @@
           [
             "Better AI yanındaki kırmızı dişli",
             "Ayarlar her kulüp için ayrı kaydedilir. Dört maç seçeneğinden yalnızca daha akıllı takım seçimi başlangıçta açıktır."
+          ],
+          [
+            "Maç tanılaması",
+            "Tek oyunculu kariyerlerde Alt+B ile rakibin maça nasıl başladığını görebilirsiniz."
           ],
           [
             "Maç yardımını göster",
@@ -101,15 +105,14 @@
         ]
       }
     ],
-    "first_xi_intro": "En iyi oyuncularınızın ve personelinizin gerçekte kim olduğunu mevki mevki gösterir ve ilk 11'lerinizi sizin yerinize kurar.",
-    "save_my_time_intro": "Kulübün tekrarlayan işleri için tek bir düğme: aşağıdakilerin hepsi tüm kadrolara aynı anda uygulanabilir.",
-    "super_vacation_intro": "Tek maç oynayın veya sezonu simüle edin. Kadro rotasyonunu, sözleşme görüşmelerini ve karar gerektiren mesajların nasıl ele alınacağını ayarlayın.",
+    "first_xi_intro": "Kadro derinliğini görün, oyuncuları mevkiye ve personeli göreve göre sıralayın. Alt+C ile oynayabilecek oyunculardan en iyi ilk on biri ve yedekleri seçin.",
+    "save_my_time_intro": "Takımlarınızın antrenmanlarını, mentorluk gruplarını, teknik ekip sorumluluklarını ve hazırlık maçlarını düzenleyin.",
+    "super_vacation_intro": "Rotasyon ve maç tekrarı kurallarınızı belirleyip sezonu simüle edin veya doğrudan bir sonraki maça geçin.",
     "localizations_p1": "Her mod 12 dilde: İngilizce, Çince (Basitleştirilmiş), Türkçe, Fransızca, Korece, Almanca, İspanyolca, İtalyanca, Portekizce (Brezilya), Lehçe, Romence ve Rusça.",
     "localizations_p2": "Başlık çubuğundaki dil seçici, yüklü tüm modların dilini aynı anda değiştirir. FM’nin dilini kullanmak için otomatik seçeneğini belirleyin veya modlar için bir dil seçin.",
-    "pricing_h": "Fiyatlandırma",
-    "per_month": "/ ay",
+    "pricing_h": "Tek üyelik",
     "krw_note": "Polar'daki Koreli alıcılar için ayda ₩14,900.",
-    "pricing_p": "Üyeliğiniz etkin olduğu sürece her modun en güncel sürümünü indirebilirsiniz. İstediğiniz zaman iptal edin; erişim, ödenen ayın sonuna kadar sürer. Laur's Mods Discord sunucusuna katılmak ücretsizdir; Patreon ve Polar üyeleri ayrıca üyelere özel kanallara erişir (Polar: müşteri portalında Discord hesabınızı bağlayın).",
+    "pricing_p": "Patreon ve Polar aynı avantajları sunar.",
     "requirements_h": "Gereksinimler",
     "requirements_items": [
       "PC'de kendi Football Manager 27 kopyanız.",
@@ -123,7 +126,6 @@
     "support_h": "Destek",
     "support_p": "Sorular, sorunlar veya iade talepleri için:",
     "support_note": "Laur's Mods bağımsız bir projedir. SEGA veya Sports Interactive ile bağlantılı değildir. Football Manager, ilgili sahiplerinin ticari markasıdır.",
-    "mods_intro": "Her şey Football Manager'ın kendi arayüzüne entegre: FM'in başlık çubuğundaki düğmeler, klavye kısayolları ve FM'in kendi ekranlarındaki ek sayılar ve sütunlar. Harici araç yok.",
     "first_xi_groups": [
       {
         "h": "Her yerde meta puanları",
@@ -252,7 +254,7 @@
           ],
           [
             "En çok gelir getiren hazırlık maçları",
-            "her boş tarihi kontrol eder ve her kadro için ücret düşüldükten sonra en çok kazandıran iç saha hazırlık maçını ister; kardeş kulüplerle olanlar hariç, önce mevcut hazırlık maçlarını iptal edebilir."
+            "Masraflar çıktıktan sonra beklenen geliri karşılaştırın ve evinizde oynamak istediğiniz maçları seçip teklif gönderin."
           ],
           [
             "Transfer ve kiralık listeleri",
@@ -260,7 +262,7 @@
           ],
           [
             "Sözleşmeleri normalleştir",
-            "A takım maaşlarını seçtiğiniz bir maaş bütçesine ayarlar ve yeteneğe göre paylaştırır (FM'in Oyun İçi Editörü ile). Desteklenen Windows Steam sürümlerinde sadakat primleri ve uygun nakit primler de kaldırılabilir."
+            "Oyun İçi Editör ile A takımın yıllık maaş bütçesini yeteneğe göre dağıtın. Önce açık kariyerin kayıt dosyasının üzerine yazılır."
           ],
           [
             "Düzenli görünümler",
@@ -336,8 +338,8 @@
             "her adayı ya da yalnızca belirlediğiniz potansiyelin üzerindekileri imzalar (FM'in Oyun İçi Editörü ile) veya karar verebilmeniz için durur."
           ],
           [
-            "Daha ucuz sözleşmeler",
-            "bir oyuncuya veya personele sağ tıklayarak kaydedip yeniden yükleyerek en düşük şartları pazarlık edin."
+            "Sözleşme görüşmeleri",
+            "Save My Time ile oyuncuya veya personele sağ tıklayıp oyunu kaydederek ve yeniden yükleyerek daha düşük teklifler deneyin."
           ],
           [
             "Toplu sözleşme görüşmeleri",
@@ -369,8 +371,8 @@
             "puan durumunuzun da olduğu canlı bir ilerleme penceresi, ayrıca her maç, karar ve sözleşme için tam raporlar."
           ],
           [
-            "Hatalardan sonra devam eder",
-            "bir hatadan sonra, iptal edebileceğiniz 15 saniyelik geri sayımın ardından çalışma kendiliğinden sürer ve Super Vacation düzeltme için gönderebileceğiniz bir hata raporu kaydeder."
+            "Hatadan sonra otomatik olarak devam et",
+            "Bir hatadan sonra simülasyon sürdürülebiliyorsa otomatik devamı iptal etmek için 15 saniyeniz var."
           ],
           [
             "Denemeye gelen oyuncular",
@@ -378,14 +380,12 @@
           ],
           [
             "Daha fazla gelen kutusu görevi",
-            "Otomatik görevler tanıtım basın toplantısını yanıtlayabilir, diğer kulüplerin takas tekliflerini reddedebilir, sözleşmesi sona erecekler için kararları bekletebilir ve deneme günü davetlerini reddedebilir."
+            "Tanıtım basın toplantısındaki soruları yanıtlamayı ve deneme günü davetlerini reddetmeyi moda bırakın."
           ]
         ]
       }
     ],
-    "video_h": "Modları iş başında görün",
-    "video_title": "Laur's Mods tanıtım videosu",
-    "video_link": "YouTube'da izle",
+    "video_link": "Demoyu izleyin",
     "tutorials": {
       "better_ai": "Better AI kullanım videosu",
       "first_xi": "First XI kullanım videosu",
@@ -393,9 +393,23 @@
       "super_vacation": "Super Vacation kullanım videosu"
     },
     "btn_polar_price": "$10/ay",
-    "buy_thanks": "FM27 çalışmalarımı desteklediğiniz için teşekkür ederim!",
     "buy_renewal": "Aylık abonelik. Siz iptal edene kadar otomatik olarak yenilenir.",
-    "buy_cancel": "Patreon veya Polar hesabınızdan dilediğiniz zaman iptal edebilirsiniz. Ödediğiniz fatura döneminin sonuna kadar erişiminiz devam eder."
+    "buy_cancel": "Patreon veya Polar hesabınızdan dilediğiniz zaman iptal edebilirsiniz. Ödediğiniz fatura döneminin sonuna kadar erişiminiz devam eder.",
+    "h1_accent": "Daha çok futbol.",
+    "join": "5 modu da alın",
+    "menu": "Menü",
+    "install": "Kurulum rehberi",
+    "tutorial": "Video",
+    "features": "Özellikler",
+    "localizations_intro": "FM27’nin dilini değiştirmeden yüklü tüm modlar için 12 dil arasından seçim yapın.",
+    "downloads": "Beş modun da en güncel sürümleri",
+    "research": "FM27 araştırmaları",
+    "reviews": "ve düzenli meta taktik incelemeleri",
+    "extras": "Kadro görünümleri, filtreler ve duran top organizasyonları",
+    "member_discord": "#downloads dâhil özel kanallara erişmek için Discord hesabınızı bağlayın. Polar’da bunu müşteri portalından yapabilirsiniz.",
+    "about": "Ben Laur.",
+    "story": "İspanya’da yaşayan Rumen bir geliştiriciyim. Üyeliğiniz sayesinde FM27’nin nasıl çalıştığını araştırıp bulgularımı modlara dönüştürüyorum. Discord’da beni laurwin adıyla bulabilirsiniz.",
+    "community": "Discord’a ücretsiz katılın"
   },
   "terms": {
     "title": "Hizmet şartları",

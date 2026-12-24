@@ -20,14 +20,14 @@
   "index": {
     "title": "Laur's Mods: pluginy do Football Managera 27 (PC)",
     "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation i Laur Mods Localizations, pluginy BepInEx 6 do Football Managera 27 na PC.",
-    "h1": "Pluginy, dzięki którym Football Manager 27 jest mądrzejszy i szybszy w grze",
-    "lead": "Laur's Mods to miesięczne członkostwo, które daje dostęp do najnowszych wersji pięciu pluginów BepInEx 6 do Football Managera 27 na PC: Better AI, First XI, Save My Time, Super Vacation i Laur Mods Localizations.",
+    "h1": "Mniej papierów.",
+    "lead": "Zautomatyzuj rutynowe zadania, wybierz najlepszą jedenastkę i zmierz się ze sprytniejszymi rywalami dzięki pięciu modom działającym w FM27.",
     "btn_patreon": "Dołącz na Patreonie",
     "btn_patreon_small": "$9.99/miesiąc",
     "btn_polar": "Kup przez Polar",
     "btn_polar_small": "Karta, Kakao Pay, Naver Pay, karty koreańskie",
-    "mods_h": "Mody",
-    "better_ai_intro": "Graj przeciwko lepiej dobranym składom i otrzymuj bardziej realistyczne oferty za swoich piłkarzy. Ustaw rotację i taktykę rywali oraz sposób oceniania występów przez FM.",
+    "mods_h": "Poznaj mody",
+    "better_ai_intro": "Graj przeciwko lepiej dobranym składom, włącz trudniejsze taktyki rywali lub szukaj klubów zainteresowanych kupnem i wypożyczeniem zawodników przez TransferRoom.",
     "better_ai_groups": [
       {
         "h": "Dzień meczu · FM 27.2",
@@ -60,6 +60,10 @@
           [
             "Czerwone koło zębate obok Better AI",
             "Ustawienia są zapisywane dla każdego klubu. Spośród czterech opcji meczowych domyślnie włączony jest tylko lepszy wybór składu przez AI."
+          ],
+          [
+            "Diagnostyka meczów",
+            "W grze jednoosobowej Alt+B pokazuje ustawienie rywala na początku meczu."
           ],
           [
             "Pokaż pomoc dotyczącą meczów",
@@ -101,15 +105,14 @@
         ]
       }
     ],
-    "first_xi_intro": "Pokazuje pozycja po pozycji, którzy zawodnicy i pracownicy są naprawdę najlepsi, i układa za Ciebie jedenastki.",
-    "save_my_time_intro": "Jeden przycisk do powtarzalnej pracy w klubie: wszystko poniżej można zastosować do wszystkich kadr naraz.",
-    "super_vacation_intro": "Rozegraj jeden mecz lub symuluj cały sezon. Wybierz zasady rotacji, negocjowania kontraktów i obsługi wiadomości wymagających decyzji.",
+    "first_xi_intro": "Sprawdź głębię składu i porównaj piłkarzy według pozycji, a członków sztabu według funkcji. Alt+C wybiera najlepszą dostępną jedenastkę i rezerwowych.",
+    "save_my_time_intro": "Zaplanuj treningi, grupy mentoringowe, obowiązki sztabu i sparingi swoich zespołów.",
+    "super_vacation_intro": "Symuluj sezon według własnych zasad rotacji i powtarzania meczów albo przejdź prosto do następnego spotkania.",
     "localizations_p1": "Każdy mod w 12 językach: angielskim, chińskim (uproszczonym), tureckim, francuskim, koreańskim, niemieckim, hiszpańskim, włoskim, portugalskim (Brazylia), polskim, rumuńskim i rosyjskim.",
     "localizations_p2": "Selektor języka na pasku tytułowym zmienia język wszystkich zainstalowanych modów jednocześnie. Wybierz ustawienie automatyczne, aby używać języka FM, albo ustaw język modów.",
-    "pricing_h": "Cennik",
-    "per_month": "/ miesiąc",
+    "pricing_h": "Jedna subskrypcja",
     "krw_note": "₩14,900 / miesiąc dla koreańskich kupujących na Polar.",
-    "pricing_p": "Dopóki Twoje członkostwo jest aktywne, możesz pobierać najnowszą wersję każdego moda. Możesz zrezygnować w dowolnym momencie; dostęp trwa do końca opłaconego miesiąca. Serwer Discord Laur's Mods jest darmowy; członkowie Patreon i Polar mają też dostęp do kanałów tylko dla członków (Polar: połącz Discord w portalu klienta).",
+    "pricing_p": "Patreon i Polar oferują te same korzyści.",
     "requirements_h": "Wymagania",
     "requirements_items": [
       "Własna kopia Football Managera 27 na PC.",
@@ -123,7 +126,6 @@
     "support_h": "Wsparcie",
     "support_p": "Pytania, problemy lub prośby o zwrot:",
     "support_note": "Laur's Mods to niezależny projekt. Nie jest powiązany z SEGA ani Sports Interactive. Football Manager jest znakiem towarowym swoich właścicieli.",
-    "mods_intro": "Wszystko jest wbudowane w interfejs Football Managera: przyciski na pasku tytułu FM, skróty klawiszowe oraz dodatkowe liczby i kolumny na ekranach FM. Żadnych zewnętrznych narzędzi.",
     "first_xi_groups": [
       {
         "h": "Oceny meta wszędzie",
@@ -252,15 +254,15 @@
           ],
           [
             "Sparingi przynoszące największy dochód",
-            "sprawdza każdy wolny termin i dla każdej kadry zgłasza sparing u siebie, który po odjęciu opłaty zarabia najwięcej; może wcześniej odwołać istniejące sparingi, z wyjątkiem tych z klubami partnerskimi."
+            "Porównaj przewidywane wpływy po odjęciu kosztów i wybierz, które sparingi zaproponować u siebie."
           ],
           [
             "Listy transferowe i wypożyczeń",
             "wyczyść listę transferową lub wypożyczeń jednym potwierdzonym krokiem albo zakończ wszystkie wypożyczenia przychodzące lub wychodzące (z Edytorem FM)."
           ],
           [
-            "Normalizacja kontraktów",
-            "ustawia pensje pierwszego zespołu zgodnie z wybranym przez Ciebie budżetem płac, rozdzielonym według umiejętności (z Edytorem FM). W obsługiwanych wersjach FM ze Steam dla Windows można też usunąć premie lojalnościowe i obsługiwane premie pieniężne."
+            "Normalizuj kontrakty",
+            "Podziel roczny budżet płac pierwszego zespołu według umiejętności za pomocą Edytora FM. Najpierw gra nadpisze wczytany zapis."
           ],
           [
             "Porządek w widokach",
@@ -336,8 +338,8 @@
             "podpisuje każdego zawodnika albo tylko tych powyżej ustawionego przez Ciebie potencjału (z Edytorem FM), albo zatrzymuje się, żebyś mógł zdecydować."
           ],
           [
-            "Tańsze kontrakty",
-            "kliknij prawym przyciskiem zawodnika lub pracownika, aby wynegocjować najniższe warunki przez zapis i wczytanie gry."
+            "Negocjacje kontraktowe",
+            "Z Save My Time kliknij prawym przyciskiem zawodnika lub pracownika, by sprawdzić niższe oferty przez zapis i ponowne wczytanie gry."
           ],
           [
             "Negocjacje seryjne",
@@ -369,8 +371,8 @@
             "okno postępu na żywo z tabelą ligową oraz pełne raporty z każdego meczu, decyzji i kontraktu."
           ],
           [
-            "Działa dalej po błędach",
-            "po błędzie symulacja sama rusza dalej po 15-sekundowym odliczaniu, które możesz anulować, a Super Vacation zapisuje raport błędu, który możesz wysłać, by pomóc w poprawce."
+            "Kontynuuj automatycznie po błędzie",
+            "Jeśli po błędzie można wznowić symulację, masz 15 sekund na anulowanie automatycznego wznowienia."
           ],
           [
             "Zawodnicy na testach",
@@ -378,14 +380,12 @@
           ],
           [
             "Więcej zadań ze skrzynki",
-            "Zadania automatyczne mogą odpowiadać na konferencji prasowej z okazji prezentacji, odrzucać propozycje wymiany od innych klubów, odkładać decyzje w sprawie wygasających kontraktów i odrzucać zaproszenia na dni testów."
+            "Pozwól modowi odpowiadać na pytania podczas konferencji powitalnej i odrzucać zaproszenia na dni testów."
           ]
         ]
       }
     ],
-    "video_h": "Zobacz mody w akcji",
-    "video_title": "Film prezentacyjny Laur's Mods",
-    "video_link": "Obejrzyj na YouTube",
+    "video_link": "Zobacz demo",
     "tutorials": {
       "better_ai": "Film o tym, jak korzystać z Better AI",
       "first_xi": "Film o obsłudze First XI",
@@ -393,9 +393,23 @@
       "super_vacation": "Poradnik wideo do Super Vacation"
     },
     "btn_polar_price": "$10/miesiąc",
-    "buy_thanks": "Dziękuję za wsparcie mojej pracy nad FM27!",
     "buy_renewal": "Subskrypcja miesięczna. Odnawia się automatycznie do momentu anulowania.",
-    "buy_cancel": "Możesz ją anulować w dowolnej chwili na swoim koncie Patreon lub Polar. Zachowasz dostęp do końca opłaconego okresu."
+    "buy_cancel": "Możesz ją anulować w dowolnej chwili na swoim koncie Patreon lub Polar. Zachowasz dostęp do końca opłaconego okresu.",
+    "h1_accent": "Więcej piłki.",
+    "join": "Pobierz 5 modów",
+    "menu": "Menu",
+    "install": "Instrukcja instalacji",
+    "tutorial": "Wideo",
+    "features": "Funkcje",
+    "localizations_intro": "Wybierz jeden z 12 języków dla wszystkich zainstalowanych modów bez zmiany języka FM27.",
+    "downloads": "Najnowsze wersje wszystkich pięciu modów",
+    "research": "Badania nad FM27",
+    "reviews": "i regularne analizy taktyk z aktualnej mety",
+    "extras": "Widoki składu, filtry i stałe fragmenty gry",
+    "member_discord": "Połącz konto Discord, aby uzyskać dostęp do prywatnych kanałów, w tym #downloads. Na Polar zrobisz to w portalu klienta.",
+    "about": "Jestem Laur.",
+    "story": "Jestem rumuńskim programistą i mieszkam w Hiszpanii. Dzięki Twojej subskrypcji mogę badać, jak działa FM27, i tworzyć mody na podstawie tego, co odkrywam. Na Discordzie jestem jako laurwin.",
+    "community": "Dołącz za darmo do Discorda"
   },
   "terms": {
     "title": "Regulamin usługi",
