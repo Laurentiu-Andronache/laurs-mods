@@ -36,7 +36,10 @@
   },
   {
     "country": "Turkey",
-    "bytes": 1297117545
+    "version": "v1.0",
+    "bytes": 1297117545,
+    "updated": "2026-12-25",
+    "url": "https://www.patreon.com/LaurMods/posts/fm27-turkey-v1-0-179378000"
   },
   {
     "country": "France",
