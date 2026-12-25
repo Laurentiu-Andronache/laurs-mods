@@ -23,7 +23,7 @@
     "h1": "少些琐事，",
     "lead": "五款在 FM27 游戏内运行的模组，帮你自动处理日常事务、选出最佳首发，迎战更聪明的对手。",
     "btn_patreon": "在 Patreon 加入",
-    "btn_patreon_small": "$9.99/月",
+    "btn_patreon_small": "€9.99/月",
     "btn_polar": "通过 Polar 购买",
     "btn_polar_small": "银行卡、Kakao Pay、Naver Pay、韩国银行卡",
     "mods_h": "探索模组",
@@ -408,7 +408,7 @@
       "save_my_time": "Save My Time 使用教程视频",
       "super_vacation": "Super Vacation 使用教程视频"
     },
-    "btn_polar_price": "$10/月",
+    "btn_polar_price": "€9.99/月",
     "buy_renewal": "按月订阅。取消前每月自动续订。",
     "ref_label": "推荐码",
     "ref_note": "通过 Polar 付款时会自动附上此码。如果你在 Patreon 订阅，可以在那边私信把推荐码发给我。",
@@ -432,6 +432,7 @@
   },
   "terms": {
     "title": "服务条款",
+    "updated": "最后更新：2026年12月25日",
     "body": [
       [
         "",
@@ -447,7 +448,7 @@
       ],
       [
         "3. 价格与计费",
-        "<p>会员费为每月 $9.99 (Patreon) / $10 (Polar)（通过 Polar 购买的韩国用户为每月 ₩14,900），另加平台征收的任何税费。会员每月自动续订，直至你取消。如调整价格，我们会提前通知；新价格自你的下一个计费周期起生效。</p>"
+        "<p>会员费为每月 €9.99 (Patreon / Polar)（通过 Polar 购买的韩国用户为每月 ₩14,900），另加平台征收的任何税费。会员每月自动续订，直至你取消。如调整价格，我们会提前通知；新价格自你的下一个计费周期起生效。</p>"
       ],
       [
         "4. 取消",

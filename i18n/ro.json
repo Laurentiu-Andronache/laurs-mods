@@ -23,7 +23,7 @@
     "h1": "Mai puține sarcini.",
     "lead": "Automatizează sarcinile de rutină, alege cel mai bun unsprezece și înfruntă adversari mai isteți cu cinci moduri care rulează direct în FM27.",
     "btn_patreon": "Alătură-te pe Patreon",
-    "btn_patreon_small": "$9.99/lună",
+    "btn_patreon_small": "€9.99/lună",
     "btn_polar": "Cumpără cu Polar",
     "btn_polar_small": "Card, Kakao Pay, Naver Pay, carduri coreene",
     "mods_h": "Descoperă modurile",
@@ -408,7 +408,7 @@
       "save_my_time": "Tutorial video pentru Save My Time",
       "super_vacation": "Tutorial video pentru Super Vacation"
     },
-    "btn_polar_price": "$10/lună",
+    "btn_polar_price": "€9.99/lună",
     "buy_renewal": "Abonament lunar. Se reînnoiește automat până la anulare.",
     "ref_label": "Cod de recomandare",
     "ref_note": "Polar include automat codul la plată. Dacă te abonezi pe Patreon, îmi poți trimite codul printr-un mesaj acolo.",
@@ -432,6 +432,7 @@
   },
   "terms": {
     "title": "Termeni și condiții",
+    "updated": "Ultima actualizare: 25 decembrie 2026",
     "body": [
       [
         "",
@@ -447,7 +448,7 @@
       ],
       [
         "3. Preț și facturare",
-        "<p>Abonamentul costă $9.99 (Patreon) / $10 (Polar) pe lună (₩14,900 pe lună pentru cumpărătorii din Coreea pe Polar), plus orice taxă aplicată de platformă. Se reînnoiește automat în fiecare lună până când îl anulezi. Vom anunța din timp modificările de preț; acestea se aplică de la următoarea ta perioadă de facturare.</p>"
+        "<p>Abonamentul costă €9.99 (Patreon / Polar) pe lună (₩14,900 pe lună pentru cumpărătorii din Coreea pe Polar), plus orice taxă aplicată de platformă. Se reînnoiește automat în fiecare lună până când îl anulezi. Vom anunța din timp modificările de preț; acestea se aplică de la următoarea ta perioadă de facturare.</p>"
       ],
       [
         "4. Anulare",

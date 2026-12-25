@@ -23,7 +23,7 @@
     "h1": "Less admin.",
     "lead": "Automate routine tasks, pick your best XI and face smarter opponents with five in-game mods for FM27.",
     "btn_patreon": "Join on Patreon",
-    "btn_patreon_small": "$9.99/month",
+    "btn_patreon_small": "€9.99/month",
     "btn_polar": "Buy with Polar",
     "btn_polar_small": "Card, Kakao Pay, Naver Pay, Korean cards",
     "mods_h": "Explore the mods",
@@ -408,7 +408,7 @@
       "save_my_time": "Video on how to use Save My Time",
       "super_vacation": "Video on how to use Super Vacation"
     },
-    "btn_polar_price": "$10/month",
+    "btn_polar_price": "€9.99/month",
     "buy_renewal": "Monthly subscription. Renews automatically until cancelled.",
     "ref_label": "Referral code",
     "ref_note": "Polar includes this code at checkout. If you join on Patreon, you can message me the code there.",
@@ -432,6 +432,7 @@
   },
   "terms": {
     "title": "Terms of service",
+    "updated": "Last updated: 25 December 2026",
     "body": [
       [
         "",
@@ -447,7 +448,7 @@
       ],
       [
         "3. Price and billing",
-        "<p>The membership costs $9.99 (Patreon) / $10 (Polar) per month (₩14,900 per month for Korean buyers on Polar), plus any tax the platform applies. It renews automatically each month until you cancel. We will announce price changes in advance; they apply from your next billing period.</p>"
+        "<p>The membership costs €9.99 (Patreon / Polar) per month (₩14,900 per month for Korean buyers on Polar), plus any tax the platform applies. It renews automatically each month until you cancel. We will announce price changes in advance; they apply from your next billing period.</p>"
       ],
       [
         "4. Cancellation",

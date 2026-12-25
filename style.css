@@ -128,6 +128,9 @@ header.home .wrap { gap: 16px; padding-block: 17px; }
 .home nav a { font-size: .925rem; font-weight: 550; color: #cbd4d4; }
 .home nav a:hover, .home .section-head a:hover, .home .social a:hover { color: var(--accent); }
 .menu-toggle { display: none; }
+.home .nav-social { display: flex; gap: 4px; margin-block: -6px; }
+.home .nav-social a { display: grid; place-items: center; min-width: 34px; min-height: 40px; padding: 0; }
+.home .nav-social .icon { width: 20px; height: 20px; }
 main.home { overflow-wrap: anywhere; }
 .home section { padding: clamp(32px, 4vw, 54px) 0; }
 .home h2, .home h3 { margin: 0; line-height: 1.15; letter-spacing: -.035em; font-weight: 780; }
@@ -287,6 +290,8 @@ details[open] > summary .chev { transform: translateY(2px) rotate(225deg); }
   .collapsible nav { display: none; }
   .collapsible nav.expanded { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 16px; }
   .collapsible nav a { padding-block: 10px; }
+  .collapsible .nav-social { grid-column: 1 / -1; gap: 16px; margin: 0; }
+  .collapsible .nav-social a { min-width: 44px; min-height: 44px; padding: 0; }
   .hero .copy { width: 52%; }
   .hero .lead { max-width: 400px; }
   .stadium {

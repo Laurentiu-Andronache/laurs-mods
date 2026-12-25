@@ -23,7 +23,7 @@
     "h1": "Menos papeleo.",
     "lead": "Automatiza tareas rutinarias, elige tu mejor once y enfréntate a rivales más listos con cinco mods para FM27.",
     "btn_patreon": "Unirse en Patreon",
-    "btn_patreon_small": "$9.99/mes",
+    "btn_patreon_small": "€9.99/mes",
     "btn_polar": "Comprar con Polar",
     "btn_polar_small": "Tarjeta, Kakao Pay, Naver Pay, tarjetas coreanas",
     "mods_h": "Descubre los mods",
@@ -408,7 +408,7 @@
       "save_my_time": "Vídeo sobre cómo usar Save My Time",
       "super_vacation": "Vídeo sobre cómo usar Super Vacation"
     },
-    "btn_polar_price": "$10/mes",
+    "btn_polar_price": "€9.99/mes",
     "buy_renewal": "Suscripción mensual. Se renueva automáticamente hasta que la canceles.",
     "ref_label": "Código de recomendación",
     "ref_note": "Polar incluye el código al pagar. Si te suscribes en Patreon, puedes enviármelo por mensaje allí.",
@@ -432,6 +432,7 @@
   },
   "terms": {
     "title": "Términos del servicio",
+    "updated": "Última actualización: 25 de diciembre de 2026",
     "body": [
       [
         "",
@@ -447,7 +448,7 @@
       ],
       [
         "3. Precio y facturación",
-        "<p>La suscripción cuesta $9.99 (Patreon) / $10 (Polar) al mes (₩14,900 al mes para compradores coreanos en Polar), más los impuestos que aplique la plataforma. Se renueva automáticamente cada mes hasta que la canceles. Anunciaremos con antelación los cambios de precio; se aplican a partir de tu siguiente periodo de facturación.</p>"
+        "<p>La suscripción cuesta €9.99 (Patreon / Polar) al mes (₩14,900 al mes para compradores coreanos en Polar), más los impuestos que aplique la plataforma. Se renueva automáticamente cada mes hasta que la canceles. Anunciaremos con antelación los cambios de precio; se aplican a partir de tu siguiente periodo de facturación.</p>"
       ],
       [
         "4. Cancelación",

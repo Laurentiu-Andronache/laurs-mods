@@ -23,7 +23,7 @@
     "h1": "Weniger Klicks.",
     "lead": "Automatisiere Routineaufgaben, wähle deine beste Elf und triff auf cleverere Gegner mit fünf Mods direkt in FM27.",
     "btn_patreon": "Auf Patreon beitreten",
-    "btn_patreon_small": "$9.99/Monat",
+    "btn_patreon_small": "€9.99/Monat",
     "btn_polar": "Mit Polar kaufen",
     "btn_polar_small": "Karte, Kakao Pay, Naver Pay, koreanische Karten",
     "mods_h": "Mods entdecken",
@@ -408,7 +408,7 @@
       "save_my_time": "Anleitungsvideo zu Save My Time",
       "super_vacation": "Anleitungsvideo zu Super Vacation"
     },
-    "btn_polar_price": "$10/Monat",
+    "btn_polar_price": "€9.99/Monat",
     "buy_renewal": "Monatliches Abo. Verlängert sich automatisch bis zur Kündigung.",
     "ref_label": "Empfehlungscode",
     "ref_note": "Polar übernimmt den Code beim Bezahlen. Wenn du auf Patreon beitrittst, kannst du mir den Code dort per Nachricht schicken.",
@@ -432,6 +432,7 @@
   },
   "terms": {
     "title": "Nutzungsbedingungen",
+    "updated": "Zuletzt aktualisiert: 25. Dezember 2026",
     "body": [
       [
         "",
@@ -447,7 +448,7 @@
       ],
       [
         "3. Preis und Abrechnung",
-        "<p>Die Mitgliedschaft kostet $9.99 (Patreon) / $10 (Polar) pro Monat (₩14,900 pro Monat für koreanische Käufer auf Polar), zuzüglich etwaiger von der Plattform erhobener Steuern. Sie verlängert sich jeden Monat automatisch, bis du kündigst. Preisänderungen kündigen wir im Voraus an; sie gelten ab deinem nächsten Abrechnungszeitraum.</p>"
+        "<p>Die Mitgliedschaft kostet €9.99 (Patreon / Polar) pro Monat (₩14,900 pro Monat für koreanische Käufer auf Polar), zuzüglich etwaiger von der Plattform erhobener Steuern. Sie verlängert sich jeden Monat automatisch, bis du kündigst. Preisänderungen kündigen wir im Voraus an; sie gelten ab deinem nächsten Abrechnungszeitraum.</p>"
       ],
       [
         "4. Kündigung",

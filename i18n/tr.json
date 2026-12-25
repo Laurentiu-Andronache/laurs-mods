@@ -23,7 +23,7 @@
     "h1": "Daha az iş.",
     "lead": "FM27 içinde çalışan beş modla rutin işleri otomatikleştirin, en iyi on birinizi seçin ve daha akıllı rakiplerle karşılaşın.",
     "btn_patreon": "Patreon'da katıl",
-    "btn_patreon_small": "$9.99/ay",
+    "btn_patreon_small": "€9.99/ay",
     "btn_polar": "Polar ile satın al",
     "btn_polar_small": "Kart, Kakao Pay, Naver Pay, Kore kartları",
     "mods_h": "Modları keşfedin",
@@ -408,7 +408,7 @@
       "save_my_time": "Save My Time kullanım videosu",
       "super_vacation": "Super Vacation kullanım videosu"
     },
-    "btn_polar_price": "$10/ay",
+    "btn_polar_price": "€9.99/ay",
     "buy_renewal": "Aylık abonelik. Siz iptal edene kadar otomatik olarak yenilenir.",
     "ref_label": "Yönlendirme kodu",
     "ref_note": "Polar ödeme sırasında kodu otomatik olarak ekler. Patreon üzerinden abone olursan kodu oradan mesajla bana gönderebilirsin.",
@@ -432,6 +432,7 @@
   },
   "terms": {
     "title": "Hizmet şartları",
+    "updated": "Son güncelleme: 25 Aralık 2026",
     "body": [
       [
         "",
@@ -447,7 +448,7 @@
       ],
       [
         "3. Fiyat ve faturalandırma",
-        "<p>Üyelik ayda $9.99 (Patreon) / $10 (Polar)'dır (Polar'daki Koreli alıcılar için ayda ₩14,900); platformun uyguladığı vergiler buna eklenir. Siz iptal edene kadar her ay otomatik olarak yenilenir. Fiyat değişikliklerini önceden duyururuz; bunlar bir sonraki faturalandırma döneminizden itibaren geçerli olur.</p>"
+        "<p>Üyelik ayda €9.99 (Patreon / Polar)'dur (Polar'daki Koreli alıcılar için ayda ₩14,900); platformun uyguladığı vergiler buna eklenir. Siz iptal edene kadar her ay otomatik olarak yenilenir. Fiyat değişikliklerini önceden duyururuz; bunlar bir sonraki faturalandırma döneminizden itibaren geçerli olur.</p>"
       ],
       [
         "4. İptal",

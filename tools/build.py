@@ -16,6 +16,8 @@ BASE_URL = "https://laurentiu-andronache.github.io/laurs-mods/"
 PATREON = "https://www.patreon.com/c/laurmods"
 POLAR = "https://buy.polar.sh/polar_cl_rU31DsLG0XD5K8KkWP06vA6AJAah1IXu6US501orlyj"
 DISCORD = "https://discord.gg/cGh8Tpk8Xj"  # permanent invite; lands in #start-here (free channels; member channels need a role)
+X = "https://x.com/laur_science"
+YOUTUBE = "https://www.youtube.com/@Lauren%C8%9BiuAndronache"
 EMAIL_B64 = "bW9jLmxpYW1nQGVoY2Fub3JkbmEudWl0bmVydWFs"  # support address, reversed + base64 so the repo source has no plain address
 EMAIL = base64.b64decode(EMAIL_B64).decode()[::-1]
 INSTALL = "https://www.patreon.com/LaurMods/posts/installation-175792932"
@@ -313,13 +315,28 @@ def icon(key):
             f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{ICONS[key]}</svg>')
 
 
+# Brand marks are filled shapes, unlike the stroked icons above.
+BRAND_ICONS = {
+    "Discord": "M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.292a.074.074 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.01c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.029zM8.02 15.33c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.332-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.332-.946 2.418-2.157 2.418z",
+    "X": "M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z",
+    "YouTube": "M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z",
+}
+
+
+def brand_icon(key):
+    return f'<svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="{BRAND_ICONS[key]}"/></svg>'
+
+
 def index_page(code):
     t, c = T["index"], T["common"]
     up = "" if code == "en" else "../"
     links = [("#mods", c["nav_mods"]), ("#pricing", c["nav_pricing"]), ("#skins", T["skins"]["nav"]),
              ("#updates", c["nav_updates"]), ("#country-packs", T["packs"]["title"]),
-             ("#support", c["nav_support"]), (DISCORD, "Discord")]
+             ("#support", c["nav_support"])]
     nav = "".join(f'<a href="{h}">{esc(label)}</a>' for h, label in links)
+    nav += '<span class="nav-social">' + "".join(
+        f'<a href="{url}" target="_blank" rel="noopener noreferrer" aria-label="{label}" title="{label}">{brand_icon(label)}</a>'
+        for label, url in [("Discord", DISCORD), ("X", X), ("YouTube", YOUTUBE)]) + "</span>"
     tutorials = {
         "better_ai": "https://youtu.be/6GGdWg_SYMU",
         "first_xi": "https://youtu.be/eNrbFK3c-TA",
@@ -429,8 +446,8 @@ def index_page(code):
         <div class="social">
           <a class="return-offer" href="#pricing">{esc(t["join"])} {icon("arrow")}</a>
           <a href="{DISCORD}">{esc(t["community"])} {icon("external")}</a>
-          <a href="https://www.youtube.com/@Lauren%C8%9BiuAndronache">YouTube {icon("external")}</a>
-          <a href="https://x.com/laur_science">X {icon("external")}</a>
+          <a href="{YOUTUBE}">YouTube {icon("external")}</a>
+          <a href="{X}">X {icon("external")}</a>
         </div>
       </div>
     </div>
