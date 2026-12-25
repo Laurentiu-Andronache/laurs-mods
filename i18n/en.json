@@ -194,7 +194,7 @@
           ],
           [
             "Team selections 1, 2 and 3",
-            "your best, second and third elevens with full benches, saved in one click."
+            "your best, second and third elevens with full benches, saved in one click. With a second tactic, save its three as selections 4, 5 and 6."
           ],
           [
             "Super Vacation",
@@ -206,7 +206,7 @@
           ],
           [
             "Best lineup before a match",
-            "Alt+C puts the best available eleven and bench into your tactic. It leaves out injured and listed players, rests players below 95% condition where someone fitter can play, and follows match rules such as a limit on foreign players. Alt+1 to Alt+6 load saved selections."
+            "Alt+C puts the best available eleven and bench into your tactic. It leaves out injured and listed players, rests players below 95% condition where someone fitter can play, and follows match rules such as a limit on foreign players. Starters from your other squads move up to the senior squad in local careers (on by default). Alt+1 to Alt+6 load saved selections."
           ],
           [
             "National teams",
@@ -302,7 +302,7 @@
           ],
           [
             "Choose when you return",
-            "after a number of matches, at the end of the season or at the start of the next transfer window."
+            "after a number of matches, at the end of the season or at the start of the next transfer window. A season run also goes on when your league adds its rounds in stages, and can wait for matches FM adds later."
           ],
           [
             "Team selection your way",
@@ -326,7 +326,7 @@
           ],
           [
             "National teams",
-            "If you manage only a national team, Space reads your messages and continues. Alt+Space takes you to the next match; press it again there to play it. You always pick the squad. Managing a club and a national team together is not fully supported yet."
+            "If you manage only a national team, Space reads your messages and continues. Alt+Space takes you to the next match; press it again there to play it. You always pick the squad. If you manage a club too, Super Vacation switches between them, and squad and match decisions start as yours. This support is new, and not every situation has been seen in game."
           ]
         ]
       },
@@ -364,11 +364,11 @@
           ],
           [
             "Routine tasks",
-            "press conferences, captain confirmation, injuries, code of conduct, collective bonuses, squad numbers, draws, competition registration, suspension and work permit appeals, agreed transfers, welcoming new signings, pitch size, season expectations, trade proposals, the end-of-season team meeting, and more."
+            "press conferences, captain confirmation, injuries, code of conduct, collective bonuses, squad numbers, draws, competition registration, suspension and work permit appeals, agreed transfers, welcoming new signings, pitch size, season expectations, trade proposals, the end-of-season team meeting, and more. Your staff can also take over new signing presentations."
           ],
           [
             "Registration and training camps",
-            "Prioritize saved selections for registration. Try to take the full senior squad to camp, with the assistant as backup."
+            "Prioritize saved selections for registration. Try to take the full senior squad to camp, with the assistant as backup. If needed, a clearly better player replaces a weaker one, or a few players are left out so FM accepts the list. Selections 1, 2 and 3 are kept, and the report names every change."
           ],
           [
             "One key for the inbox",
@@ -376,7 +376,7 @@
           ],
           [
             "Transfer offers",
-            "Optionally accept only offers that meet your asking price. For players you offered out through TransferRoom, Super Vacation can take the highest of several bids and leaves a single bid to you."
+            "Optionally accept only offers that meet your asking price. For players you offered out through TransferRoom, Super Vacation can take the highest of several bids and leaves a single bid to you. Trial requests from other clubs are never accepted."
           ],
           [
             "Detailed reports",
@@ -396,7 +396,7 @@
           ],
           [
             "Problem reports",
-            "Create one zip with a run, its saves and the logs when something goes wrong. Nothing is uploaded for you."
+            "When something goes wrong, create one zip with the run, the logs and up to two saves, or tick Include all saves. Nothing is uploaded for you."
           ]
         ]
       }

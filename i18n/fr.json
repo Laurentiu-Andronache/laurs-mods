@@ -194,7 +194,7 @@
           ],
           [
             "Sélections d'équipe 1, 2 et 3",
-            "vos premier, deuxième et troisième onzes avec banc complet, sauvegardés en un clic."
+            "vos premier, deuxième et troisième onzes avec banc complet, sauvegardés en un clic. Avec une deuxième tactique, sauvegardez ses trois onzes comme sélections 4, 5 et 6."
           ],
           [
             "Super Vacation",
@@ -206,7 +206,7 @@
           ],
           [
             "Meilleure composition avant un match",
-            "Alt+C place le meilleur onze et le meilleur banc disponibles dans votre tactique. Il écarte les blessés et les joueurs sur la liste des transferts, ménage les joueurs à moins de 95 % de condition physique quand un joueur plus frais peut jouer, et respecte les règles du match, comme une limite de joueurs étrangers. Alt+1 à Alt+6 chargent les sélections sauvegardées."
+            "Alt+C place le meilleur onze et le meilleur banc disponibles dans votre tactique. Il écarte les blessés et les joueurs sur la liste des transferts, ménage les joueurs à moins de 95 % de condition physique quand un joueur plus frais peut jouer, et respecte les règles du match, comme une limite de joueurs étrangers. En carrière locale, les titulaires venus de vos autres équipes montent en équipe première (option activée par défaut). Alt+1 à Alt+6 chargent les sélections sauvegardées."
           ],
           [
             "Équipes nationales",
@@ -302,7 +302,7 @@
           ],
           [
             "Choisissez quand revenir",
-            "après un certain nombre de matchs, à la fin de la saison ou au début de la prochaine période de transferts."
+            "après un certain nombre de matchs, à la fin de la saison ou au début de la prochaine période de transferts. Une simulation de saison continue aussi quand votre championnat publie ses journées par étapes, et peut attendre les matchs que FM ajoute plus tard."
           ],
           [
             "Sélection d'équipe à votre façon",
@@ -326,7 +326,7 @@
           ],
           [
             "Équipes nationales",
-            "Si vous dirigez uniquement une équipe nationale, Space lit vos messages et continue. Alt+Space vous amène au prochain match ; appuyez de nouveau pour le jouer. C’est toujours vous qui choisissez le groupe. Diriger à la fois un club et une équipe nationale n’est pas encore entièrement pris en charge."
+            "Si vous dirigez uniquement une équipe nationale, Space lit vos messages et continue. Alt+Space vous amène au prochain match ; appuyez de nouveau pour le jouer. C’est toujours vous qui choisissez le groupe. Si vous dirigez aussi un club, Super Vacation passe de l’un à l’autre, et les décisions sur le groupe et les matchs vous reviennent au départ. Cette prise en charge est récente et toutes les situations n’ont pas encore été observées en jeu."
           ]
         ]
       },
@@ -364,11 +364,11 @@
           ],
           [
             "Tâches de routine",
-            "conférences de presse, confirmation des capitaines, blessures, code de conduite, primes collectives, numéros de maillot, tirages au sort, inscription aux compétitions, recours contre les suspensions et les permis de travail, transferts convenus, accueil des nouvelles recrues, taille du terrain, objectifs de la saison, propositions d’échange, réunion de fin de saison, et plus encore."
+            "conférences de presse, confirmation des capitaines, blessures, code de conduite, primes collectives, numéros de maillot, tirages au sort, inscription aux compétitions, recours contre les suspensions et les permis de travail, transferts convenus, accueil des nouvelles recrues, taille du terrain, objectifs de la saison, propositions d’échange, réunion de fin de saison, et plus encore. Votre staff peut aussi se charger de la présentation des nouvelles recrues."
           ],
           [
             "Inscription et stage",
-            "Les compositions enregistrées sont prioritaires à l’inscription. Si l’équipe première ne peut pas partir au complet en stage, l’adjoint prend le relais."
+            "Les compositions enregistrées sont prioritaires à l’inscription. Si l’équipe première ne peut pas partir au complet en stage, l’adjoint prend le relais. Au besoin, un joueur nettement meilleur en remplace un plus faible, ou quelques joueurs sont laissés de côté pour que FM accepte la liste. Les sélections 1, 2 et 3 sont conservées et le rapport indique chaque changement."
           ],
           [
             "Une touche pour la boîte de réception",
@@ -376,7 +376,7 @@
           ],
           [
             "Offres de transfert",
-            "Si vous le souhaitez, n’acceptez que les offres qui atteignent votre prix demandé. Pour les joueurs que vous avez proposés via TransferRoom, Super Vacation peut accepter la plus élevée de plusieurs offres ; s’il n’y en a qu’une, il vous laisse décider."
+            "Si vous le souhaitez, n’acceptez que les offres qui atteignent votre prix demandé. Pour les joueurs que vous avez proposés via TransferRoom, Super Vacation peut accepter la plus élevée de plusieurs offres ; s’il n’y en a qu’une, il vous laisse décider. Les demandes d’essai d’autres clubs ne sont jamais acceptées."
           ],
           [
             "Rapports détaillés",
@@ -396,7 +396,7 @@
           ],
           [
             "Rapports de problème",
-            "Créez un fichier zip avec la simulation, ses sauvegardes et les journaux en cas de problème. Rien n’est envoyé à votre place."
+            "En cas de problème, créez un fichier zip avec la simulation, les journaux et jusqu’à deux sauvegardes, ou cochez « Inclure toutes les sauvegardes ». Rien n’est envoyé à votre place."
           ]
         ]
       }

@@ -194,7 +194,7 @@
           ],
           [
             "Escolhas da equipe 1, 2 e 3",
-            "seu melhor onze, o segundo e o terceiro com bancos completos, salvos com um clique."
+            "seu melhor onze, o segundo e o terceiro com bancos completos, salvos com um clique. Com uma segunda tática, salve os três onzes dela como escolhas 4, 5 e 6."
           ],
           [
             "Super Vacation",
@@ -206,7 +206,7 @@
           ],
           [
             "Melhor escalação antes da partida",
-            "Alt+C coloca o melhor onze e banco disponíveis na sua tática. Deixa de fora lesionados e listados, poupa jogadores com menos de 95% de condição onde alguém mais descansado pode jogar e segue as regras da partida, como um limite de estrangeiros. Alt+1 a Alt+6 carregam as escolhas salvas."
+            "Alt+C coloca o melhor onze e banco disponíveis na sua tática. Deixa de fora lesionados e listados, poupa jogadores com menos de 95% de condição onde alguém mais descansado pode jogar e segue as regras da partida, como um limite de estrangeiros. Em carreiras locais, os titulares vindos das suas outras equipes sobem para o time principal (ativado por padrão). Alt+1 a Alt+6 carregam as escolhas salvas."
           ],
           [
             "Seleções nacionais",
@@ -302,7 +302,7 @@
           ],
           [
             "Escolha quando voltar",
-            "depois de um número de partidas, no fim da temporada ou no início da próxima janela de transferências."
+            "depois de um número de partidas, no fim da temporada ou no início da próxima janela de transferências. Uma simulação de temporada também continua quando sua liga divulga as rodadas em etapas, e pode esperar partidas que o FM adiciona depois."
           ],
           [
             "Escolha da equipe do seu jeito",
@@ -326,7 +326,7 @@
           ],
           [
             "Seleções nacionais",
-            "Se você comanda apenas uma seleção, Space lê suas mensagens e continua. Alt+Space leva você à próxima partida; pressione de novo ali para jogá-la. A convocação é sempre sua. Comandar um clube e uma seleção ao mesmo tempo ainda não é totalmente compatível."
+            "Se você comanda apenas uma seleção, Space lê suas mensagens e continua. Alt+Space leva você à próxima partida; pressione de novo ali para jogá-la. A convocação é sempre sua. Se você também comanda um clube, o Super Vacation alterna entre os dois, e as decisões de convocação e partidas começam sendo suas. Esse suporte é novo e nem todas as situações foram vistas no jogo."
           ]
         ]
       },
@@ -364,11 +364,11 @@
           ],
           [
             "Tarefas de rotina",
-            "coletivas de imprensa, confirmação dos capitães, lesões, código de conduta, bônus coletivos, números de camisa, sorteios, inscrição em competições, recursos de suspensão e de autorização de trabalho, transferências acordadas, boas-vindas aos novos contratados, tamanho do campo, expectativas da temporada, propostas de troca, reunião de fim de temporada e mais."
+            "coletivas de imprensa, confirmação dos capitães, lesões, código de conduta, bônus coletivos, números de camisa, sorteios, inscrição em competições, recursos de suspensão e de autorização de trabalho, transferências acordadas, boas-vindas aos novos contratados, tamanho do campo, expectativas da temporada, propostas de troca, reunião de fim de temporada e mais. Sua comissão também pode cuidar das apresentações de reforços."
           ],
           [
             "Inscrições e pré-temporada",
-            "Dê prioridade às escalações salvas nas inscrições. Se não der para levar todo o elenco principal ao período de treinos, o auxiliar escolhe os jogadores."
+            "Dê prioridade às escalações salvas nas inscrições. Se não der para levar todo o elenco principal ao período de treinos, o auxiliar escolhe os jogadores. Se preciso, um jogador claramente melhor substitui um mais fraco, ou alguns ficam de fora para o FM aceitar a lista. As escolhas 1, 2 e 3 são mantidas, e o relatório indica cada mudança."
           ],
           [
             "Uma tecla para a caixa de entrada",
@@ -376,7 +376,7 @@
           ],
           [
             "Propostas de transferência",
-            "Se quiser, aceite só propostas que atinjam o seu preço exigido. Para jogadores que você ofereceu pelo TransferRoom, o Super Vacation pode aceitar a maior de várias propostas; se houver só uma, a decisão é sua."
+            "Se quiser, aceite só propostas que atinjam o seu preço exigido. Para jogadores que você ofereceu pelo TransferRoom, o Super Vacation pode aceitar a maior de várias propostas; se houver só uma, a decisão é sua. Pedidos de outros clubes para período de testes nunca são aceitos."
           ],
           [
             "Relatórios detalhados",
@@ -396,7 +396,7 @@
           ],
           [
             "Relatórios de problemas",
-            "Crie um zip com a simulação, seus jogos salvos e os logs quando algo der errado. Nada é enviado automaticamente."
+            "Quando algo der errado, crie um zip com a simulação, os logs e até dois jogos salvos, ou marque “Incluir todos os jogos salvos”. Nada é enviado automaticamente."
           ]
         ]
       }

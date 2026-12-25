@@ -194,7 +194,7 @@
           ],
           [
             "Selecții de echipă 1, 2 și 3",
-            "primul, al doilea și al treilea unsprezece, cu banca completă, salvate dintr-un clic."
+            "primul, al doilea și al treilea unsprezece, cu banca completă, salvate dintr-un clic. Cu o a doua tactică, salvează cele trei echipe ale ei ca selecțiile 4, 5 și 6."
           ],
           [
             "Super Vacation",
@@ -206,7 +206,7 @@
           ],
           [
             "Cea mai bună echipă înainte de meci",
-            "Alt+C pune în tactica ta cel mai bun unsprezece și banca disponibile. Lasă pe dinafară accidentații și jucătorii de pe lista de transferuri, îi odihnește pe cei cu condiția sub 95% acolo unde poate juca cineva mai odihnit și respectă regulile meciului, cum ar fi o limită de jucători străini. Alt+1 până la Alt+6 încarcă selecțiile salvate."
+            "Alt+C pune în tactica ta cel mai bun unsprezece și banca disponibile. Lasă pe dinafară accidentații și jucătorii de pe lista de transferuri, îi odihnește pe cei cu condiția sub 95% acolo unde poate juca cineva mai odihnit și respectă regulile meciului, cum ar fi o limită de jucători străini. În carierele locale, titularii veniți din celelalte echipe ale tale urcă la prima echipă (activat implicit). Alt+1 până la Alt+6 încarcă selecțiile salvate."
           ],
           [
             "Echipe naționale",
@@ -302,7 +302,7 @@
           ],
           [
             "Alege când te întorci",
-            "după un anumit număr de meciuri, la finalul sezonului sau la începutul următoarei ferestre de transferuri."
+            "după un anumit număr de meciuri, la finalul sezonului sau la începutul următoarei ferestre de transferuri. O simulare de sezon continuă și când liga ta își publică etapele pe rând și poate aștepta meciurile pe care FM le adaugă mai târziu."
           ],
           [
             "Selecția echipei cum vrei tu",
@@ -326,7 +326,7 @@
           ],
           [
             "Echipe naționale",
-            "Dacă antrenezi doar o echipă națională, Space îți citește mesajele și continuă. Alt+Space te duce la următorul meci; apasă din nou acolo ca să îl joci. Lotul îl alegi mereu tu. Un club și o echipă națională în același timp nu sunt încă suportate complet."
+            "Dacă antrenezi doar o echipă națională, Space îți citește mesajele și continuă. Alt+Space te duce la următorul meci; apasă din nou acolo ca să îl joci. Lotul îl alegi mereu tu. Dacă antrenezi și un club, Super Vacation comută între ele, iar deciziile despre lot și meciuri sunt la început ale tale. Acest suport este nou și nu toate situațiile au fost văzute în joc."
           ]
         ]
       },
@@ -364,11 +364,11 @@
           ],
           [
             "Sarcini de rutină",
-            "conferințe de presă, confirmarea căpitanilor, accidentări, cod de conduită, bonusuri colective, numere de tricou, trageri la sorți, înscrierea în competiții, contestații pentru suspendări și permise de muncă, transferuri convenite, bun venit pentru noii transferați, dimensiunea terenului, așteptările pentru sezon, propuneri de schimb, ședința de final de sezon și altele."
+            "conferințe de presă, confirmarea căpitanilor, accidentări, cod de conduită, bonusuri colective, numere de tricou, trageri la sorți, înscrierea în competiții, contestații pentru suspendări și permise de muncă, transferuri convenite, bun venit pentru noii transferați, dimensiunea terenului, așteptările pentru sezon, propuneri de schimb, ședința de final de sezon și altele. Stafful tău poate prelua și prezentările noilor transferați."
           ],
           [
             "Înscrieri și cantonamente",
-            "Selecțiile salvate au prioritate la înscriere. Dacă nu poți lua tot lotul primei echipe în cantonament, secundul face selecția."
+            "Selecțiile salvate au prioritate la înscriere. Dacă nu poți lua tot lotul primei echipe în cantonament, secundul face selecția. Dacă e nevoie, un jucător clar mai bun îl înlocuiește pe unul mai slab sau câțiva sunt lăsați în afară, ca FM să accepte lista. Selecțiile 1, 2 și 3 se păstrează, iar raportul indică fiecare schimbare."
           ],
           [
             "O tastă pentru inbox",
@@ -376,7 +376,7 @@
           ],
           [
             "Oferte de transfer",
-            "Dacă vrei, acceptă doar ofertele care ating prețul cerut de tine. Pentru jucătorii propuși de tine prin TransferRoom, Super Vacation poate accepta cea mai mare dintre mai multe oferte; dacă e una singură, decizi tu."
+            "Dacă vrei, acceptă doar ofertele care ating prețul cerut de tine. Pentru jucătorii propuși de tine prin TransferRoom, Super Vacation poate accepta cea mai mare dintre mai multe oferte; dacă e una singură, decizi tu. Cererile altor cluburi de a lua un jucător în probe nu sunt acceptate niciodată."
           ],
           [
             "Rapoarte detaliate",
@@ -396,7 +396,7 @@
           ],
           [
             "Rapoarte de problemă",
-            "Creează un fișier zip cu simularea, salvările ei și jurnalele când ceva nu merge bine. Nimic nu se încarcă automat."
+            "Când ceva nu merge bine, creează un fișier zip cu simularea, jurnalele și cel mult două salvări sau bifează „Include toate salvările”. Nimic nu se încarcă automat."
           ]
         ]
       }

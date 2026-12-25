@@ -194,7 +194,7 @@
           ],
           [
             "Składy 1, 2 i 3",
-            "Twoja najlepsza, druga i trzecia jedenastka z pełnymi ławkami, zapisane jednym kliknięciem."
+            "Twoja najlepsza, druga i trzecia jedenastka z pełnymi ławkami, zapisane jednym kliknięciem. Przy drugiej taktyce zapisz jej trzy jedenastki jako składy 4, 5 i 6."
           ],
           [
             "Super Vacation",
@@ -206,7 +206,7 @@
           ],
           [
             "Najlepszy skład przed meczem",
-            "Alt+C wstawia do taktyki najlepszą dostępną jedenastkę i ławkę. Pomija kontuzjowanych i wystawionych na listę, daje odpocząć zawodnikom z kondycją poniżej 95% tam, gdzie może zagrać ktoś bardziej wypoczęty, i przestrzega zasad meczu, takich jak limit obcokrajowców. Alt+1 do Alt+6 wczytują zapisane składy."
+            "Alt+C wstawia do taktyki najlepszą dostępną jedenastkę i ławkę. Pomija kontuzjowanych i wystawionych na listę, daje odpocząć zawodnikom z kondycją poniżej 95% tam, gdzie może zagrać ktoś bardziej wypoczęty, i przestrzega zasad meczu, takich jak limit obcokrajowców. W karierach lokalnych zawodnicy z wyjściowej jedenastki z innych Twoich drużyn awansują do pierwszego zespołu (domyślnie włączone). Alt+1 do Alt+6 wczytują zapisane składy."
           ],
           [
             "Reprezentacje narodowe",
@@ -302,7 +302,7 @@
           ],
           [
             "Wybierz, kiedy wracasz",
-            "po określonej liczbie meczów, na koniec sezonu lub na początku następnego okienka transferowego."
+            "po określonej liczbie meczów, na koniec sezonu lub na początku następnego okienka transferowego. Symulacja sezonu trwa też, gdy liga ogłasza kolejki etapami, i może czekać na mecze, które FM doda później."
           ],
           [
             "Wybór składu po Twojemu",
@@ -326,7 +326,7 @@
           ],
           [
             "Reprezentacje narodowe",
-            "Jeśli prowadzisz tylko reprezentację, Space czyta wiadomości i kontynuuje grę. Alt+Space przechodzi do następnego meczu; naciśnij ponownie, aby go rozegrać. Kadrę zawsze wybierasz Ty. Jednoczesne prowadzenie klubu i reprezentacji nie jest jeszcze w pełni obsługiwane."
+            "Jeśli prowadzisz tylko reprezentację, Space czyta wiadomości i kontynuuje grę. Alt+Space przechodzi do następnego meczu; naciśnij ponownie, aby go rozegrać. Kadrę zawsze wybierasz Ty. Jeśli prowadzisz też klub, Super Vacation przełącza się między nimi, a decyzje o kadrze i meczach domyślnie należą do Ciebie. Ta obsługa jest nowa i nie wszystkie sytuacje sprawdzono w grze."
           ]
         ]
       },
@@ -364,11 +364,11 @@
           ],
           [
             "Rutynowe zadania",
-            "konferencje prasowe, potwierdzanie kapitanów, kontuzje, kodeks postępowania, premie zbiorowe, numery na koszulkach, losowania, rejestracja do rozgrywek, odwołania od zawieszeń i w sprawie pozwoleń na pracę, uzgodnione transfery, witanie nowych zawodników, rozmiar boiska, oczekiwania na sezon, propozycje wymiany, posezonowe zebranie zespołu i więcej."
+            "konferencje prasowe, potwierdzanie kapitanów, kontuzje, kodeks postępowania, premie zbiorowe, numery na koszulkach, losowania, rejestracja do rozgrywek, odwołania od zawieszeń i w sprawie pozwoleń na pracę, uzgodnione transfery, witanie nowych zawodników, rozmiar boiska, oczekiwania na sezon, propozycje wymiany, posezonowe zebranie zespołu i więcej. Twój sztab może też przejąć prezentacje nowych zawodników."
           ],
           [
             "Rejestracja i zgrupowania",
-            "Zapisane składy mają pierwszeństwo przy rejestracji. Jeśli na zgrupowanie nie może pojechać cały pierwszy zespół, skład wybierze asystent."
+            "Zapisane składy mają pierwszeństwo przy rejestracji. Jeśli na zgrupowanie nie może pojechać cały pierwszy zespół, skład wybierze asystent. W razie potrzeby wyraźnie lepszy zawodnik zastępuje słabszego albo kilku zostaje pominiętych, aby FM przyjął listę. Składy 1, 2 i 3 zostają zachowane, a raport wymienia każdą zmianę."
           ],
           [
             "Jeden klawisz do skrzynki",
@@ -376,7 +376,7 @@
           ],
           [
             "Oferty transferowe",
-            "Możesz przyjmować tylko oferty, które spełniają Twoje oczekiwania finansowe. W przypadku zawodników zaoferowanych przez TransferRoom Super Vacation może przyjąć najwyższą z kilku ofert, a pojedynczą pozostawia Tobie."
+            "Możesz przyjmować tylko oferty, które spełniają Twoje oczekiwania finansowe. W przypadku zawodników zaoferowanych przez TransferRoom Super Vacation może przyjąć najwyższą z kilku ofert, a pojedynczą pozostawia Tobie. Prośby innych klubów o testy zawodnika nigdy nie są przyjmowane."
           ],
           [
             "Szczegółowe raporty",
@@ -396,7 +396,7 @@
           ],
           [
             "Raporty o problemach",
-            "Gdy coś pójdzie nie tak, utwórz jeden plik zip z symulacją, jej zapisami i logami. Nic nie jest wysyłane za Ciebie."
+            "Gdy coś pójdzie nie tak, utwórz plik zip z symulacją, logami i maksymalnie dwoma zapisami gry albo zaznacz „Dołącz wszystkie zapisy gry”. Nic nie jest wysyłane za Ciebie."
           ]
         ]
       }

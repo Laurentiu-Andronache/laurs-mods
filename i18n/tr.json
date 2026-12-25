@@ -194,7 +194,7 @@
           ],
           [
             "1, 2 ve 3 numaralı takım seçimleri",
-            "en iyi, ikinci ve üçüncü on bir; tam yedek kulübesiyle, tek tıkla kaydedilir."
+            "en iyi, ikinci ve üçüncü on bir; tam yedek kulübesiyle, tek tıkla kaydedilir. İkinci bir taktiğiniz varsa onun üç kadrosunu 4, 5 ve 6 numaralı seçimler olarak kaydedin."
           ],
           [
             "Super Vacation",
@@ -206,7 +206,7 @@
           ],
           [
             "Maç öncesi en iyi kadro",
-            "Alt+C mevcut en iyi on biri ve yedekleri taktiğinize yerleştirir. Sakat ve transfer listesindeki oyuncuları dışarıda bırakır, daha dinç birinin oynayabildiği yerlerde kondisyonu %95’in altındaki oyuncuları dinlendirir ve yabancı oyuncu sınırı gibi maç kurallarına uyar. Alt+1 ile Alt+6 arası kayıtlı seçimleri yükler."
+            "Alt+C mevcut en iyi on biri ve yedekleri taktiğinize yerleştirir. Sakat ve transfer listesindeki oyuncuları dışarıda bırakır, daha dinç birinin oynayabildiği yerlerde kondisyonu %95’in altındaki oyuncuları dinlendirir ve yabancı oyuncu sınırı gibi maç kurallarına uyar. Yerel kariyerlerde diğer takımlarınızdan ilk on bire giren oyuncular A takıma yükselir (varsayılan olarak açık). Alt+1 ile Alt+6 arası kayıtlı seçimleri yükler."
           ],
           [
             "Milli takımlar",
@@ -302,7 +302,7 @@
           ],
           [
             "Ne zaman döneceğinizi seçin",
-            "belirli sayıda maçtan sonra, sezon sonunda veya bir sonraki transfer döneminin başında."
+            "belirli sayıda maçtan sonra, sezon sonunda veya bir sonraki transfer döneminin başında. Liginiz maç programını aşama aşama açıklasa da sezon simülasyonu devam eder ve FM'in sonradan eklediği maçları bekleyebilir."
           ],
           [
             "Takım seçimi sizin istediğiniz gibi",
@@ -326,7 +326,7 @@
           ],
           [
             "Milli takımlar",
-            "Yalnızca bir milli takım çalıştırıyorsanız Space mesajlarınızı okur ve devam eder. Alt+Space sizi bir sonraki maça götürür; maçı oynamak için orada yeniden basın. Kadroyu her zaman siz seçersiniz. Bir kulübü ve bir milli takımı birlikte çalıştırmak henüz tam olarak desteklenmiyor."
+            "Yalnızca bir milli takım çalıştırıyorsanız Space mesajlarınızı okur ve devam eder. Alt+Space sizi bir sonraki maça götürür; maçı oynamak için orada yeniden basın. Kadroyu her zaman siz seçersiniz. Bir kulüp de çalıştırıyorsanız Super Vacation ikisi arasında geçiş yapar; kadro ve maç kararları başlangıçta size aittir. Bu destek yenidir ve her durum oyunda görülmemiştir."
           ]
         ]
       },
@@ -364,11 +364,11 @@
           ],
           [
             "Rutin işler",
-            "basın toplantıları, kaptan onayı, sakatlıklar, davranış kuralları, toplu primler, forma numaraları, kura çekimleri, müsabaka kaydı, ceza ve çalışma izni itirazları, anlaşılan transferler, yeni transferleri karşılama, saha boyutu, sezon beklentileri, takas teklifleri, sezon sonu takım toplantısı ve daha fazlası."
+            "basın toplantıları, kaptan onayı, sakatlıklar, davranış kuralları, toplu primler, forma numaraları, kura çekimleri, müsabaka kaydı, ceza ve çalışma izni itirazları, anlaşılan transferler, yeni transferleri karşılama, saha boyutu, sezon beklentileri, takas teklifleri, sezon sonu takım toplantısı ve daha fazlası. Yeni transferlerin tanıtımını da personelinize bırakabilirsiniz."
           ],
           [
             "Kadro kaydı ve kamp",
-            "Kadro kaydında kayıtlı dizilişlere öncelik verin. A takımın tamamı kampa gidemiyorsa kadroyu yardımcı antrenör seçer."
+            "Kadro kaydında kayıtlı dizilişlere öncelik verin. A takımın tamamı kampa gidemiyorsa kadroyu yardımcı antrenör seçer. Gerekirse belirgin biçimde daha iyi bir oyuncu daha zayıf olanın yerini alır veya FM listeyi kabul etsin diye birkaç oyuncu dışarıda bırakılır. 1, 2 ve 3 numaralı seçimler korunur ve rapor her değişikliği belirtir."
           ],
           [
             "Gelen kutusu için tek tuş",
@@ -376,7 +376,7 @@
           ],
           [
             "Transfer teklifleri",
-            "İsterseniz yalnızca istediğiniz bonservisi karşılayan teklifleri kabul edin. TransferRoom üzerinden kulüplere teklif ettiğiniz oyuncular için Super Vacation birden fazla tekliften en yükseğini kabul edebilir; tek teklif varsa kararı size bırakır."
+            "İsterseniz yalnızca istediğiniz bonservisi karşılayan teklifleri kabul edin. TransferRoom üzerinden kulüplere teklif ettiğiniz oyuncular için Super Vacation birden fazla tekliften en yükseğini kabul edebilir; tek teklif varsa kararı size bırakır. Diğer kulüplerin deneme talepleri hiçbir zaman kabul edilmez."
           ],
           [
             "Ayrıntılı raporlar",
@@ -396,7 +396,7 @@
           ],
           [
             "Sorun raporları",
-            "Bir şeyler ters gittiğinde simülasyonu, kayıtlarını ve günlükleri içeren tek bir zip dosyası oluşturun. Hiçbir şey otomatik olarak yüklenmez."
+            "Bir şeyler ters gittiğinde simülasyonu, günlükleri ve en fazla iki kaydı içeren bir zip dosyası oluşturun veya “Tüm kayıtları ekle” seçeneğini işaretleyin. Hiçbir şey otomatik olarak yüklenmez."
           ]
         ]
       }

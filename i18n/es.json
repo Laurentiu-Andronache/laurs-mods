@@ -194,7 +194,7 @@
           ],
           [
             "Selecciones de equipo 1, 2 y 3",
-            "tu mejor once, el segundo y el tercero con banquillos completos, guardados con un clic."
+            "tu mejor once, el segundo y el tercero con banquillos completos, guardados con un clic. Con una segunda táctica, guarda sus tres onces como selecciones 4, 5 y 6."
           ],
           [
             "Super Vacation",
@@ -206,7 +206,7 @@
           ],
           [
             "Mejor alineación antes del partido",
-            "Alt+C pone en tu táctica el mejor once y banquillo disponibles. Deja fuera a lesionados y transferibles, da descanso a los jugadores con menos del 95% de condición donde pueda jugar alguien más fresco y respeta las reglas del partido, como el límite de extranjeros. Alt+1 a Alt+6 cargan las selecciones guardadas."
+            "Alt+C pone en tu táctica el mejor once y banquillo disponibles. Deja fuera a lesionados y transferibles, da descanso a los jugadores con menos del 95% de condición donde pueda jugar alguien más fresco y respeta las reglas del partido, como el límite de extranjeros. En partidas locales, los titulares de tus otros equipos suben al primer equipo (activado por defecto). Alt+1 a Alt+6 cargan las selecciones guardadas."
           ],
           [
             "Selecciones nacionales",
@@ -302,7 +302,7 @@
           ],
           [
             "Elige cuándo vuelves",
-            "tras un número de partidos, al final de la temporada o al comienzo de la próxima ventana de fichajes."
+            "tras un número de partidos, al final de la temporada o al comienzo de la próxima ventana de fichajes. Una simulación de temporada también continúa cuando tu liga publica sus jornadas por fases, y puede esperar partidos que FM añada después."
           ],
           [
             "Selección de equipo a tu manera",
@@ -326,7 +326,7 @@
           ],
           [
             "Selecciones nacionales",
-            "Si solo diriges una selección nacional, Space lee tus mensajes y continúa. Alt+Space te lleva al siguiente partido; púlsalo de nuevo allí para jugarlo. La convocatoria siempre la haces tú. Dirigir a la vez un club y una selección aún no es totalmente compatible."
+            "Si solo diriges una selección nacional, Space lee tus mensajes y continúa. Alt+Space te lleva al siguiente partido; púlsalo de nuevo allí para jugarlo. La convocatoria siempre la haces tú. Si además diriges un club, Super Vacation cambia entre ambos, y las convocatorias y los partidos quedan en principio en tus manos. Esta compatibilidad es nueva y no todas las situaciones se han visto en el juego."
           ]
         ]
       },
@@ -364,11 +364,11 @@
           ],
           [
             "Tareas rutinarias",
-            "ruedas de prensa, confirmación de capitanes, lesiones, código de conducta, primas colectivas, dorsales, sorteos, inscripción en competiciones, recursos por sanciones y permisos de trabajo, traspasos acordados, bienvenida a nuevos fichajes, tamaño del campo, expectativas de la temporada, propuestas de intercambio, reunión de equipo de fin de temporada y más."
+            "ruedas de prensa, confirmación de capitanes, lesiones, código de conducta, primas colectivas, dorsales, sorteos, inscripción en competiciones, recursos por sanciones y permisos de trabajo, traspasos acordados, bienvenida a nuevos fichajes, tamaño del campo, expectativas de la temporada, propuestas de intercambio, reunión de equipo de fin de temporada y más. Tu cuerpo técnico también puede encargarse de las presentaciones de fichajes."
           ],
           [
             "Inscripción y concentración",
-            "Da prioridad a las alineaciones guardadas al inscribir jugadores. Si no cabe todo el primer equipo en la concentración, el segundo entrenador elige la lista."
+            "Da prioridad a las alineaciones guardadas al inscribir jugadores. Si no cabe todo el primer equipo en la concentración, el segundo entrenador elige la lista. Si hace falta, un jugador claramente mejor sustituye a uno más flojo, o se deja fuera a unos pocos para que FM acepte la lista. Se respetan las selecciones 1, 2 y 3, y el informe indica cada cambio."
           ],
           [
             "Una tecla para el buzón",
@@ -376,7 +376,7 @@
           ],
           [
             "Ofertas de traspaso",
-            "Si quieres, acepta solo las ofertas que alcancen tu precio solicitado. Para los jugadores que hayas ofrecido mediante TransferRoom, Super Vacation puede aceptar la más alta de varias ofertas; si solo hay una, decides tú."
+            "Si quieres, acepta solo las ofertas que alcancen tu precio solicitado. Para los jugadores que hayas ofrecido mediante TransferRoom, Super Vacation puede aceptar la más alta de varias ofertas; si solo hay una, decides tú. Nunca acepta las peticiones de otros clubes para tener a un jugador a prueba."
           ],
           [
             "Informes detallados",
@@ -396,7 +396,7 @@
           ],
           [
             "Informes de problemas",
-            "Crea un zip con la simulación, sus partidas guardadas y los registros cuando algo falle. No se sube nada por ti."
+            "Cuando algo falle, crea un zip con la simulación, los registros y hasta dos partidas guardadas, o marca «Incluir todas las partidas guardadas». No se sube nada por ti."
           ]
         ]
       }

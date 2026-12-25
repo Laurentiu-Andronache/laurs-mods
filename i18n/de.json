@@ -194,7 +194,7 @@
           ],
           [
             "Teamauswahlen 1, 2 und 3",
-            "Ihre beste, zweite und dritte Elf mit vollen Ersatzbänken, mit einem Klick gespeichert."
+            "Ihre beste, zweite und dritte Elf mit vollen Ersatzbänken, mit einem Klick gespeichert. Für eine zweite Taktik speichern Sie deren drei Aufstellungen als Teamauswahlen 4, 5 und 6."
           ],
           [
             "Super Vacation",
@@ -206,7 +206,7 @@
           ],
           [
             "Beste Aufstellung vor dem Spiel",
-            "Alt+C setzt die beste verfügbare Elf und Bank in Ihre Taktik. Verletzte und gelistete Spieler bleiben außen vor, Spieler mit weniger als 95 % Frische werden geschont, wo ein frischerer spielen kann, und Spielregeln wie eine Begrenzung ausländischer Spieler werden beachtet. Alt+1 bis Alt+6 laden gespeicherte Aufstellungen."
+            "Alt+C setzt die beste verfügbare Elf und Bank in Ihre Taktik. Verletzte und gelistete Spieler bleiben außen vor, Spieler mit weniger als 95 % Frische werden geschont, wo ein frischerer spielen kann, und Spielregeln wie eine Begrenzung ausländischer Spieler werden beachtet. Spieler der Startelf aus Ihren anderen Mannschaften rücken in lokalen Karrieren in die erste Mannschaft auf (standardmäßig aktiv). Alt+1 bis Alt+6 laden gespeicherte Aufstellungen."
           ],
           [
             "Nationalteams",
@@ -302,7 +302,7 @@
           ],
           [
             "Rückkehr nach Wahl",
-            "nach einer bestimmten Anzahl Spiele, am Saisonende oder zu Beginn des nächsten Transferfensters."
+            "nach einer bestimmten Anzahl Spiele, am Saisonende oder zu Beginn des nächsten Transferfensters. Ein Saisonlauf geht auch weiter, wenn Ihre Liga ihre Spieltage erst nach und nach ansetzt, und kann auf Spiele warten, die FM später hinzufügt."
           ],
           [
             "Teamauswahl nach Ihrem Geschmack",
@@ -326,7 +326,7 @@
           ],
           [
             "Nationalmannschaften",
-            "Wenn Sie nur eine Nationalmannschaft trainieren, liest Space Ihre Nachrichten und fährt fort. Alt+Space führt zum nächsten Spiel; drücken Sie es dort erneut, um das Spiel auszutragen. Den Kader wählen immer Sie. Ein Verein und eine Nationalmannschaft zugleich werden noch nicht vollständig unterstützt."
+            "Wenn Sie nur eine Nationalmannschaft trainieren, liest Space Ihre Nachrichten und fährt fort. Alt+Space führt zum nächsten Spiel; drücken Sie es dort erneut, um das Spiel auszutragen. Den Kader wählen immer Sie. Wenn Sie auch einen Verein trainieren, wechselt Super Vacation zwischen beiden, und Entscheidungen über Kader und Spiele liegen zunächst bei Ihnen. Diese Unterstützung ist neu und noch nicht in jeder Situation im Spiel erprobt."
           ]
         ]
       },
@@ -364,11 +364,11 @@
           ],
           [
             "Routineaufgaben",
-            "Pressekonferenzen, Kapitänsbestätigung, Verletzungen, Strafenkatalog, Kollektivprämien, Rückennummern, Auslosungen, Wettbewerbsmeldung, Einsprüche gegen Sperren und Arbeitserlaubnisse, vereinbarte Transfers, Begrüßung neuer Spieler, Platzgröße, Saisonziele, Trade-Angebote, Saisonabschlusssitzung und mehr."
+            "Pressekonferenzen, Kapitänsbestätigung, Verletzungen, Strafenkatalog, Kollektivprämien, Rückennummern, Auslosungen, Wettbewerbsmeldung, Einsprüche gegen Sperren und Arbeitserlaubnisse, vereinbarte Transfers, Begrüßung neuer Spieler, Platzgröße, Saisonziele, Trade-Angebote, Saisonabschlusssitzung und mehr. Auf Wunsch übernehmen Ihre Mitarbeiter auch die Vorstellung neuer Spieler."
           ],
           [
             "Meldung und Trainingslager",
-            "Gespeicherte Aufstellungen haben bei der Meldung Vorrang. Passt der Profikader nicht komplett ins Trainingslager, hilft der Co-Trainer bei der Auswahl."
+            "Gespeicherte Aufstellungen haben bei der Meldung Vorrang. Passt der Profikader nicht komplett ins Trainingslager, hilft der Co-Trainer bei der Auswahl. Bei Bedarf ersetzt ein deutlich besserer Spieler einen schwächeren, oder einige wenige Spieler werden weggelassen, damit FM die Meldung annimmt. Die Teamauswahlen 1, 2 und 3 bleiben erhalten, und der Bericht nennt jede Änderung."
           ],
           [
             "Eine Taste für den Posteingang",
@@ -376,7 +376,7 @@
           ],
           [
             "Transferangebote",
-            "Auf Wunsch nur Angebote annehmen, die Ihre Ablöseforderung erfüllen. Bei Spielern, die Sie über TransferRoom angeboten haben, kann Super Vacation das höchste von mehreren Geboten annehmen; ein einzelnes Gebot überlässt es Ihnen."
+            "Auf Wunsch nur Angebote annehmen, die Ihre Ablöseforderung erfüllen. Bei Spielern, die Sie über TransferRoom angeboten haben, kann Super Vacation das höchste von mehreren Geboten annehmen; ein einzelnes Gebot überlässt es Ihnen. Anfragen anderer Vereine für ein Probetraining werden nie angenommen."
           ],
           [
             "Detaillierte Berichte",
@@ -396,7 +396,7 @@
           ],
           [
             "Problemberichte",
-            "Erstellen Sie eine ZIP-Datei mit dem Lauf, seinen Spielständen und den Protokollen, wenn etwas schiefgeht. Es wird nichts für Sie hochgeladen."
+            "Wenn etwas schiefgeht, erstellen Sie eine ZIP-Datei mit dem Lauf, den Protokollen und höchstens zwei Spielständen oder aktivieren Sie „Alle Spielstände einschließen“. Es wird nichts für Sie hochgeladen."
           ]
         ]
       }
