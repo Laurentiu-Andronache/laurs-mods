@@ -121,7 +121,7 @@
     ],
     "multiplayer_note": "Funkcje online zależą od pluginu i ustawień gospodarza. W Super Vacation online dostępne są tylko skróty skrzynki odbiorczej Spacja i Ctrl+Spacja. Trening adaptacyjny Save My Time nie działa w karierach online.",
     "updates_h": "Jak działają aktualizacje",
-    "updates_p": "Cztery pluginy wpływające na rozgrywkę sprawdzają aktualizacje online co najmniej raz na pięć dni. Starsze wersje przestają przyjmować nowe operacje pięć dni po wydaniu nowszej wersji. Pobierz aktualizację z Patreona lub portalu klienta Polar.",
+    "updates_p": "Cztery pluginy wpływające na rozgrywkę sprawdzają aktualizacje online co najmniej raz na pięć dni. Po wydaniu nowszej wersji starsze wersje przestają przyjmować nowe operacje po pięciu dniach, a w przypadku Better AI po 14 dniach. Pobierz aktualizację z Patreona lub portalu klienta Polar.",
     "updates_privacy": "Sprawdzanie aktualizacji pobiera przez HTTPS wyłącznie niewielką, anonimową, publiczną listę wersji. Mody nie zbierają danych osobowych. Zobacz <a href=\"privacy.html\">politykę prywatności</a>.",
     "support_h": "Wsparcie",
     "support_p": "Pytania, problemy lub prośby o zwrot:",
@@ -194,7 +194,7 @@
           ],
           [
             "Składy 1, 2 i 3",
-            "Twoja najlepsza, druga i trzecia jedenastka z pełnymi ławkami, zapisane jednym kliknięciem. Przy drugiej taktyce zapisz jej trzy jedenastki jako składy 4, 5 i 6."
+            "Twoja najlepsza, druga i trzecia jedenastka z pełnymi ławkami, zapisane jednym kliknięciem. Przy drugiej taktyce zapisz jej trzy jedenastki jako składy 4, 5 i 6. Zapisane składy przestrzegają limitów zawodników zagranicznych i przy minimalnej różnicy wybierają zarejestrowanych zawodników."
           ],
           [
             "Super Vacation",
@@ -225,7 +225,7 @@
           ],
           [
             "Plany treningowe",
-            "stosowane do każdego edytowalnego tygodnia, dla jednej kadry lub wszystkich, z odpowiednią wartością domyślną dla pierwszego zespołu, młodzieży, drużyny B, rezerw i kadr niepełnoetatowych."
+            "stosowane do każdego edytowalnego tygodnia, dla jednej kadry lub dla zaznaczonych, z odpowiednią wartością domyślną dla pierwszego zespołu, młodzieży, drużyny B, rezerw i kadr niepełnoetatowych."
           ],
           [
             "Dołączone plany społeczności",
@@ -326,7 +326,7 @@
           ],
           [
             "Reprezentacje narodowe",
-            "Jeśli prowadzisz tylko reprezentację, Space czyta wiadomości i kontynuuje grę. Alt+Space przechodzi do następnego meczu; naciśnij ponownie, aby go rozegrać. Kadrę zawsze wybierasz Ty. Jeśli prowadzisz też klub, Super Vacation przełącza się między nimi, a decyzje o kadrze i meczach domyślnie należą do Ciebie. Ta obsługa jest nowa i nie wszystkie sytuacje sprawdzono w grze."
+            "Jeśli prowadzisz tylko reprezentację, Space czyta wiadomości i kontynuuje grę. Alt+Space przechodzi do następnego meczu; naciśnij ponownie, aby go rozegrać. Kadrę możesz wybrać samodzielnie albo powierzyć sztabowi. Jeśli prowadzisz też klub, Super Vacation przełącza się między nimi, a decyzje o kadrze i meczach domyślnie należą do Ciebie. Ta obsługa jest nowa i nie wszystkie sytuacje sprawdzono w grze."
           ]
         ]
       },
@@ -339,7 +339,7 @@
           ],
           [
             "Przedłużenia",
-            "przedłuża kontrakty kluczowych zawodników, zanim odejdą za darmo, niezadowolonych zawodników chcących nowej umowy oraz zawodników, którym obiecano nowy kontrakt (z Save My Time). Najpierw próbuje pominąć obietnicę gry na preferowanej pozycji i w preferowanej roli, ale przyjmuje ją, jeśli zawodnik nalega lub nie chce bez niej podpisać umowy."
+            "przedłuża kontrakty kluczowych zawodników, zanim odejdą za darmo, niezadowolonych zawodników chcących nowej umowy oraz zawodników, którym obiecano nowy kontrakt (z Save My Time). Najpierw próbuje pominąć obietnicę gry na preferowanej pozycji i w preferowanej roli, ale przyjmuje ją, jeśli zawodnik nalega lub nie chce bez niej podpisać umowy. Może też spróbować przedłużyć umowę, gdy agent zawodnika prosi o nowy kontrakt."
           ],
           [
             "Nabór juniorów",
@@ -368,7 +368,7 @@
           ],
           [
             "Rejestracja i zgrupowania",
-            "Zapisane składy mają pierwszeństwo przy rejestracji. Jeśli na zgrupowanie nie może pojechać cały pierwszy zespół, skład wybierze asystent. W razie potrzeby wyraźnie lepszy zawodnik zastępuje słabszego albo kilku zostaje pominiętych, aby FM przyjął listę. Składy 1, 2 i 3 zostają zachowane, a raport wymienia każdą zmianę."
+            "Zawodnicy z zapisanych składów używanych podczas urlopu zostają na liście zgłoszonych, jeśli pozwalają na to przepisy FM. W razie potrzeby wyraźnie lepszy zawodnik zastępuje słabszego albo zawodnicy zostają pominięci, aby FM przyjął listę, a raport wymienia zmiany. Jeśli na zgrupowanie nie może pojechać cały pierwszy zespół, skład wybierze asystent."
           ],
           [
             "Jeden klawisz do skrzynki",
@@ -376,7 +376,7 @@
           ],
           [
             "Oferty transferowe",
-            "Możesz przyjmować tylko oferty, które spełniają Twoje oczekiwania finansowe. W przypadku zawodników zaoferowanych przez TransferRoom Super Vacation może przyjąć najwyższą z kilku ofert, a pojedynczą pozostawia Tobie. Prośby innych klubów o testy zawodnika nigdy nie są przyjmowane."
+            "Możesz przyjmować tylko oferty, które spełniają Twoje oczekiwania finansowe. W przypadku zawodników zaoferowanych przez TransferRoom Super Vacation może przyjąć najwyższą z kilku ofert, a pojedynczą pozostawia Tobie. Prośby innych klubów o testy zawodnika nigdy nie są przyjmowane. Gdy właściciel klubu przyjmie ofertę ponad Twoją głową, a FM pozwala zaprotestować przeciw transferowi, Super Vacation zatrzymuje się i zostawia decyzję Tobie, chyba że wybrano ignorowanie rzadkich wydarzeń."
           ],
           [
             "Szczegółowe raporty",
@@ -432,7 +432,7 @@
   },
   "terms": {
     "title": "Regulamin usługi",
-    "updated": "Ostatnia aktualizacja: 25 grudnia 2026",
+    "updated": "Ostatnia aktualizacja: 26 grudnia 2026",
     "body": [
       [
         "",
@@ -460,7 +460,7 @@
       ],
       [
         "6. Aktualizacje i kontrole online",
-        "<p>Mody są regularnie aktualizowane. Na razie starsza wersja działa jeszcze przez 5 dni po opublikowaniu nowszej, a każdy mod musi połączyć się z internetem co najmniej raz na 5 dni, aby sprawdzić aktualizacje. Gdy aktualizacja jest wymagana, etykieta moda zmienia kolor na czerwony i musisz pobrać nową wersję. Zasady te mogą się zmieniać w miarę rozwoju projektu.</p>"
+        "<p>Mody są regularnie aktualizowane. Na razie starsza wersja działa jeszcze przez 5 dni po opublikowaniu nowszej (w przypadku Better AI przez 14 dni), a każdy mod musi połączyć się z internetem co najmniej raz na 5 dni, aby sprawdzić aktualizacje. Gdy aktualizacja jest wymagana, etykieta moda zmienia kolor na czerwony i musisz pobrać nową wersję. Zasady te mogą się zmieniać w miarę rozwoju projektu.</p>"
       ],
       [
         "7. Wymagania",

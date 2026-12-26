@@ -121,7 +121,7 @@
     ],
     "multiplayer_note": "Funcțiile online depind de plugin și de setările gazdei. În Super Vacation, online sunt disponibile doar scurtăturile Space și Ctrl+Space pentru inbox. Antrenamentul adaptiv din Save My Time nu funcționează în carierele online.",
     "updates_h": "Cum funcționează actualizările",
-    "updates_p": "Cele patru pluginuri de joc verifică online actualizările cel puțin o dată la cinci zile. Versiunile vechi nu mai acceptă operațiuni noi la cinci zile după publicarea unei versiuni mai recente. Descarcă actualizările de pe Patreon sau din portalul de client Polar.",
+    "updates_p": "Cele patru pluginuri de joc verifică online actualizările cel puțin o dată la cinci zile. După publicarea unei versiuni mai recente, versiunile vechi nu mai acceptă operațiuni noi după cinci zile, respectiv după 14 zile pentru Better AI. Descarcă actualizările de pe Patreon sau din portalul de client Polar.",
     "updates_privacy": "Verificarea actualizărilor descarcă doar o mică listă publică și anonimă de versiuni, prin HTTPS. Modurile nu colectează date personale. Vezi <a href=\"privacy.html\">politica de confidențialitate</a>.",
     "support_h": "Asistență",
     "support_p": "Întrebări, probleme sau cereri de rambursare:",
@@ -194,7 +194,7 @@
           ],
           [
             "Selecții de echipă 1, 2 și 3",
-            "primul, al doilea și al treilea unsprezece, cu banca completă, salvate dintr-un clic. Cu o a doua tactică, salvează cele trei echipe ale ei ca selecțiile 4, 5 și 6."
+            "primul, al doilea și al treilea unsprezece, cu banca completă, salvate dintr-un clic. Cu o a doua tactică, salvează cele trei echipe ale ei ca selecțiile 4, 5 și 6. Selecțiile salvate respectă limitele pentru jucătorii străini și îi preferă pe cei înscriși când diferența este foarte mică."
           ],
           [
             "Super Vacation",
@@ -225,7 +225,7 @@
           ],
           [
             "Programe de antrenament",
-            "aplicate fiecărei săptămâni editabile, pentru un lot sau pentru toate, cu o setare implicită potrivită pentru prima echipă, tineret, echipa B, rezerve și loturi part-time."
+            "aplicate fiecărei săptămâni editabile, pentru un lot sau pentru loturile bifate, cu o setare implicită potrivită pentru prima echipă, tineret, echipa B, rezerve și loturi part-time."
           ],
           [
             "Programe incluse din comunitate",
@@ -326,7 +326,7 @@
           ],
           [
             "Echipe naționale",
-            "Dacă antrenezi doar o echipă națională, Space îți citește mesajele și continuă. Alt+Space te duce la următorul meci; apasă din nou acolo ca să îl joci. Lotul îl alegi mereu tu. Dacă antrenezi și un club, Super Vacation comută între ele, iar deciziile despre lot și meciuri sunt la început ale tale. Acest suport este nou și nu toate situațiile au fost văzute în joc."
+            "Dacă antrenezi doar o echipă națională, Space îți citește mesajele și continuă. Alt+Space te duce la următorul meci; apasă din nou acolo ca să îl joci. Lotul îl poți alege tu sau îl poți lăsa staff-ului. Dacă antrenezi și un club, Super Vacation comută între ele, iar deciziile despre lot și meciuri sunt la început ale tale. Acest suport este nou și nu toate situațiile au fost văzute în joc."
           ]
         ]
       },
@@ -339,7 +339,7 @@
           ],
           [
             "Prelungiri",
-            "prelungește contractele jucătorilor-cheie înainte să poată pleca gratis, ale jucătorilor nemulțumiți care vor o înțelegere nouă și ale celor cărora li s-a promis un contract nou (cu Save My Time). Încearcă mai întâi să evite promisiunea că jucătorul va fi folosit pe poziția și în rolul preferate, dar o acceptă dacă el insistă sau nu semnează fără ea."
+            "prelungește contractele jucătorilor-cheie înainte să poată pleca gratis, ale jucătorilor nemulțumiți care vor o înțelegere nouă și ale celor cărora li s-a promis un contract nou (cu Save My Time). Încearcă mai întâi să evite promisiunea că jucătorul va fi folosit pe poziția și în rolul preferate, dar o acceptă dacă el insistă sau nu semnează fără ea. Poate încerca o prelungire și când agentul unui jucător cere o înțelegere nouă."
           ],
           [
             "Generații de juniori",
@@ -368,7 +368,7 @@
           ],
           [
             "Înscrieri și cantonamente",
-            "Selecțiile salvate au prioritate la înscriere. Dacă nu poți lua tot lotul primei echipe în cantonament, secundul face selecția. Dacă e nevoie, un jucător clar mai bun îl înlocuiește pe unul mai slab sau câțiva sunt lăsați în afară, ca FM să accepte lista. Selecțiile 1, 2 și 3 se păstrează, iar raportul indică fiecare schimbare."
+            "Păstrează pe listă jucătorii din selecțiile salvate folosite în vacanța ta, când regulile FM permit. Dacă e nevoie, un jucător clar mai bun îl înlocuiește pe unul mai slab sau unii jucători sunt lăsați în afară, ca FM să accepte lista, iar raportul indică schimbările. Dacă nu poți lua tot lotul primei echipe în cantonament, secundul face selecția."
           ],
           [
             "O tastă pentru inbox",
@@ -376,7 +376,7 @@
           ],
           [
             "Oferte de transfer",
-            "Dacă vrei, acceptă doar ofertele care ating prețul cerut de tine. Pentru jucătorii propuși de tine prin TransferRoom, Super Vacation poate accepta cea mai mare dintre mai multe oferte; dacă e una singură, decizi tu. Cererile altor cluburi de a lua un jucător în probe nu sunt acceptate niciodată."
+            "Dacă vrei, acceptă doar ofertele care ating prețul cerut de tine. Pentru jucătorii propuși de tine prin TransferRoom, Super Vacation poate accepta cea mai mare dintre mai multe oferte; dacă e una singură, decizi tu. Cererile altor cluburi de a lua un jucător în probe nu sunt acceptate niciodată. Când proprietarul clubului acceptă o ofertă peste capul tău și FM îți permite să protestezi împotriva transferului, Super Vacation se oprește și te lasă să decizi, în afară de cazul în care ai ales să ignori evenimentele rare."
           ],
           [
             "Rapoarte detaliate",
@@ -432,7 +432,7 @@
   },
   "terms": {
     "title": "Termeni și condiții",
-    "updated": "Ultima actualizare: 25 decembrie 2026",
+    "updated": "Ultima actualizare: 26 decembrie 2026",
     "body": [
       [
         "",
@@ -460,7 +460,7 @@
       ],
       [
         "6. Actualizări și verificări online",
-        "<p>Modurile sunt actualizate periodic. Deocamdată, o versiune mai veche continuă să funcționeze 5 zile după publicarea uneia mai noi, iar fiecare mod trebuie să se conecteze la internet cel puțin o dată la 5 zile pentru a verifica dacă există actualizări. Când o actualizare este scadentă, eticheta modului devine roșie și trebuie să descarci noua versiune. Aceste reguli se pot schimba pe parcursul dezvoltării proiectului.</p>"
+        "<p>Modurile sunt actualizate periodic. Deocamdată, o versiune mai veche continuă să funcționeze 5 zile după publicarea uneia mai noi (14 zile pentru Better AI), iar fiecare mod trebuie să se conecteze la internet cel puțin o dată la 5 zile pentru a verifica dacă există actualizări. Când o actualizare este scadentă, eticheta modului devine roșie și trebuie să descarci noua versiune. Aceste reguli se pot schimba pe parcursul dezvoltării proiectului.</p>"
       ],
       [
         "7. Cerințe",

@@ -121,7 +121,7 @@
     ],
     "multiplayer_note": "Online features depend on the plugin and host settings. In Super Vacation, only the Space and Ctrl+Space inbox shortcuts are available online. Save My Time’s adaptive training doesn’t run in online careers.",
     "updates_h": "How updates work",
-    "updates_p": "The four gameplay plugins check online at least once every five days. Older versions stop accepting new operations five days after a newer version is published. Download updates from Patreon or your Polar customer portal.",
+    "updates_p": "The four gameplay plugins check online at least once every five days. After a newer version is published, older versions stop accepting new operations after five days, or 14 days for Better AI. Download updates from Patreon or your Polar customer portal.",
     "updates_privacy": "The update check only downloads a small, anonymous public version list over HTTPS. The mods do not collect personal data. See the <a href=\"privacy.html\">privacy policy</a>.",
     "support_h": "Support",
     "support_p": "Questions, problems or refund requests:",
@@ -194,7 +194,7 @@
           ],
           [
             "Team selections 1, 2 and 3",
-            "your best, second and third elevens with full benches, saved in one click. With a second tactic, save its three as selections 4, 5 and 6."
+            "your best, second and third elevens with full benches, saved in one click. With a second tactic, save its three as selections 4, 5 and 6. Saved selections keep to limits on foreign players and favour registered players when the difference is tiny."
           ],
           [
             "Super Vacation",
@@ -225,7 +225,7 @@
           ],
           [
             "Training schedules",
-            "applied to every editable week, for one squad or all of them, with a suitable default for first teams, youth, B, reserve and part-time squads."
+            "applied to every editable week, for one squad or the squads you tick, with a suitable default for first teams, youth, B, reserve and part-time squads."
           ],
           [
             "Bundled community schedules",
@@ -326,7 +326,7 @@
           ],
           [
             "National teams",
-            "If you manage only a national team, Space reads your messages and continues. Alt+Space takes you to the next match; press it again there to play it. You always pick the squad. If you manage a club too, Super Vacation switches between them, and squad and match decisions start as yours. This support is new, and not every situation has been seen in game."
+            "If you manage only a national team, Space reads your messages and continues. Alt+Space takes you to the next match; press it again there to play it. You can pick the squad yourself or let your staff pick it. If you manage a club too, Super Vacation switches between them, and squad and match decisions start as yours. This support is new, and not every situation has been seen in game."
           ]
         ]
       },
@@ -339,7 +339,7 @@
           ],
           [
             "Renewals",
-            "renews key players before they can leave on a free, unhappy players who want a new deal, and players promised a new contract (with Save My Time). In each renewal, it first tries to leave out the promise to play the player in his preferred position and role, but accepts it if he insists or won’t sign without it."
+            "renews key players before they can leave on a free, unhappy players who want a new deal, and players promised a new contract (with Save My Time). In each renewal, it first tries to leave out the promise to play the player in his preferred position and role, but accepts it if he insists or won’t sign without it. It can also try a renewal when a player's agent asks for a new deal."
           ],
           [
             "Youth intakes",
@@ -368,7 +368,7 @@
           ],
           [
             "Registration and training camps",
-            "Prioritize saved selections for registration. Try to take the full senior squad to camp, with the assistant as backup. If needed, a clearly better player replaces a weaker one, or a few players are left out so FM accepts the list. Selections 1, 2 and 3 are kept, and the report names every change."
+            "Keep the players of the saved selections your vacation uses on the squad list when FM's rules allow it. If needed, a clearly better player replaces a weaker one, or players are left out so FM accepts the list, and the report names the changes. Try to take the full senior squad to camp, with the assistant as backup."
           ],
           [
             "One key for the inbox",
@@ -376,7 +376,7 @@
           ],
           [
             "Transfer offers",
-            "Optionally accept only offers that meet your asking price. For players you offered out through TransferRoom, Super Vacation can take the highest of several bids and leaves a single bid to you. Trial requests from other clubs are never accepted."
+            "Optionally accept only offers that meet your asking price. For players you offered out through TransferRoom, Super Vacation can take the highest of several bids and leaves a single bid to you. Trial requests from other clubs are never accepted. When your club's owner accepts a bid over your head and FM offers Protest Transfer, Super Vacation stops for you, unless you chose to ignore rare events."
           ],
           [
             "Detailed reports",
@@ -432,7 +432,7 @@
   },
   "terms": {
     "title": "Terms of service",
-    "updated": "Last updated: 25 December 2026",
+    "updated": "Last updated: 26 December 2026",
     "body": [
       [
         "",
@@ -460,7 +460,7 @@
       ],
       [
         "6. Updates and online checks",
-        "<p>The mods are updated regularly. For now, an older version keeps working for 5 days after a newer one is published, and each mod needs to go online at least once every 5 days to check for updates. When an update is due, the mod's label turns red and you need to download the new version. These rules may change as the project develops.</p>"
+        "<p>The mods are updated regularly. For now, an older version keeps working for 5 days after a newer one is published (14 days for Better AI), and each mod needs to go online at least once every 5 days to check for updates. When an update is due, the mod's label turns red and you need to download the new version. These rules may change as the project develops.</p>"
       ],
       [
         "7. Requirements",

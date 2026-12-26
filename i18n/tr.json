@@ -121,7 +121,7 @@
     ],
     "multiplayer_note": "Çevrimiçi özellikler eklentiye ve sunucu sahibinin ayarlarına bağlıdır. Super Vacation’da çevrimiçi olarak yalnızca gelen kutusu kısayolları Boşluk ve Ctrl+Boşluk kullanılabilir. Save My Time’ın uyarlanabilir antrenmanı çevrim içi kariyerlerde çalışmaz.",
     "updates_h": "Güncellemeler nasıl işler",
-    "updates_p": "Dört oynanış eklentisi en az beş günde bir çevrimiçi güncelleme kontrolü yapar. Yeni sürüm yayımlandıktan beş gün sonra eski sürümler yeni işlem kabul etmez. Güncellemeleri Patreon veya Polar müşteri portalınızdan indirin.",
+    "updates_p": "Dört oynanış eklentisi en az beş günde bir çevrimiçi güncelleme kontrolü yapar. Yeni sürüm yayımlandıktan sonra eski sürümler beş gün sonra, Better AI'da ise 14 gün sonra yeni işlem kabul etmez. Güncellemeleri Patreon veya Polar müşteri portalınızdan indirin.",
     "updates_privacy": "Güncelleme kontrolü yalnızca küçük, anonim ve herkese açık bir sürüm listesini HTTPS üzerinden indirir. Modlar kişisel veri toplamaz. Bkz. <a href=\"privacy.html\">gizlilik politikası</a>.",
     "support_h": "Destek",
     "support_p": "Sorular, sorunlar veya iade talepleri için:",
@@ -194,7 +194,7 @@
           ],
           [
             "1, 2 ve 3 numaralı takım seçimleri",
-            "en iyi, ikinci ve üçüncü on bir; tam yedek kulübesiyle, tek tıkla kaydedilir. İkinci bir taktiğiniz varsa onun üç kadrosunu 4, 5 ve 6 numaralı seçimler olarak kaydedin."
+            "en iyi, ikinci ve üçüncü on bir; tam yedek kulübesiyle, tek tıkla kaydedilir. İkinci bir taktiğiniz varsa onun üç kadrosunu 4, 5 ve 6 numaralı seçimler olarak kaydedin. Kayıtlı seçimler yabancı oyuncu sınırlarına uyar ve fark çok küçükse kayıtlı oyuncuları tercih eder."
           ],
           [
             "Super Vacation",
@@ -225,7 +225,7 @@
           ],
           [
             "Antrenman programları",
-            "düzenlenebilir her haftaya, tek bir kadroya veya hepsine uygulanır; A takım, altyapı, B takım, rezerv ve yarı zamanlı kadrolar için uygun varsayılanlarla."
+            "düzenlenebilir her haftaya, tek bir kadroya veya işaretlediğiniz kadrolara uygulanır; A takım, altyapı, B takım, rezerv ve yarı zamanlı kadrolar için uygun varsayılanlarla."
           ],
           [
             "Hazır topluluk programları",
@@ -326,7 +326,7 @@
           ],
           [
             "Milli takımlar",
-            "Yalnızca bir milli takım çalıştırıyorsanız Space mesajlarınızı okur ve devam eder. Alt+Space sizi bir sonraki maça götürür; maçı oynamak için orada yeniden basın. Kadroyu her zaman siz seçersiniz. Bir kulüp de çalıştırıyorsanız Super Vacation ikisi arasında geçiş yapar; kadro ve maç kararları başlangıçta size aittir. Bu destek yenidir ve her durum oyunda görülmemiştir."
+            "Yalnızca bir milli takım çalıştırıyorsanız Space mesajlarınızı okur ve devam eder. Alt+Space sizi bir sonraki maça götürür; maçı oynamak için orada yeniden basın. Kadroyu kendiniz seçebilir veya teknik ekibe bırakabilirsiniz. Bir kulüp de çalıştırıyorsanız Super Vacation ikisi arasında geçiş yapar; kadro ve maç kararları başlangıçta size aittir. Bu destek yenidir ve her durum oyunda görülmemiştir."
           ]
         ]
       },
@@ -339,7 +339,7 @@
           ],
           [
             "Yenilemeler",
-            "kilit oyuncuları bedelsiz ayrılmadan önce, yeni sözleşme isteyen mutsuz oyuncuları ve yeni sözleşme sözü verilen oyuncuları yeniler (Save My Time ile). Önce oyuncuyu tercih ettiği mevkide ve rolde oynatma sözünü dışarıda bırakmayı dener; oyuncu ısrar ederse veya bu söz olmadan imzalamazsa kabul eder."
+            "kilit oyuncuları bedelsiz ayrılmadan önce, yeni sözleşme isteyen mutsuz oyuncuları ve yeni sözleşme sözü verilen oyuncuları yeniler (Save My Time ile). Önce oyuncuyu tercih ettiği mevkide ve rolde oynatma sözünü dışarıda bırakmayı dener; oyuncu ısrar ederse veya bu söz olmadan imzalamazsa kabul eder. Bir oyuncunun menajeri yeni sözleşme istediğinde de yenilemeyi deneyebilir."
           ],
           [
             "Altyapıya oyuncu alımı",
@@ -368,7 +368,7 @@
           ],
           [
             "Kadro kaydı ve kamp",
-            "Kadro kaydında kayıtlı dizilişlere öncelik verin. A takımın tamamı kampa gidemiyorsa kadroyu yardımcı antrenör seçer. Gerekirse belirgin biçimde daha iyi bir oyuncu daha zayıf olanın yerini alır veya FM listeyi kabul etsin diye birkaç oyuncu dışarıda bırakılır. 1, 2 ve 3 numaralı seçimler korunur ve rapor her değişikliği belirtir."
+            "FM kuralları izin verdiğinde tatilinizin kullandığı kayıtlı takım seçimlerindeki oyuncuları listede tutar. Gerekirse belirgin biçimde daha iyi bir oyuncu daha zayıf olanın yerini alır veya FM listeyi kabul etsin diye oyuncular dışarıda bırakılır ve rapor değişiklikleri belirtir. A takımın tamamı kampa gidemiyorsa kadroyu yardımcı antrenör seçer."
           ],
           [
             "Gelen kutusu için tek tuş",
@@ -376,7 +376,7 @@
           ],
           [
             "Transfer teklifleri",
-            "İsterseniz yalnızca istediğiniz bonservisi karşılayan teklifleri kabul edin. TransferRoom üzerinden kulüplere teklif ettiğiniz oyuncular için Super Vacation birden fazla tekliften en yükseğini kabul edebilir; tek teklif varsa kararı size bırakır. Diğer kulüplerin deneme talepleri hiçbir zaman kabul edilmez."
+            "İsterseniz yalnızca istediğiniz bonservisi karşılayan teklifleri kabul edin. TransferRoom üzerinden kulüplere teklif ettiğiniz oyuncular için Super Vacation birden fazla tekliften en yükseğini kabul edebilir; tek teklif varsa kararı size bırakır. Diğer kulüplerin deneme talepleri hiçbir zaman kabul edilmez. Kulübünüzün sahibi bir teklifi size rağmen kabul eder ve FM transfere itiraz etmenize izin verirse, nadir olayları yok saymayı seçmediyseniz Super Vacation durur ve kararı size bırakır."
           ],
           [
             "Ayrıntılı raporlar",
@@ -432,7 +432,7 @@
   },
   "terms": {
     "title": "Hizmet şartları",
-    "updated": "Son güncelleme: 25 Aralık 2026",
+    "updated": "Son güncelleme: 26 Aralık 2026",
     "body": [
       [
         "",
@@ -460,7 +460,7 @@
       ],
       [
         "6. Güncellemeler ve çevrimiçi kontroller",
-        "<p>Modlar düzenli olarak güncellenir. Şimdilik eski bir sürüm, daha yeni bir sürüm yayımlandıktan sonra 5 gün boyunca çalışmaya devam eder ve her modun güncellemeleri kontrol etmek için en az 5 günde bir çevrimiçi olması gerekir. Güncelleme zamanı geldiğinde modun etiketi kırmızıya döner ve yeni sürümü indirmeniz gerekir. Bu kurallar proje geliştikçe değişebilir.</p>"
+        "<p>Modlar düzenli olarak güncellenir. Şimdilik eski bir sürüm, daha yeni bir sürüm yayımlandıktan sonra 5 gün (Better AI için 14 gün) boyunca çalışmaya devam eder ve her modun güncellemeleri kontrol etmek için en az 5 günde bir çevrimiçi olması gerekir. Güncelleme zamanı geldiğinde modun etiketi kırmızıya döner ve yeni sürümü indirmeniz gerekir. Bu kurallar proje geliştikçe değişebilir.</p>"
       ],
       [
         "7. Gereksinimler",

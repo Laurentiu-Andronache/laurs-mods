@@ -121,7 +121,7 @@
     ],
     "multiplayer_note": "Die Online-Funktionen hängen vom Plugin und den Einstellungen des Hosts ab. In Super Vacation sind online nur die Posteingangs-Tastenkürzel Leertaste und Strg+Leertaste verfügbar. Das adaptive Training von Save My Time läuft nicht in Online-Karrieren.",
     "updates_h": "So funktionieren Updates",
-    "updates_p": "Die vier Gameplay-Plugins prüfen mindestens alle fünf Tage online auf Updates. Fünf Tage nach Erscheinen einer neueren Version lassen ältere Versionen keine neuen Aktionen mehr zu. Updates findest du auf Patreon oder in deinem Polar-Kundenportal.",
+    "updates_p": "Die vier Gameplay-Plugins prüfen mindestens alle fünf Tage online auf Updates. Nach Erscheinen einer neueren Version lassen ältere Versionen nach fünf Tagen keine neuen Aktionen mehr zu, bei Better AI nach 14 Tagen. Updates findest du auf Patreon oder in deinem Polar-Kundenportal.",
     "updates_privacy": "Die Update-Prüfung lädt nur eine kleine, anonyme, öffentliche Versionsliste per HTTPS herunter. Die Mods erheben keine personenbezogenen Daten. Siehe die <a href=\"privacy.html\">Datenschutzerklärung</a>.",
     "support_h": "Support",
     "support_p": "Fragen, Probleme oder Erstattungsanfragen:",
@@ -194,7 +194,7 @@
           ],
           [
             "Teamauswahlen 1, 2 und 3",
-            "Ihre beste, zweite und dritte Elf mit vollen Ersatzbänken, mit einem Klick gespeichert. Für eine zweite Taktik speichern Sie deren drei Aufstellungen als Teamauswahlen 4, 5 und 6."
+            "Ihre beste, zweite und dritte Elf mit vollen Ersatzbänken, mit einem Klick gespeichert. Für eine zweite Taktik speichern Sie deren drei Aufstellungen als Teamauswahlen 4, 5 und 6. Die gespeicherten Teamauswahlen halten Limits für ausländische Spieler ein und bevorzugen gemeldete Spieler, wenn der Unterschied winzig ist."
           ],
           [
             "Super Vacation",
@@ -225,7 +225,7 @@
           ],
           [
             "Trainingspläne",
-            "auf jede bearbeitbare Woche angewendet, für einen Kader oder alle, mit passender Vorgabe für erste Mannschaft, Jugend, B-Team, Reserve und Teilzeit-Kader."
+            "auf jede bearbeitbare Woche angewendet, für einen Kader oder die angehakten Kader, mit passender Vorgabe für erste Mannschaft, Jugend, B-Team, Reserve und Teilzeit-Kader."
           ],
           [
             "Mitgelieferte Community-Pläne",
@@ -326,7 +326,7 @@
           ],
           [
             "Nationalmannschaften",
-            "Wenn Sie nur eine Nationalmannschaft trainieren, liest Space Ihre Nachrichten und fährt fort. Alt+Space führt zum nächsten Spiel; drücken Sie es dort erneut, um das Spiel auszutragen. Den Kader wählen immer Sie. Wenn Sie auch einen Verein trainieren, wechselt Super Vacation zwischen beiden, und Entscheidungen über Kader und Spiele liegen zunächst bei Ihnen. Diese Unterstützung ist neu und noch nicht in jeder Situation im Spiel erprobt."
+            "Wenn Sie nur eine Nationalmannschaft trainieren, liest Space Ihre Nachrichten und fährt fort. Alt+Space führt zum nächsten Spiel; drücken Sie es dort erneut, um das Spiel auszutragen. Den Kader wählen Sie selbst oder überlassen ihn dem Stab. Wenn Sie auch einen Verein trainieren, wechselt Super Vacation zwischen beiden, und Entscheidungen über Kader und Spiele liegen zunächst bei Ihnen. Diese Unterstützung ist neu und noch nicht in jeder Situation im Spiel erprobt."
           ]
         ]
       },
@@ -339,7 +339,7 @@
           ],
           [
             "Verlängerungen",
-            "verlängert Schlüsselspieler, bevor sie ablösefrei gehen können, unzufriedene Spieler, die einen neuen Vertrag wollen, und Spieler, denen ein neuer Vertrag versprochen wurde (mit Save My Time). Dabei versucht Super Vacation zuerst, das Versprechen wegzulassen, den Spieler auf seiner bevorzugten Position und in seiner bevorzugten Rolle einzusetzen, nimmt es aber an, wenn er darauf besteht oder sonst nicht unterschreibt."
+            "verlängert Schlüsselspieler, bevor sie ablösefrei gehen können, unzufriedene Spieler, die einen neuen Vertrag wollen, und Spieler, denen ein neuer Vertrag versprochen wurde (mit Save My Time). Dabei versucht Super Vacation zuerst, das Versprechen wegzulassen, den Spieler auf seiner bevorzugten Position und in seiner bevorzugten Rolle einzusetzen, nimmt es aber an, wenn er darauf besteht oder sonst nicht unterschreibt. Auch wenn der Berater eines Spielers einen neuen Vertrag verlangt, kann Super Vacation eine Verlängerung versuchen."
           ],
           [
             "Aufnahme von Jugendspielern",
@@ -368,7 +368,7 @@
           ],
           [
             "Meldung und Trainingslager",
-            "Gespeicherte Aufstellungen haben bei der Meldung Vorrang. Passt der Profikader nicht komplett ins Trainingslager, hilft der Co-Trainer bei der Auswahl. Bei Bedarf ersetzt ein deutlich besserer Spieler einen schwächeren, oder einige wenige Spieler werden weggelassen, damit FM die Meldung annimmt. Die Teamauswahlen 1, 2 und 3 bleiben erhalten, und der Bericht nennt jede Änderung."
+            "Die Spieler der gespeicherten Teamauswahlen, die Ihr Urlaub nutzt, bleiben in der Meldung, wenn die Regeln in FM das zulassen. Bei Bedarf ersetzt ein deutlich besserer Spieler einen schwächeren, oder Spieler werden weggelassen, damit FM die Meldung annimmt, und der Bericht nennt die Änderungen. Passt der Profikader nicht komplett ins Trainingslager, hilft der Co-Trainer bei der Auswahl."
           ],
           [
             "Eine Taste für den Posteingang",
@@ -376,7 +376,7 @@
           ],
           [
             "Transferangebote",
-            "Auf Wunsch nur Angebote annehmen, die Ihre Ablöseforderung erfüllen. Bei Spielern, die Sie über TransferRoom angeboten haben, kann Super Vacation das höchste von mehreren Geboten annehmen; ein einzelnes Gebot überlässt es Ihnen. Anfragen anderer Vereine für ein Probetraining werden nie angenommen."
+            "Auf Wunsch nur Angebote annehmen, die Ihre Ablöseforderung erfüllen. Bei Spielern, die Sie über TransferRoom angeboten haben, kann Super Vacation das höchste von mehreren Geboten annehmen; ein einzelnes Gebot überlässt es Ihnen. Anfragen anderer Vereine für ein Probetraining werden nie angenommen. Nimmt der Eigentümer Ihres Vereins ein Angebot über Ihren Kopf hinweg an und FM lässt Sie Einspruch gegen den Transfer erheben, hält Super Vacation für Sie an, außer Sie lassen seltene Ereignisse übergehen."
           ],
           [
             "Detaillierte Berichte",
@@ -432,7 +432,7 @@
   },
   "terms": {
     "title": "Nutzungsbedingungen",
-    "updated": "Zuletzt aktualisiert: 25. Dezember 2026",
+    "updated": "Zuletzt aktualisiert: 26. Dezember 2026",
     "body": [
       [
         "",
@@ -460,7 +460,7 @@
       ],
       [
         "6. Updates und Online-Prüfungen",
-        "<p>Die Mods werden regelmäßig aktualisiert. Derzeit funktioniert eine ältere Version noch 5 Tage, nachdem eine neuere veröffentlicht wurde, und jede Mod muss mindestens alle 5 Tage online gehen, um nach Updates zu suchen. Wenn ein Update fällig ist, wird das Label der Mod rot, und du musst die neue Version herunterladen. Diese Regeln können sich im Zuge der Projektentwicklung ändern.</p>"
+        "<p>Die Mods werden regelmäßig aktualisiert. Derzeit funktioniert eine ältere Version noch 5 Tage, nachdem eine neuere veröffentlicht wurde (bei Better AI 14 Tage), und jede Mod muss mindestens alle 5 Tage online gehen, um nach Updates zu suchen. Wenn ein Update fällig ist, wird das Label der Mod rot, und du musst die neue Version herunterladen. Diese Regeln können sich im Zuge der Projektentwicklung ändern.</p>"
       ],
       [
         "7. Voraussetzungen",

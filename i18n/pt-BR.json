@@ -121,7 +121,7 @@
     ],
     "multiplayer_note": "Os recursos online dependem do plugin e das configurações do anfitrião. No Super Vacation, apenas os atalhos da caixa de entrada Espaço e Ctrl+Espaço estão disponíveis online. O treino adaptativo do Save My Time não funciona em carreiras online.",
     "updates_h": "Como funcionam as atualizações",
-    "updates_p": "Os quatro plugins de jogo verificam atualizações online pelo menos uma vez a cada cinco dias. Cinco dias após o lançamento de uma nova versão, as versões antigas deixam de aceitar novas operações. Baixe as atualizações no Patreon ou no portal de cliente do Polar.",
+    "updates_p": "Os quatro plugins de jogo verificam atualizações online pelo menos uma vez a cada cinco dias. Após o lançamento de uma nova versão, as versões antigas deixam de aceitar novas operações depois de cinco dias, ou de 14 dias no caso do Better AI. Baixe as atualizações no Patreon ou no portal de cliente do Polar.",
     "updates_privacy": "A verificação de atualizações apenas baixa, por HTTPS, uma pequena lista pública e anônima de versões. Os mods não coletam dados pessoais. Veja a <a href=\"privacy.html\">política de privacidade</a>.",
     "support_h": "Suporte",
     "support_p": "Dúvidas, problemas ou pedidos de reembolso:",
@@ -194,7 +194,7 @@
           ],
           [
             "Escolhas da equipe 1, 2 e 3",
-            "seu melhor onze, o segundo e o terceiro com bancos completos, salvos com um clique. Com uma segunda tática, salve os três onzes dela como escolhas 4, 5 e 6."
+            "seu melhor onze, o segundo e o terceiro com bancos completos, salvos com um clique. Com uma segunda tática, salve os três onzes dela como escolhas 4, 5 e 6. As seleções salvas respeitam os limites de jogadores estrangeiros e dão preferência aos inscritos quando a diferença é mínima."
           ],
           [
             "Super Vacation",
@@ -225,7 +225,7 @@
           ],
           [
             "Agendas de treino",
-            "aplicadas a todas as semanas editáveis, para um elenco ou todos, com um padrão adequado para times principais, base, B, reservas e elencos de meio período."
+            "aplicadas a todas as semanas editáveis, para um elenco ou para os que você marcar, com um padrão adequado para times principais, base, B, reservas e elencos de meio período."
           ],
           [
             "Agendas da comunidade incluídas",
@@ -326,7 +326,7 @@
           ],
           [
             "Seleções nacionais",
-            "Se você comanda apenas uma seleção, Space lê suas mensagens e continua. Alt+Space leva você à próxima partida; pressione de novo ali para jogá-la. A convocação é sempre sua. Se você também comanda um clube, o Super Vacation alterna entre os dois, e as decisões de convocação e partidas começam sendo suas. Esse suporte é novo e nem todas as situações foram vistas no jogo."
+            "Se você comanda apenas uma seleção, Space lê suas mensagens e continua. Alt+Space leva você à próxima partida; pressione de novo ali para jogá-la. Você pode fazer a convocação ou deixá-la com a comissão técnica. Se você também comanda um clube, o Super Vacation alterna entre os dois, e as decisões de convocação e partidas começam sendo suas. Esse suporte é novo e nem todas as situações foram vistas no jogo."
           ]
         ]
       },
@@ -339,7 +339,7 @@
           ],
           [
             "Renovações",
-            "renova jogadores-chave antes que possam sair de graça, descontentes que querem um novo acordo e jogadores que receberam promessa de novo contrato (com o Save My Time). Primeiro tenta deixar de fora a promessa de escalar o jogador na posição e função preferidas, mas a aceita se ele insistir ou não assinar sem ela."
+            "renova jogadores-chave antes que possam sair de graça, descontentes que querem um novo acordo e jogadores que receberam promessa de novo contrato (com o Save My Time). Primeiro tenta deixar de fora a promessa de escalar o jogador na posição e função preferidas, mas a aceita se ele insistir ou não assinar sem ela. Também pode tentar uma renovação quando o empresário de um jogador pede um novo contrato."
           ],
           [
             "Categorias de base",
@@ -368,7 +368,7 @@
           ],
           [
             "Inscrições e pré-temporada",
-            "Dê prioridade às escalações salvas nas inscrições. Se não der para levar todo o elenco principal ao período de treinos, o auxiliar escolhe os jogadores. Se preciso, um jogador claramente melhor substitui um mais fraco, ou alguns ficam de fora para o FM aceitar a lista. As escolhas 1, 2 e 3 são mantidas, e o relatório indica cada mudança."
+            "Mantém na lista de inscritos os jogadores das seleções salvas usadas nas suas férias, quando as regras do FM permitem. Se preciso, um jogador claramente melhor substitui um mais fraco, ou jogadores ficam de fora para o FM aceitar a lista, e o relatório indica as mudanças. Se não der para levar todo o elenco principal ao período de treinos, o auxiliar escolhe os jogadores."
           ],
           [
             "Uma tecla para a caixa de entrada",
@@ -376,7 +376,7 @@
           ],
           [
             "Propostas de transferência",
-            "Se quiser, aceite só propostas que atinjam o seu preço exigido. Para jogadores que você ofereceu pelo TransferRoom, o Super Vacation pode aceitar a maior de várias propostas; se houver só uma, a decisão é sua. Pedidos de outros clubes para período de testes nunca são aceitos."
+            "Se quiser, aceite só propostas que atinjam o seu preço exigido. Para jogadores que você ofereceu pelo TransferRoom, o Super Vacation pode aceitar a maior de várias propostas; se houver só uma, a decisão é sua. Pedidos de outros clubes para período de testes nunca são aceitos. Quando o dono do seu clube aceita uma proposta passando por cima de você e o FM permite protestar contra a transferência, o Super Vacation para e deixa a decisão com você, a menos que você tenha escolhido ignorar eventos raros."
           ],
           [
             "Relatórios detalhados",
@@ -432,7 +432,7 @@
   },
   "terms": {
     "title": "Termos de serviço",
-    "updated": "Última atualização: 25 de dezembro de 2026",
+    "updated": "Última atualização: 26 de dezembro de 2026",
     "body": [
       [
         "",
@@ -460,7 +460,7 @@
       ],
       [
         "6. Atualizações e verificações online",
-        "<p>Os mods são atualizados regularmente. Por enquanto, uma versão mais antiga continua funcionando por 5 dias depois que uma mais nova é publicada, e cada mod precisa ficar online pelo menos uma vez a cada 5 dias para verificar atualizações. Quando uma atualização é necessária, o rótulo do mod fica vermelho e você precisa baixar a nova versão. Estas regras podem mudar conforme o projeto se desenvolve.</p>"
+        "<p>Os mods são atualizados regularmente. Por enquanto, uma versão mais antiga continua funcionando por 5 dias depois que uma mais nova é publicada (14 dias no caso do Better AI), e cada mod precisa ficar online pelo menos uma vez a cada 5 dias para verificar atualizações. Quando uma atualização é necessária, o rótulo do mod fica vermelho e você precisa baixar a nova versão. Estas regras podem mudar conforme o projeto se desenvolve.</p>"
       ],
       [
         "7. Requisitos",
