@@ -43,7 +43,10 @@
   },
   {
     "country": "France",
-    "bytes": 2996482827
+    "version": "v1.0",
+    "bytes": 2996482827,
+    "updated": "2026-12-26",
+    "url": "https://www.patreon.com/LaurMods/posts/fm27-france-v1-0-179420454"
   },
   {
     "country": "Germany",
