@@ -50,7 +50,10 @@
   },
   {
     "country": "Germany",
-    "bytes": 1980531166
+    "version": "v1.0",
+    "bytes": 1980531166,
+    "updated": "2026-12-27",
+    "url": "https://www.patreon.com/LaurMods/posts/fm27-germany-v1-179486620"
   },
   {
     "country": "Spain",
