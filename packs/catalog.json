@@ -57,7 +57,10 @@
   },
   {
     "country": "Spain",
-    "bytes": 1516932208
+    "version": "v1.0",
+    "bytes": 1516932208,
+    "updated": "2026-12-27",
+    "url": "https://www.patreon.com/LaurMods/posts/fm27-spain-v1-0-179511526"
   },
   {
     "country": "Brazil",
