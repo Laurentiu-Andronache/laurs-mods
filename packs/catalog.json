@@ -64,7 +64,10 @@
   },
   {
     "country": "Brazil",
-    "bytes": 1103595421
+    "version": "v1.0",
+    "bytes": 1103595421,
+    "updated": "2026-12-27",
+    "url": "https://www.patreon.com/LaurMods/posts/fm27-brazil-v1-0-179547981"
   },
   {
     "country": "Portugal",
