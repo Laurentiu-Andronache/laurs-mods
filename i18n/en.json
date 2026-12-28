@@ -59,7 +59,7 @@
           ],
           [
             "Red cog beside Better AI",
-            "Choose settings for each club. Of the four match options, only smarter team selection is on by default."
+            "Choose match settings per club. Only Smarter AI team selection is on by default. If you install Realistic Roles or Realistic Long Shots, you can switch each on separately for your career. Both start off."
           ],
           [
             "Match diagnostics",
@@ -225,7 +225,7 @@
           ],
           [
             "Training schedules",
-            "applied to every editable week, for one squad or the squads you tick, with a suitable default for first teams, youth, B, reserve and part-time squads."
+            "applied to every editable week, for one squad or the squads you tick, with a suitable default for first teams, youth, B, reserve and part-time squads. You can browse local schedules with Cloud selected. Choose Local in FM to import them."
           ],
           [
             "Bundled community schedules",
@@ -298,7 +298,7 @@
           ],
           [
             "Assman season / Comprehensive season",
-            "Take one-day vacations for speed or use Continue and Instant Result so competitive matches count toward your record."
+            "Take one-day vacations for speed or use Continue and Instant Result so competitive matches count toward your record. All four presets choose the earliest available pre-season date."
           ],
           [
             "Choose when you return",
@@ -306,7 +306,7 @@
           ],
           [
             "Team selection your way",
-            "your current lineup, the assistant's, First XI's best available eleven, rotation between selections 1 and 2, by opponent reputation, or automatic scheduling that saves your best eleven for the harder games."
+            "your current lineup, the assistant's, First XI's best available eleven, rotation between selections 1 and 2, by opponent reputation, or automatic scheduling that saves your best eleven for the harder games. Start the rotation with either lineup."
           ],
           [
             "Retry matches (optional)",
@@ -372,7 +372,7 @@
           ],
           [
             "One key for the inbox",
-            "Space handles routine inbox tasks and rejects transfer bids when your vacation setting rejects all offers, except for players you offered out through TransferRoom. Ctrl+Space reviews the inbox across all dates without moving the game clock. Alt+Space takes you to the next match or plays it if you’re already at match preparation."
+            "Space handles routine inbox tasks and rejects transfer bids when your vacation setting rejects all offers, except for players you offered out through TransferRoom. Ctrl+Space reviews the inbox across all dates without moving the game clock. Alt+Space takes you to the next match or plays it if you’re already at match preparation. Space also checks tasks in messages you’ve already read on the latest inbox day."
           ],
           [
             "Transfer offers",

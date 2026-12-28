@@ -59,7 +59,7 @@
           ],
           [
             "Engranaje rojo junto a Better AI",
-            "Guarda los ajustes por club. La mejora de las alineaciones está activada de serie. Las otras tres opciones empiezan desactivadas."
+            "Configura los partidos por club. Solo «La IA elige mejor la alineación» viene activado. Tras instalar Realistic Roles o Realistic Long Shots, puedes activar cada uno por separado en cada partida. Ambos empiezan desactivados."
           ],
           [
             "Diagnóstico de partidos",
@@ -225,7 +225,7 @@
           ],
           [
             "Programas de entrenamiento",
-            "aplicados a todas las semanas editables, para una plantilla o para las que marques, con un valor predeterminado adecuado para primeros equipos, juveniles, filiales, reservas y plantillas a tiempo parcial."
+            "aplicados a todas las semanas editables, para una plantilla o para las que marques, con un valor predeterminado adecuado para primeros equipos, juveniles, filiales, reservas y plantillas a tiempo parcial. Puedes consultar los programas locales incluso con la nube seleccionada. Para importarlos, elige Local en FM."
           ],
           [
             "Programas de la comunidad incluidos",
@@ -298,7 +298,7 @@
           ],
           [
             "Temporada Assman / Temporada exhaustiva",
-            "Vete de vacaciones de día en día o usa Continuar y Resultado directo para que los partidos oficiales cuenten en tu historial."
+            "Vete de vacaciones de día en día o usa Continuar y Resultado directo para que los partidos oficiales cuenten en tu historial. Los cuatro ajustes predefinidos eligen la primera fecha posible para iniciar la pretemporada."
           ],
           [
             "Elige cuándo vuelves",
@@ -306,7 +306,7 @@
           ],
           [
             "Selección de equipo a tu manera",
-            "tu alineación actual, la del segundo entrenador, el mejor once disponible de First XI, rotación entre las selecciones 1 y 2, según la reputación del rival, o programación automática que reserva tu mejor once para los partidos más duros."
+            "tu alineación actual, la del segundo entrenador, el mejor once disponible de First XI, rotación entre las selecciones 1 y 2, según la reputación del rival, o programación automática que reserva tu mejor once para los partidos más duros. Elige con qué once empieza la rotación."
           ],
           [
             "Reintentar partidos (opcional)",
@@ -372,7 +372,7 @@
           ],
           [
             "Una tecla para el buzón",
-            "Space resuelve tareas rutinarias del buzón y rechaza las ofertas de traspaso cuando tu ajuste de vacaciones rechaza todas las ofertas, salvo las de jugadores que hayas ofrecido mediante TransferRoom. Ctrl+Space revisa el buzón de todas las fechas sin avanzar el reloj del juego. Alt+Space te lleva al siguiente partido o lo juega si ya estás en la preparación previa."
+            "Space resuelve tareas rutinarias del buzón y rechaza las ofertas de traspaso cuando tu ajuste de vacaciones rechaza todas las ofertas, salvo las de jugadores que hayas ofrecido mediante TransferRoom. Ctrl+Space revisa el buzón de todas las fechas sin avanzar el reloj del juego. Alt+Space te lleva al siguiente partido o lo juega si ya estás en la preparación previa. La barra espaciadora también revisa las tareas de los mensajes que ya has leído del último día de la bandeja de entrada."
           ],
           [
             "Ofertas de traspaso",

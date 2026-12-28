@@ -59,7 +59,7 @@
           ],
           [
             "Rotița roșie de lângă Better AI",
-            "Setările se păstrează pentru fiecare club. Dintre cele patru opțiuni pentru meciuri, doar selecția îmbunătățită a echipei este activă implicit."
+            "Alegi setările de meci pentru fiecare club. Doar „AI alege mai bine echipa” e activă implicit. După instalare, poți activa separat Realistic Roles și Realistic Long Shots în fiecare carieră. Ambele sunt dezactivate la început."
           ],
           [
             "Diagnostic meciuri",
@@ -225,7 +225,7 @@
           ],
           [
             "Programe de antrenament",
-            "aplicate fiecărei săptămâni editabile, pentru un lot sau pentru loturile bifate, cu o setare implicită potrivită pentru prima echipă, tineret, echipa B, rezerve și loturi part-time."
+            "aplicate fiecărei săptămâni editabile, pentru un lot sau pentru loturile bifate, cu o setare implicită potrivită pentru prima echipă, tineret, echipa B, rezerve și loturi part-time. Poți vedea programele locale și când ai selectat Cloud. Pentru import, alege Local în FM."
           ],
           [
             "Programe incluse din comunitate",
@@ -298,7 +298,7 @@
           ],
           [
             "Sezon Assman / Sezon detaliat",
-            "Pleacă în vacanță câte o zi sau folosește Continuă și Rezultat instant pentru ca meciurile oficiale să conteze în bilanțul tău."
+            "Pleacă în vacanță câte o zi sau folosește Continuă și Rezultat instant pentru ca meciurile oficiale să conteze în bilanțul tău. Toate cele patru presetări aleg prima dată disponibilă pentru începerea presezonului."
           ],
           [
             "Alege când te întorci",
@@ -306,7 +306,7 @@
           ],
           [
             "Selecția echipei cum vrei tu",
-            "echipa ta actuală, cea a secundului, cel mai bun unsprezece disponibil din First XI, rotație între selecțiile 1 și 2, în funcție de reputația adversarului, sau o programare automată care își păstrează cel mai bun unsprezece pentru meciurile mai grele."
+            "echipa ta actuală, cea a secundului, cel mai bun unsprezece disponibil din First XI, rotație între selecțiile 1 și 2, în funcție de reputația adversarului, sau o programare automată care își păstrează cel mai bun unsprezece pentru meciurile mai grele. Alegi cu ce echipă începi rotația."
           ],
           [
             "Rejucarea meciurilor (opțional)",
@@ -372,7 +372,7 @@
           ],
           [
             "O tastă pentru inbox",
-            "Space rezolvă sarcinile de rutină din inbox și respinge ofertele de transfer când setarea ta de vacanță respinge toate ofertele, cu excepția celor pentru jucătorii propuși de tine prin TransferRoom. Ctrl+Space verifică mesajele din toate datele fără să avanseze timpul în joc. Alt+Space te duce la următorul meci sau îl joacă dacă ești deja la pregătirea meciului."
+            "Space rezolvă sarcinile de rutină din inbox și respinge ofertele de transfer când setarea ta de vacanță respinge toate ofertele, cu excepția celor pentru jucătorii propuși de tine prin TransferRoom. Ctrl+Space verifică mesajele din toate datele fără să avanseze timpul în joc. Alt+Space te duce la următorul meci sau îl joacă dacă ești deja la pregătirea meciului. Tasta Spațiu verifică și sarcinile din mesajele deja citite din cea mai recentă zi din inbox."
           ],
           [
             "Oferte de transfer",

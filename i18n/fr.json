@@ -59,7 +59,7 @@
           ],
           [
             "Roue dentée rouge à côté de Better AI",
-            "Vos choix sont enregistrés par club. Seule l’amélioration des compositions de l’IA est activée par défaut parmi les quatre options de match."
+            "Réglez les options de match pour chaque club. Seule l’option « Compositions plus efficaces (IA) » est activée par défaut. Une fois installés, Realistic Roles et Realistic Long Shots s’activent séparément pour chaque partie. Les deux sont désactivés au départ."
           ],
           [
             "Diagnostic des matchs",
@@ -225,7 +225,7 @@
           ],
           [
             "Programmes d'entraînement",
-            "appliqués à chaque semaine modifiable, pour un effectif ou ceux que vous cochez, avec une valeur par défaut adaptée aux équipes premières, jeunes, B, réserves et à temps partiel."
+            "appliqués à chaque semaine modifiable, pour un effectif ou ceux que vous cochez, avec une valeur par défaut adaptée aux équipes premières, jeunes, B, réserves et à temps partiel. Vous pouvez consulter les programmes locaux même avec le cloud sélectionné. Pour les importer, choisissez Local dans FM."
           ],
           [
             "Programmes de la communauté inclus",
@@ -298,7 +298,7 @@
           ],
           [
             "Saison Assman / Saison approfondie",
-            "Partez en vacances un jour à la fois ou utilisez Continuer et Résultat direct pour que les matchs officiels comptent dans votre bilan."
+            "Partez en vacances un jour à la fois ou utilisez Continuer et Résultat direct pour que les matchs officiels comptent dans votre bilan. Les quatre préréglages avancent le début de la préparation à la première date proposée par FM."
           ],
           [
             "Choisissez quand revenir",
@@ -306,7 +306,7 @@
           ],
           [
             "Sélection d'équipe à votre façon",
-            "votre composition actuelle, celle de l'adjoint, le meilleur onze disponible de First XI, une rotation entre les sélections 1 et 2, selon la réputation de l'adversaire, ou une planification automatique qui garde votre meilleur onze pour les matchs les plus difficiles."
+            "votre composition actuelle, celle de l'adjoint, le meilleur onze disponible de First XI, une rotation entre les sélections 1 et 2, selon la réputation de l'adversaire, ou une planification automatique qui garde votre meilleur onze pour les matchs les plus difficiles. Choisissez le onze qui commence la rotation."
           ],
           [
             "Rejouer les matchs (optionnel)",
@@ -372,7 +372,7 @@
           ],
           [
             "Une touche pour la boîte de réception",
-            "Space traite les tâches courantes de la boîte de réception et refuse les offres de transfert quand votre réglage de vacances refuse toutes les offres, sauf pour les joueurs que vous avez proposés via TransferRoom. Ctrl+Space passe en revue les messages de toutes les dates sans faire avancer le temps de jeu. Alt+Space vous amène au prochain match ou le joue si vous êtes déjà sur l’écran de préparation."
+            "Space traite les tâches courantes de la boîte de réception et refuse les offres de transfert quand votre réglage de vacances refuse toutes les offres, sauf pour les joueurs que vous avez proposés via TransferRoom. Ctrl+Space passe en revue les messages de toutes les dates sans faire avancer le temps de jeu. Alt+Space vous amène au prochain match ou le joue si vous êtes déjà sur l’écran de préparation. La barre d’espace vérifie aussi les tâches des messages déjà lus du dernier jour de la boîte de réception."
           ],
           [
             "Offres de transfert",

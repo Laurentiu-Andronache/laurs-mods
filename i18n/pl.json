@@ -59,7 +59,7 @@
           ],
           [
             "Czerwone koło zębate obok Better AI",
-            "Ustawienia są zapisywane dla każdego klubu. Spośród czterech opcji meczowych domyślnie włączony jest tylko lepszy wybór składu przez AI."
+            "Dla każdego klubu można wybrać inne ustawienia meczowe. Domyślnie działa tylko „Lepszy wybór składu przez AI”. Po zainstalowaniu Realistic Roles i Realistic Long Shots można je włączać niezależnie w każdej karierze. Obie opcje są domyślnie wyłączone."
           ],
           [
             "Diagnostyka meczów",
@@ -225,7 +225,7 @@
           ],
           [
             "Plany treningowe",
-            "stosowane do każdego edytowalnego tygodnia, dla jednej kadry lub dla zaznaczonych, z odpowiednią wartością domyślną dla pierwszego zespołu, młodzieży, drużyny B, rezerw i kadr niepełnoetatowych."
+            "stosowane do każdego edytowalnego tygodnia, dla jednej kadry lub dla zaznaczonych, z odpowiednią wartością domyślną dla pierwszego zespołu, młodzieży, drużyny B, rezerw i kadr niepełnoetatowych. Lokalne harmonogramy możesz przeglądać także po wybraniu chmury. Aby je zaimportować, wybierz w FM zapis lokalny."
           ],
           [
             "Dołączone plany społeczności",
@@ -298,7 +298,7 @@
           ],
           [
             "Sezon Assman / Sezon szczegółowy",
-            "Bierz po jednym dniu urlopu lub użyj opcji Kontynuuj i Natychmiastowy wynik, by oficjalne mecze liczyły się do twojego bilansu."
+            "Bierz po jednym dniu urlopu lub użyj opcji Kontynuuj i Natychmiastowy wynik, by oficjalne mecze liczyły się do twojego bilansu. Wszystkie cztery ustawienia wstępne wybierają najwcześniejszy dostępny termin rozpoczęcia przygotowań do sezonu."
           ],
           [
             "Wybierz, kiedy wracasz",
@@ -306,7 +306,7 @@
           ],
           [
             "Wybór składu po Twojemu",
-            "Twój obecny skład, skład asystenta, najlepsza dostępna jedenastka z First XI, rotacja między składami 1 i 2, według reputacji rywala albo automatyczne planowanie, które oszczędza najlepszą jedenastkę na trudniejsze mecze."
+            "Twój obecny skład, skład asystenta, najlepsza dostępna jedenastka z First XI, rotacja między składami 1 i 2, według reputacji rywala albo automatyczne planowanie, które oszczędza najlepszą jedenastkę na trudniejsze mecze. Wybierz, który skład rozpocznie rotację."
           ],
           [
             "Powtarzanie meczów (opcjonalnie)",
@@ -372,7 +372,7 @@
           ],
           [
             "Jeden klawisz do skrzynki",
-            "Space obsługuje rutynowe zadania w skrzynce i odrzuca oferty transferowe, gdy Twoje ustawienie urlopu odrzuca wszystkie oferty, z wyjątkiem ofert za zawodników zaoferowanych przez TransferRoom. Ctrl+Space sprawdza skrzynkę ze wszystkich dni bez przesuwania czasu w grze. Alt+Space przechodzi do następnego meczu lub rozgrywa go, jeśli trwa już przygotowanie do spotkania."
+            "Space obsługuje rutynowe zadania w skrzynce i odrzuca oferty transferowe, gdy Twoje ustawienie urlopu odrzuca wszystkie oferty, z wyjątkiem ofert za zawodników zaoferowanych przez TransferRoom. Ctrl+Space sprawdza skrzynkę ze wszystkich dni bez przesuwania czasu w grze. Alt+Space przechodzi do następnego meczu lub rozgrywa go, jeśli trwa już przygotowanie do spotkania. Spacja sprawdza też zadania w przeczytanych wiadomościach z ostatniego dnia w skrzynce odbiorczej."
           ],
           [
             "Oferty transferowe",

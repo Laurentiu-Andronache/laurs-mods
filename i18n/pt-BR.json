@@ -59,7 +59,7 @@
           ],
           [
             "Engrenagem vermelha ao lado de Better AI",
-            "As configurações ficam salvas por clube. Das quatro opções de partida, só a melhoria das escalações da IA vem ativada."
+            "Escolha as opções de partida por clube. Apenas “Escalações mais inteligentes da IA” vem ativada. Após a instalação, você pode ativar Realistic Roles e Realistic Long Shots separadamente em cada carreira. Ambos começam desativados."
           ],
           [
             "Diagnóstico de partidas",
@@ -225,7 +225,7 @@
           ],
           [
             "Agendas de treino",
-            "aplicadas a todas as semanas editáveis, para um elenco ou para os que você marcar, com um padrão adequado para times principais, base, B, reservas e elencos de meio período."
+            "aplicadas a todas as semanas editáveis, para um elenco ou para os que você marcar, com um padrão adequado para times principais, base, B, reservas e elencos de meio período. Mesmo com a nuvem selecionada, você pode consultar os treinos locais. Para importá-los, escolha Local no FM."
           ],
           [
             "Agendas da comunidade incluídas",
@@ -298,7 +298,7 @@
           ],
           [
             "Temporada Assman / Temporada minuciosa",
-            "Tire férias de um dia por vez ou use Continuar e Resultado Instantâneo para que as partidas oficiais contem nas suas estatísticas."
+            "Tire férias de um dia por vez ou use Continuar e Resultado Instantâneo para que as partidas oficiais contem nas suas estatísticas. Os quatro perfis escolhem a primeira data disponível para começar a pré-temporada."
           ],
           [
             "Escolha quando voltar",
@@ -306,7 +306,7 @@
           ],
           [
             "Escolha da equipe do seu jeito",
-            "sua escalação atual, a do auxiliar, o melhor onze disponível do First XI, rodízio entre as escolhas 1 e 2, pela reputação do adversário, ou agendamento automático que guarda seu melhor onze para os jogos mais difíceis."
+            "sua escalação atual, a do auxiliar, o melhor onze disponível do First XI, rodízio entre as escolhas 1 e 2, pela reputação do adversário, ou agendamento automático que guarda seu melhor onze para os jogos mais difíceis. Escolha qual escalação inicia o rodízio."
           ],
           [
             "Repetir partidas (opcional)",
@@ -372,7 +372,7 @@
           ],
           [
             "Uma tecla para a caixa de entrada",
-            "Space resolve as tarefas de rotina da caixa de entrada e recusa propostas de transferência quando sua configuração de férias recusa todas as propostas, exceto por jogadores que você ofereceu pelo TransferRoom. Ctrl+Space revisa a caixa de entrada de todas as datas sem avançar o relógio do jogo. Alt+Space leva você à próxima partida ou joga se você já estiver na preparação para o jogo."
+            "Space resolve as tarefas de rotina da caixa de entrada e recusa propostas de transferência quando sua configuração de férias recusa todas as propostas, exceto por jogadores que você ofereceu pelo TransferRoom. Ctrl+Space revisa a caixa de entrada de todas as datas sem avançar o relógio do jogo. Alt+Space leva você à próxima partida ou joga se você já estiver na preparação para o jogo. A barra de espaço também verifica as tarefas das mensagens já lidas do dia mais recente da caixa de entrada."
           ],
           [
             "Propostas de transferência",

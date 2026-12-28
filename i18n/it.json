@@ -59,7 +59,7 @@
           ],
           [
             "Ingranaggio rosso accanto a Better AI",
-            "Le scelte si salvano per club. La selezione migliorata della formazione è attiva di default. Le altre tre opzioni sono disattivate."
+            "Scegli le impostazioni di gara per ogni club. Solo «Formazioni più efficaci (IA)» è attiva di default. Una volta installati, puoi attivare Realistic Roles e Realistic Long Shots separatamente per ogni carriera. Entrambi partono disattivati."
           ],
           [
             "Diagnostica partite",
@@ -225,7 +225,7 @@
           ],
           [
             "Programmi di allenamento",
-            "applicati a ogni settimana modificabile, per una squadra o per quelle che spunti, con un'impostazione predefinita adatta a prime squadre, giovanili, B, riserve e squadre part-time."
+            "applicati a ogni settimana modificabile, per una squadra o per quelle che spunti, con un'impostazione predefinita adatta a prime squadre, giovanili, B, riserve e squadre part-time. Puoi consultare i programmi locali anche con il cloud selezionato. Per importarli scegli Locale in FM."
           ],
           [
             "Programmi della community inclusi",
@@ -298,7 +298,7 @@
           ],
           [
             "Stagione Assman / Stagione approfondita",
-            "Vai in vacanza un giorno alla volta o usa Continua e Risultato istantaneo per includere le gare ufficiali nelle tue statistiche."
+            "Vai in vacanza un giorno alla volta o usa Continua e Risultato istantaneo per includere le gare ufficiali nelle tue statistiche. Tutti e quattro i profili scelgono la prima data disponibile per iniziare la preparazione."
           ],
           [
             "Scegli quando tornare",
@@ -306,7 +306,7 @@
           ],
           [
             "Selezione squadra a modo tuo",
-            "la tua formazione attuale, quella del vice, il miglior undici disponibile di First XI, rotazione tra le selezioni 1 e 2, in base alla reputazione dell'avversario, o una pianificazione automatica che tiene il tuo miglior undici per le partite più dure."
+            "la tua formazione attuale, quella del vice, il miglior undici disponibile di First XI, rotazione tra le selezioni 1 e 2, in base alla reputazione dell'avversario, o una pianificazione automatica che tiene il tuo miglior undici per le partite più dure. Scegli con quale undici iniziare la rotazione."
           ],
           [
             "Rigioca le partite (opzionale)",
@@ -372,7 +372,7 @@
           ],
           [
             "Un tasto per la posta",
-            "Space sbriga le attività di routine della posta e rifiuta le offerte di trasferimento quando l'impostazione delle vacanze rifiuta tutte le offerte, tranne quelle per i giocatori che hai proposto tramite TransferRoom. Ctrl+Space controlla la posta di tutte le date senza far avanzare il tempo di gioco. Alt+Space ti porta alla prossima partita o la gioca se sei già nella preparazione prepartita."
+            "Space sbriga le attività di routine della posta e rifiuta le offerte di trasferimento quando l'impostazione delle vacanze rifiuta tutte le offerte, tranne quelle per i giocatori che hai proposto tramite TransferRoom. Ctrl+Space controlla la posta di tutte le date senza far avanzare il tempo di gioco. Alt+Space ti porta alla prossima partita o la gioca se sei già nella preparazione prepartita. La barra spaziatrice controlla anche le attività nei messaggi già letti dell’ultimo giorno in posta in arrivo."
           ],
           [
             "Offerte di trasferimento",

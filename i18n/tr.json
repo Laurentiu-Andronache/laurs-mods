@@ -59,7 +59,7 @@
           ],
           [
             "Better AI yanındaki kırmızı dişli",
-            "Ayarlar her kulüp için ayrı kaydedilir. Dört maç seçeneğinden yalnızca daha akıllı takım seçimi başlangıçta açıktır."
+            "Maç ayarlarını her kulüp için ayrı belirleyebilirsiniz. Başlangıçta yalnızca “Daha akıllı takım seçimi (yapay zekâ)” açıktır. Kurduğunuz Realistic Roles ve Realistic Long Shots eklentilerini her kariyerde ayrı ayrı açabilirsiniz. İkisi de başlangıçta kapalıdır."
           ],
           [
             "Maç tanılaması",
@@ -225,7 +225,7 @@
           ],
           [
             "Antrenman programları",
-            "düzenlenebilir her haftaya, tek bir kadroya veya işaretlediğiniz kadrolara uygulanır; A takım, altyapı, B takım, rezerv ve yarı zamanlı kadrolar için uygun varsayılanlarla."
+            "düzenlenebilir her haftaya, tek bir kadroya veya işaretlediğiniz kadrolara uygulanır; A takım, altyapı, B takım, rezerv ve yarı zamanlı kadrolar için uygun varsayılanlarla. Bulut seçiliyken de yerel programları görebilirsiniz. İçe aktarmak için FM’de yerel depolamayı seçin."
           ],
           [
             "Hazır topluluk programları",
@@ -298,7 +298,7 @@
           ],
           [
             "Assman sezonu / Kapsamlı sezon",
-            "Birer günlük tatillere çıkın veya resmî maçların kariyer istatistiklerinize yansıması için Devam Et ve Sonucu Göster seçeneklerini kullanın."
+            "Birer günlük tatillere çıkın veya resmî maçların kariyer istatistiklerinize yansıması için Devam Et ve Sonucu Göster seçeneklerini kullanın. Dört hazır ayar da sezon öncesi hazırlıkları mümkün olan en erken tarihte başlatır."
           ],
           [
             "Ne zaman döneceğinizi seçin",
@@ -306,7 +306,7 @@
           ],
           [
             "Takım seçimi sizin istediğiniz gibi",
-            "mevcut kadronuz, yardımcı antrenörün kadrosu, First XI'ın mevcut en iyi on biri, 1 ve 2 numaralı seçimler arasında rotasyon, rakibin itibarına göre veya en iyi on biriniz zor maçlara saklayan otomatik planlama."
+            "mevcut kadronuz, yardımcı antrenörün kadrosu, First XI'ın mevcut en iyi on biri, 1 ve 2 numaralı seçimler arasında rotasyon, rakibin itibarına göre veya en iyi on biriniz zor maçlara saklayan otomatik planlama. Rotasyona hangi kadroyla başlayacağınızı seçin."
           ],
           [
             "Maçları tekrar oyna (isteğe bağlı)",
@@ -372,7 +372,7 @@
           ],
           [
             "Gelen kutusu için tek tuş",
-            "Space gelen kutusundaki rutin işleri halleder ve tatil ayarınız tüm teklifleri reddetmekse TransferRoom üzerinden kulüplere teklif ettiğiniz oyuncular dışındaki transfer tekliflerini reddeder. Ctrl+Space oyun saatini ilerletmeden tüm tarihlerdeki gelen kutusu iletilerini gözden geçirir. Alt+Space bir sonraki maça ilerler veya maç hazırlığı ekranındaysanız maçı oynar."
+            "Space gelen kutusundaki rutin işleri halleder ve tatil ayarınız tüm teklifleri reddetmekse TransferRoom üzerinden kulüplere teklif ettiğiniz oyuncular dışındaki transfer tekliflerini reddeder. Ctrl+Space oyun saatini ilerletmeden tüm tarihlerdeki gelen kutusu iletilerini gözden geçirir. Alt+Space bir sonraki maça ilerler veya maç hazırlığı ekranındaysanız maçı oynar. Boşluk tuşu, gelen kutusundaki en son güne ait okuduğunuz mesajlardaki görevleri de kontrol eder."
           ],
           [
             "Transfer teklifleri",

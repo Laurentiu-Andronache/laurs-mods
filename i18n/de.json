@@ -59,7 +59,7 @@
           ],
           [
             "Rotes Zahnrad neben Better AI",
-            "Ihre Einstellungen gelten pro Verein. Die cleverere KI-Aufstellung ist von Anfang an aktiv. Die drei übrigen Spieloptionen sind zunächst aus."
+            "Legen Sie die Spieleinstellungen für jeden Verein fest. Nur „Cleverere KI-Aufstellung“ ist standardmäßig aktiv. Realistic Roles und Realistic Long Shots lassen sich nach der Installation für jede Karriere einzeln einschalten. Beide sind zunächst aus."
           ],
           [
             "Spieldiagnose",
@@ -225,7 +225,7 @@
           ],
           [
             "Trainingspläne",
-            "auf jede bearbeitbare Woche angewendet, für einen Kader oder die angehakten Kader, mit passender Vorgabe für erste Mannschaft, Jugend, B-Team, Reserve und Teilzeit-Kader."
+            "auf jede bearbeitbare Woche angewendet, für einen Kader oder die angehakten Kader, mit passender Vorgabe für erste Mannschaft, Jugend, B-Team, Reserve und Teilzeit-Kader. Lokale Trainingspläne sehen Sie auch bei aktivierter Cloud. Wählen Sie zum Import in FM „Lokal“."
           ],
           [
             "Mitgelieferte Community-Pläne",
@@ -298,7 +298,7 @@
           ],
           [
             "Assman-Saison / Umfassende Saison",
-            "Gehen Sie tageweise in Urlaub oder nutzen Sie „Fortfahren“ und „Sofortergebnis“, damit Pflichtspiele für Ihre Trainerbilanz zählen."
+            "Gehen Sie tageweise in Urlaub oder nutzen Sie „Fortfahren“ und „Sofortergebnis“, damit Pflichtspiele für Ihre Trainerbilanz zählen. Alle vier Vorlagen wählen den frühesten Starttermin für die Saisonvorbereitung."
           ],
           [
             "Rückkehr nach Wahl",
@@ -306,7 +306,7 @@
           ],
           [
             "Teamauswahl nach Ihrem Geschmack",
-            "Ihre aktuelle Aufstellung, die des Co-Trainers, die beste verfügbare Elf von First XI, Rotation zwischen den Auswahlen 1 und 2, nach Ansehen des Gegners oder automatische Planung, die Ihre beste Elf für die schwereren Spiele aufspart."
+            "Ihre aktuelle Aufstellung, die des Co-Trainers, die beste verfügbare Elf von First XI, Rotation zwischen den Auswahlen 1 und 2, nach Ansehen des Gegners oder automatische Planung, die Ihre beste Elf für die schwereren Spiele aufspart. Sie wählen, welche Elf die Rotation beginnt."
           ],
           [
             "Spiele wiederholen (optional)",
@@ -372,7 +372,7 @@
           ],
           [
             "Eine Taste für den Posteingang",
-            "Space erledigt Routineaufgaben im Posteingang und lehnt Transferangebote ab, wenn Ihre Urlaubseinstellung alle Angebote ablehnt, außer bei Spielern, die Sie über TransferRoom angeboten haben. Ctrl+Space prüft den Posteingang über alle Tage hinweg, ohne die Spielzeit voranzubringen. Alt+Space führt zum nächsten Spiel oder spielt es, wenn Sie bereits in der Spielvorbereitung sind."
+            "Space erledigt Routineaufgaben im Posteingang und lehnt Transferangebote ab, wenn Ihre Urlaubseinstellung alle Angebote ablehnt, außer bei Spielern, die Sie über TransferRoom angeboten haben. Ctrl+Space prüft den Posteingang über alle Tage hinweg, ohne die Spielzeit voranzubringen. Alt+Space führt zum nächsten Spiel oder spielt es, wenn Sie bereits in der Spielvorbereitung sind. Die Leertaste prüft auch Aufgaben in bereits gelesenen Nachrichten vom letzten Tag im Posteingang."
           ],
           [
             "Transferangebote",
