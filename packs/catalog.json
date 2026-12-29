@@ -85,7 +85,10 @@
   },
   {
     "country": "Russia",
-    "bytes": 315681648
+    "version": "v1.0",
+    "bytes": 315681648,
+    "updated": "2026-12-29",
+    "url": "https://www.patreon.com/LaurMods/posts/fm27-russia-v1-0-179691791"
   },
   {
     "country": "Scotland",
