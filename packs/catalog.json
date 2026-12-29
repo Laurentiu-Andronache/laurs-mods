@@ -92,7 +92,10 @@
   },
   {
     "country": "Scotland",
-    "bytes": 567169351
+    "version": "v1.0",
+    "bytes": 567169351,
+    "updated": "2026-12-29",
+    "url": "https://www.patreon.com/LaurMods/posts/fm27-scotland-v1-179759898"
   },
   {
     "country": "Netherlands",
