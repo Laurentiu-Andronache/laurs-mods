@@ -59,7 +59,7 @@
           ],
           [
             "Czerwone koło zębate obok Better AI",
-            "Dla każdego klubu można wybrać inne ustawienia meczowe. Domyślnie działa tylko „Lepszy wybór składu przez AI”. Po zainstalowaniu Realistic Roles i Realistic Long Shots można je włączać niezależnie w każdej karierze. Obie opcje są domyślnie wyłączone."
+            "Dla każdego klubu można wybrać inne ustawienia meczowe. Domyślnie działa tylko „Lepszy wybór składu przez AI”. Pakiet zawiera Realistic Roles i Realistic Long Shots. Można je włączać niezależnie w każdej karierze. Obie opcje są domyślnie wyłączone."
           ],
           [
             "Diagnostyka meczów",
@@ -81,6 +81,10 @@
           [
             "Bardziej realistyczne oferty z TransferRoom",
             "Zostaw pustą listę klubów, a Better AI zaprosi do ośmiu klubów o odpowiednim budżecie i reputacji."
+          ],
+          [
+            "Kluby SI wcześniej wystawiają weteranów na sprzedaż",
+            "Jeśli mają młodszych zmienników, kluby SI mogą wystawić na sprzedaż zbędnych graczy z pola w wieku co najmniej 30 lat. Opcja domyślnie włączona."
           ],
           [
             "Automatyczne oferty przez TransferRoom",
@@ -183,6 +187,10 @@
           [
             "Najlepsza jedenastka według pozycji",
             "Twoja najlepsza jedenastka na boisku dla Twojej taktyki lub jednego z 20 standardowych ustawień, ze średnią zespołu."
+          ],
+          [
+            "Tylko zawodnicy pierwszego zespołu",
+            "Ogranicz najlepszą jedenastkę, głębię składu i zapisane składy do pierwszego zespołu. Alt+C i Ctrl+Alt+C działają jak dotychczas."
           ],
           [
             "Szerokość kadry",

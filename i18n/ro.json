@@ -59,7 +59,7 @@
           ],
           [
             "Rotița roșie de lângă Better AI",
-            "Alegi setările de meci pentru fiecare club. Doar „AI alege mai bine echipa” e activă implicit. După instalare, poți activa separat Realistic Roles și Realistic Long Shots în fiecare carieră. Ambele sunt dezactivate la început."
+            "Alegi setările de meci pentru fiecare club. Doar „AI alege mai bine echipa” e activă implicit. Pachetul include Realistic Roles și Realistic Long Shots. Le poți activa separat în fiecare carieră. Ambele sunt dezactivate la început."
           ],
           [
             "Diagnostic meciuri",
@@ -81,6 +81,10 @@
           [
             "Oferte TransferRoom mai realiste",
             "Lasă lista goală și Better AI invită până la opt cluburi cu bugetul și reputația potrivite."
+          ],
+          [
+            "Cluburile AI scot mai devreme la vânzare jucătorii în vârstă",
+            "Dacă au înlocuitori mai tineri, cluburile AI pot scoate la vânzare jucătorii de câmp de cel puțin 30 de ani de care nu mai au nevoie. Opțiunea este activă implicit."
           ],
           [
             "Oferte automate prin TransferRoom",
@@ -183,6 +187,10 @@
           [
             "Best XI pe poziții",
             "cel mai bun unsprezece al tău pe teren pentru tactica ta sau pentru oricare dintre cele 20 de sisteme de joc standard, cu media echipei."
+          ],
+          [
+            "Doar jucători din prima echipă",
+            "Limitează cel mai bun unsprezece, analiza lotului și selecțiile salvate la prima echipă. Alt+C și Ctrl+Alt+C păstrează regulile obișnuite."
           ],
           [
             "Profunzimea lotului",

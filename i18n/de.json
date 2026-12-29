@@ -59,7 +59,7 @@
           ],
           [
             "Rotes Zahnrad neben Better AI",
-            "Legen Sie die Spieleinstellungen für jeden Verein fest. Nur „Cleverere KI-Aufstellung“ ist standardmäßig aktiv. Realistic Roles und Realistic Long Shots lassen sich nach der Installation für jede Karriere einzeln einschalten. Beide sind zunächst aus."
+            "Legen Sie die Spieleinstellungen für jeden Verein fest. Nur „Cleverere KI-Aufstellung“ ist standardmäßig aktiv. Realistic Roles und Realistic Long Shots sind enthalten und lassen sich für jede Karriere einzeln einschalten. Beide sind zunächst aus."
           ],
           [
             "Spieldiagnose",
@@ -81,6 +81,10 @@
           [
             "Realistischere TransferRoom-Gebote",
             "Lassen Sie die Vereinsliste leer. Better AI lädt bis zu acht Vereine mit passendem Budget und Ansehen ein."
+          ],
+          [
+            "KI-Vereine bieten ältere Spieler früher an",
+            "Mit jüngerem Ersatz können KI-Vereine überzählige Feldspieler ab 30 auf die Transferliste setzen. Standardmäßig aktiv."
           ],
           [
             "Automatische Angebote über TransferRoom",
@@ -183,6 +187,10 @@
           [
             "Beste Elf nach Position",
             "Ihre beste Elf auf dem Platz für Ihre Taktik oder eine von 20 Standardformationen, mit dem Teamdurchschnitt."
+          ],
+          [
+            "Nur Spieler der ersten Mannschaft",
+            "Beschränke die beste Elf, die Kaderbreite und gespeicherte Aufstellungen auf die erste Mannschaft. Für Alt+C und Ctrl+Alt+C gelten die üblichen Regeln."
           ],
           [
             "Kadertiefe",

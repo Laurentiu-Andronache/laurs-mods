@@ -59,7 +59,7 @@
           ],
           [
             "Red cog beside Better AI",
-            "Choose match settings per club. Only Smarter AI team selection is on by default. If you install Realistic Roles or Realistic Long Shots, you can switch each on separately for your career. Both start off."
+            "Choose match settings per club. Only Smarter AI team selection is on by default. The bundle includes Realistic Roles and Realistic Long Shots. You can switch each on separately for your career. Both start off."
           ],
           [
             "Match diagnostics",
@@ -81,6 +81,10 @@
           [
             "More realistic TransferRoom bids",
             "Leave the club list empty and Better AI invites up to eight clubs with the budget and standing to bid."
+          ],
+          [
+            "AI clubs list older players sooner",
+            "With younger cover available, AI clubs can list surplus outfield players aged 30 or over. On by default."
           ],
           [
             "Automatic TransferRoom listings",
@@ -183,6 +187,10 @@
           [
             "Best XI by position",
             "your best eleven on a pitch for your tactic or any of 20 standard formations, with the team average."
+          ],
+          [
+            "First-team players only",
+            "Limit Best XI, Squad Depth and saved selections to your senior squad. Alt+C and Ctrl+Alt+C keep their usual rules."
           ],
           [
             "Squad depth",

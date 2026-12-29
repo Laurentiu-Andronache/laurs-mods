@@ -59,7 +59,7 @@
           ],
           [
             "Engranaje rojo junto a Better AI",
-            "Configura los partidos por club. Solo «La IA elige mejor la alineación» viene activado. Tras instalar Realistic Roles o Realistic Long Shots, puedes activar cada uno por separado en cada partida. Ambos empiezan desactivados."
+            "Configura los partidos por club. Solo «La IA elige mejor la alineación» viene activado. El paquete incluye Realistic Roles y Realistic Long Shots. Puedes activar cada uno por separado en cada partida. Ambos empiezan desactivados."
           ],
           [
             "Diagnóstico de partidos",
@@ -81,6 +81,10 @@
           [
             "Ofertas de TransferRoom más realistas",
             "Deja vacía la lista de clubes y Better AI invitará a un máximo de ocho con presupuesto y reputación adecuados."
+          ],
+          [
+            "La IA pone antes a los veteranos en la lista de transferibles",
+            "Si tienen recambios más jóvenes, los clubes de la IA pueden poner en venta a jugadores de campo prescindibles de 30 años o más. Activado por defecto."
           ],
           [
             "Ofertas automáticas por TransferRoom",
@@ -183,6 +187,10 @@
           [
             "Mejor once por posición",
             "tu mejor once sobre el campo para tu táctica o para cualquiera de las 20 formaciones estándar, con la media del equipo."
+          ],
+          [
+            "Solo jugadores del primer equipo",
+            "Limita el mejor once, la profundidad de plantilla y las selecciones guardadas al primer equipo. Alt+C y Ctrl+Alt+C mantienen sus reglas habituales."
           ],
           [
             "Profundidad de plantilla",

@@ -59,7 +59,7 @@
           ],
           [
             "Better AI yanındaki kırmızı dişli",
-            "Maç ayarlarını her kulüp için ayrı belirleyebilirsiniz. Başlangıçta yalnızca “Daha akıllı takım seçimi (yapay zekâ)” açıktır. Kurduğunuz Realistic Roles ve Realistic Long Shots eklentilerini her kariyerde ayrı ayrı açabilirsiniz. İkisi de başlangıçta kapalıdır."
+            "Maç ayarlarını her kulüp için ayrı belirleyebilirsiniz. Başlangıçta yalnızca “Daha akıllı takım seçimi (yapay zekâ)” açıktır. Pakete dahil olan Realistic Roles ve Realistic Long Shots eklentilerini her kariyerde ayrı ayrı açabilirsiniz. İkisi de başlangıçta kapalıdır."
           ],
           [
             "Maç tanılaması",
@@ -81,6 +81,10 @@
           [
             "Daha gerçekçi TransferRoom teklifleri",
             "Kulüp listesini boş bırakırsanız Better AI bütçesi ve itibarı uygun en fazla sekiz kulübü teklif vermeye davet eder."
+          ],
+          [
+            "Yapay zekâ kulüpleri yaşlı oyuncuları daha erken satışa çıkarır",
+            "Daha genç alternatifleri varsa yapay zekâ kulüpleri ihtiyaç fazlası 30 yaş ve üzeri saha oyuncularını satışa çıkarabilir. Varsayılan olarak açıktır."
           ],
           [
             "Otomatik TransferRoom teklifleri",
@@ -183,6 +187,10 @@
           [
             "Mevkiye göre en iyi 11",
             "taktiğiniz veya 20 standart diziliştan biri için sahada en iyi on biriniz, takım ortalamasıyla birlikte."
+          ],
+          [
+            "Yalnızca A takım oyuncuları",
+            "En iyi 11, kadro derinliği ve kayıtlı kadroları A takımla sınırlayın. Alt+C ve Ctrl+Alt+C için mevcut kurallar geçerlidir."
           ],
           [
             "Kadro derinliği",

@@ -59,7 +59,7 @@
           ],
           [
             "Engrenagem vermelha ao lado de Better AI",
-            "Escolha as opções de partida por clube. Apenas “Escalações mais inteligentes da IA” vem ativada. Após a instalação, você pode ativar Realistic Roles e Realistic Long Shots separadamente em cada carreira. Ambos começam desativados."
+            "Escolha as opções de partida por clube. Apenas “Escalações mais inteligentes da IA” vem ativada. O pacote inclui Realistic Roles e Realistic Long Shots. Você pode ativar cada um separadamente em cada carreira. Ambos começam desativados."
           ],
           [
             "Diagnóstico de partidas",
@@ -81,6 +81,10 @@
           [
             "Ofertas da TransferRoom mais realistas",
             "Deixe a lista vazia e o Better AI convidará até oito clubes com orçamento e reputação adequados."
+          ],
+          [
+            "Clubes da IA colocam veteranos à venda mais cedo",
+            "Com substitutos mais jovens, os clubes da IA podem colocar à venda jogadores de linha excedentes a partir dos 30 anos. Ativado por padrão."
           ],
           [
             "Ofertas automáticas pelo TransferRoom",
@@ -183,6 +187,10 @@
           [
             "Melhor onze por posição",
             "seu melhor onze em campo para a sua tática ou para qualquer uma das 20 formações padrão, com a média da equipe."
+          ],
+          [
+            "Apenas jogadores do time principal",
+            "Limite o melhor onze, a profundidade do elenco e as escalações salvas ao time principal. Alt+C e Ctrl+Alt+C seguem as regras habituais."
           ],
           [
             "Profundidade do elenco",

@@ -59,7 +59,7 @@
           ],
           [
             "Roue dentée rouge à côté de Better AI",
-            "Réglez les options de match pour chaque club. Seule l’option « Compositions plus efficaces (IA) » est activée par défaut. Une fois installés, Realistic Roles et Realistic Long Shots s’activent séparément pour chaque partie. Les deux sont désactivés au départ."
+            "Réglez les options de match pour chaque club. Seule l’option « Compositions plus efficaces (IA) » est activée par défaut. Realistic Roles et Realistic Long Shots sont inclus et s’activent séparément pour chaque partie. Les deux sont désactivés au départ."
           ],
           [
             "Diagnostic des matchs",
@@ -81,6 +81,10 @@
           [
             "Offres TransferRoom plus réalistes",
             "Laissez la liste vide pour que Better AI invite jusqu’à huit clubs dont le budget et la réputation conviennent."
+          ],
+          [
+            "Les clubs IA placent plus tôt les vétérans sur la liste des transferts",
+            "Avec des remplaçants plus jeunes, les clubs IA peuvent placer sur la liste des transferts les joueurs de champ en surnombre dès 30 ans. Activé par défaut."
           ],
           [
             "Offres automatiques via TransferRoom",
@@ -183,6 +187,10 @@
           [
             "Meilleur onze par poste",
             "votre meilleur onze sur un terrain pour votre tactique ou l'une des 20 formations standard, avec la moyenne de l'équipe."
+          ],
+          [
+            "Joueurs de l'équipe première uniquement",
+            "Limitez le meilleur onze, la profondeur d’effectif et les sélections enregistrées à l’équipe première. Alt+C et Ctrl+Alt+C gardent leurs règles habituelles."
           ],
           [
             "Profondeur de l'effectif",

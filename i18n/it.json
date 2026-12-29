@@ -59,7 +59,7 @@
           ],
           [
             "Ingranaggio rosso accanto a Better AI",
-            "Scegli le impostazioni di gara per ogni club. Solo «Formazioni più efficaci (IA)» è attiva di default. Una volta installati, puoi attivare Realistic Roles e Realistic Long Shots separatamente per ogni carriera. Entrambi partono disattivati."
+            "Scegli le impostazioni di gara per ogni club. Solo «Formazioni più efficaci (IA)» è attiva di default. Realistic Roles e Realistic Long Shots sono inclusi e puoi attivarli separatamente per ogni carriera. Entrambi partono disattivati."
           ],
           [
             "Diagnostica partite",
@@ -81,6 +81,10 @@
           [
             "Offerte TransferRoom più realistiche",
             "Lascia vuoto l’elenco e Better AI inviterà fino a otto club con budget e reputazione adeguati."
+          ],
+          [
+            "I club IA mettono prima sul mercato i veterani",
+            "Con ricambi più giovani, i club IA possono mettere sul mercato i giocatori di movimento in esubero dai 30 anni in su. Attivo di default."
           ],
           [
             "Offerte automatiche tramite TransferRoom",
@@ -183,6 +187,10 @@
           [
             "Miglior undici per ruolo",
             "il tuo miglior undici sul campo per la tua tattica o per una delle 20 formazioni standard, con la media della squadra."
+          ],
+          [
+            "Solo giocatori della prima squadra",
+            "Limita il miglior undici, la profondità della rosa e le selezioni salvate alla prima squadra. Alt+C e Ctrl+Alt+C mantengono le regole abituali."
           ],
           [
             "Profondità rosa",
