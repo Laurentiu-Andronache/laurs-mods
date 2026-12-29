@@ -84,7 +84,7 @@
           ],
           [
             "KI-Vereine bieten ältere Spieler früher an",
-            "Mit jüngerem Ersatz können KI-Vereine überzählige Feldspieler ab 30 auf die Transferliste setzen. Standardmäßig aktiv."
+            "KI-Vereine verkaufen ältere Spieler eher, auch bei hoher aktueller Fähigkeit (CA). Im Januar und Juli können sie überzählige Feldspieler ab 30 auf die Transferliste setzen, wenn jüngere Spieler ihre Positionen abdecken. Standardmäßig aktiv."
           ],
           [
             "Automatische Angebote über TransferRoom",
@@ -202,7 +202,7 @@
           ],
           [
             "Teamauswahlen 1, 2 und 3",
-            "Ihre beste, zweite und dritte Elf mit vollen Ersatzbänken, mit einem Klick gespeichert. Für eine zweite Taktik speichern Sie deren drei Aufstellungen als Teamauswahlen 4, 5 und 6. Die gespeicherten Teamauswahlen halten Limits für ausländische Spieler ein und bevorzugen gemeldete Spieler, wenn der Unterschied winzig ist."
+            "Ihre beste, zweite und dritte Elf mit vollen Ersatzbänken, mit einem Klick gespeichert. Für eine zweite Taktik speichern Sie deren drei Aufstellungen als Teamauswahlen 4, 5 und 6. Die gespeicherten Teamauswahlen halten Limits für ausländische Spieler ein und bevorzugen gemeldete Spieler, wenn der Unterschied winzig ist. Lege fest, wie viele neue Spieler bei jeder Rotation in die Startelf rücken und wie nah ihre Werte an denen der Stammspieler liegen müssen."
           ],
           [
             "Super Vacation",

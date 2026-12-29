@@ -84,7 +84,7 @@
           ],
           [
             "Kluby SI wcześniej wystawiają weteranów na sprzedaż",
-            "Jeśli mają młodszych zmienników, kluby SI mogą wystawić na sprzedaż zbędnych graczy z pola w wieku co najmniej 30 lat. Opcja domyślnie włączona."
+            "Kluby SI chętniej sprzedają starszych piłkarzy, nawet tych z wysokimi obecnymi umiejętnościami (CA). W styczniu i lipcu mogą wystawić na sprzedaż zbędnych graczy z pola w wieku co najmniej 30 lat, jeśli na ich pozycjach mają młodszych zmienników. Opcja domyślnie włączona."
           ],
           [
             "Automatyczne oferty przez TransferRoom",
@@ -202,7 +202,7 @@
           ],
           [
             "Składy 1, 2 i 3",
-            "Twoja najlepsza, druga i trzecia jedenastka z pełnymi ławkami, zapisane jednym kliknięciem. Przy drugiej taktyce zapisz jej trzy jedenastki jako składy 4, 5 i 6. Zapisane składy przestrzegają limitów zawodników zagranicznych i przy minimalnej różnicy wybierają zarejestrowanych zawodników."
+            "Twoja najlepsza, druga i trzecia jedenastka z pełnymi ławkami, zapisane jednym kliknięciem. Przy drugiej taktyce zapisz jej trzy jedenastki jako składy 4, 5 i 6. Zapisane składy przestrzegają limitów zawodników zagranicznych i przy minimalnej różnicy wybierają zarejestrowanych zawodników. Ustal, ilu zawodników wymienić w wyjściowym składzie przy każdej rotacji i jak blisko ocen podstawowych graczy muszą być ich wyniki."
           ],
           [
             "Super Vacation",

@@ -1,5 +1,7 @@
 # Laur's Mods
 
+Name subagents by family and effort (e.g. Sol Medium or Sonnet Medium). Omit model version numbers.
+
 Laur (Laurențiu Andronache) is an independent Romanian developer in Spain. He tests how Football Manager 27 works, builds in-game plugins and shares his findings with players. Monthly memberships fund the development, testing and research.
 
 **Help FM27 players discover the mods and become paying members.** Priority markets include China, South Korea and Turkey. The [website](https://laurentiu-andronache.github.io/laurs-mods/) must work for a newcomer arriving from a stream or free pack and a member returning for updates or support.
@@ -10,7 +12,7 @@ Keep copy short. Lead with a player benefit, show it in the game and make the ne
 
 | Channel | Identity |
 | --- | --- |
-| Outgoing email | `Laur <laurentiu.andronache@trailung.ro>`. Verify the From address separately from the Gmail sign-in. |
+| Outgoing email | Use the primary `gmail.com` address of the verified **Laur** Gmail connection for both sign-in and sending. See the [release procedure](../super-vacation/docs/release-policy.md#polar-member-email) for the exact address. |
 | [FM27 Mods & Research Discord](https://discord.gg/cGh8Tpk8Xj) | `laurwin` |
 | [X](https://x.com/laur_science) | `@laur_science` |
 | [Patreon](https://www.patreon.com/LaurMods) | `LaurMods` |

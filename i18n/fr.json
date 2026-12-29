@@ -84,7 +84,7 @@
           ],
           [
             "Les clubs IA placent plus tôt les vétérans sur la liste des transferts",
-            "Avec des remplaçants plus jeunes, les clubs IA peuvent placer sur la liste des transferts les joueurs de champ en surnombre dès 30 ans. Activé par défaut."
+            "Les clubs IA sont plus enclins à vendre leurs vétérans, même ceux qui ont un niveau actuel (CA) élevé. En janvier et en juillet, ils peuvent placer sur la liste des transferts les joueurs de champ en surnombre de 30 ans ou plus si des joueurs plus jeunes peuvent les remplacer. Activé par défaut."
           ],
           [
             "Offres automatiques via TransferRoom",
@@ -202,7 +202,7 @@
           ],
           [
             "Sélections d'équipe 1, 2 et 3",
-            "vos premier, deuxième et troisième onzes avec banc complet, sauvegardés en un clic. Avec une deuxième tactique, sauvegardez ses trois onzes comme sélections 4, 5 et 6. Les sélections sauvegardées respectent les limites de joueurs étrangers et privilégient les joueurs inscrits quand la différence est infime."
+            "vos premier, deuxième et troisième onzes avec banc complet, sauvegardés en un clic. Avec une deuxième tactique, sauvegardez ses trois onzes comme sélections 4, 5 et 6. Les sélections sauvegardées respectent les limites de joueurs étrangers et privilégient les joueurs inscrits quand la différence est infime. Choisissez combien de titulaires renouveler à chaque rotation et à quel point leurs notes doivent se rapprocher de celles de vos premiers choix."
           ],
           [
             "Super Vacation",

@@ -84,7 +84,7 @@
           ],
           [
             "Yapay zekâ kulüpleri yaşlı oyuncuları daha erken satışa çıkarır",
-            "Daha genç alternatifleri varsa yapay zekâ kulüpleri ihtiyaç fazlası 30 yaş ve üzeri saha oyuncularını satışa çıkarabilir. Varsayılan olarak açıktır."
+            "Yapay zekâ kulüpleri, mevcut yeteneği (CA) yüksek olanlar dâhil, yaşlı oyuncuları satmaya daha istekli. Ocak ve temmuz aylarında mevkilerinde daha genç alternatifler varsa 30 yaş ve üzerindeki ihtiyaç fazlası saha oyuncularını transfer listesine koyabilirler. Varsayılan olarak açıktır."
           ],
           [
             "Otomatik TransferRoom teklifleri",
@@ -202,7 +202,7 @@
           ],
           [
             "1, 2 ve 3 numaralı takım seçimleri",
-            "en iyi, ikinci ve üçüncü on bir; tam yedek kulübesiyle, tek tıkla kaydedilir. İkinci bir taktiğiniz varsa onun üç kadrosunu 4, 5 ve 6 numaralı seçimler olarak kaydedin. Kayıtlı seçimler yabancı oyuncu sınırlarına uyar ve fark çok küçükse kayıtlı oyuncuları tercih eder."
+            "en iyi, ikinci ve üçüncü on bir; tam yedek kulübesiyle, tek tıkla kaydedilir. İkinci bir taktiğiniz varsa onun üç kadrosunu 4, 5 ve 6 numaralı seçimler olarak kaydedin. Kayıtlı seçimler yabancı oyuncu sınırlarına uyar ve fark çok küçükse kayıtlı oyuncuları tercih eder. Her rotasyonda ilk 11’e kaç yeni oyuncunun gireceğini ve puanlarının as oyuncuların puanlarına ne kadar yakın olması gerektiğini seçin."
           ],
           [
             "Super Vacation",
