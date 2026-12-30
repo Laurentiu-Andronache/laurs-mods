@@ -106,7 +106,10 @@
   },
   {
     "country": "Belgium",
-    "bytes": 553759461
+    "version": "v1.0",
+    "bytes": 553759461,
+    "updated": "2026-12-30",
+    "url": "https://www.patreon.com/LaurMods/posts/fm27-belgium-v1-179888724"
   },
   {
     "country": "Greece",
