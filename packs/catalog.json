@@ -127,7 +127,10 @@
   },
   {
     "country": "Japan",
-    "bytes": 349444893
+    "version": "v1.0",
+    "bytes": 349444893,
+    "updated": "2027-01-01",
+    "url": "https://www.patreon.com/LaurMods/posts/fm27-japan-v1-0-180082552"
   },
   {
     "country": "Serbia",
