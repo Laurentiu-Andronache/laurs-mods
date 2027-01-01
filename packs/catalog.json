@@ -120,7 +120,10 @@
   },
   {
     "country": "Argentina",
-    "bytes": 606717819
+    "version": "v1.0",
+    "bytes": 606717819,
+    "updated": "2027-01-01",
+    "url": "https://www.patreon.com/LaurMods/posts/fm27-argentina-0-180034118"
   },
   {
     "country": "Japan",
