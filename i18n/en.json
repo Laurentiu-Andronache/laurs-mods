@@ -19,9 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods: plugins for Football Manager 27 (PC)",
-    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation and Laur Mods Localizations, BepInEx 6 plugins for Football Manager 27 on PC.",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation and Laur Mods Localizations, BepInEx 6 plugins for Football Manager 27 on PC. For FM27 on Windows PC (not Mac), from Steam, Xbox Game Pass or the Microsoft Store.",
     "h1": "Less admin.",
     "lead": "Automate routine tasks, pick your best XI and face smarter opponents with five in-game mods for FM27.",
+    "platforms": "For FM27 on Windows PC (not Mac), from Steam, Xbox Game Pass or the Microsoft Store.",
+    "platforms_note": "Better AI works with the Steam version only.",
     "btn_patreon": "Join on Patreon",
     "btn_patreon_small": "€9.99/month",
     "btn_polar": "Buy with Polar",
@@ -34,7 +36,7 @@
         "items": [
           [
             "Smarter AI team selection",
-            "AI managers give more weight to current ability, fitness and positional fit, even when two AI teams meet."
+            "AI managers give more weight to current ability, fitness and positional fit, even when two AI teams meet. Promising youngsters can win close calls in friendlies, and when FM rotates in league games and early cup rounds."
           ],
           [
             "Fitness-based AI rotation",
@@ -66,6 +68,10 @@
             "Alt+B shows how the opponent set up at kick-off in single-player matches."
           ],
           [
+            "Match modifiers",
+            "In single-player, open Alt+B to boost your own players’ attributes, familiarity and condition, or give them any of FM’s 62 player traits, for one match. Needs FM 27.2.1."
+          ],
+          [
             "Show match help",
             "See what each switch does. For full detail, open FM’s Detail Level menu and select All Competitive Matches for each competition you want to cover."
           ],
@@ -84,7 +90,7 @@
           ],
           [
             "AI clubs list older players sooner",
-            "AI clubs are more willing to sell older players, even those with high Current Ability (CA). In January and July, they can list surplus outfield players aged 30 or over if younger players can cover their positions. On by default."
+            "AI clubs are more willing to sell older players, even those with high Current Ability (CA). In the first two weeks of January and throughout July, they can list surplus outfield players aged 30 or over if younger players can cover their positions. On by default."
           ],
           [
             "Automatic TransferRoom listings",
@@ -119,7 +125,7 @@
     "pricing_p": "Patreon and Polar give you the same benefits.",
     "requirements_h": "Requirements",
     "requirements_items": [
-      "Your own copy of Football Manager 27 on PC.",
+      "Your own copy of Football Manager 27 on a Windows PC (not Mac), from Steam, Xbox Game Pass or the Microsoft Store. Better AI works with the Steam version only.",
       "BepInEx 6 installed in the game.",
       "An internet connection at least once every 5 days (see below)."
     ],
@@ -210,7 +216,7 @@
           ],
           [
             "Position-based nicknames",
-            "starters are renamed like \"DC Doe\" so you can read your lineup at a glance; restore or remove them any time."
+            "starters are renamed like \"DC Doe\" so you can read your lineup at a glance; restore or remove them any time. They can also show up to two other positions the tactic uses, e.g. \"WBR-DR-mr Doe\"."
           ],
           [
             "Best lineup before a match",
@@ -233,7 +239,7 @@
           ],
           [
             "Training schedules",
-            "applied to every editable week, for one squad or the squads you tick, with a suitable default for first teams, youth, B, reserve and part-time squads. You can browse local schedules with Cloud selected. Choose Local in FM to import them."
+            "applied to every editable week, for one squad or the squads you tick, with a suitable default for first teams, youth, B, reserve and part-time squads."
           ],
           [
             "Bundled community schedules",
@@ -274,7 +280,7 @@
           ],
           [
             "Normalize contracts",
-            "Set an annual first-team payroll by ability with FM’s In-Game Editor. This saves over the loaded career first."
+            "Set an annual first-team payroll by ability with FM’s In-Game Editor. This saves over the loaded career first; a career kept in a subfolder gets a new save beside it instead."
           ],
           [
             "Tidy views",
@@ -372,11 +378,11 @@
           ],
           [
             "Routine tasks",
-            "press conferences, captain confirmation, injuries, code of conduct, collective bonuses, squad numbers, draws, competition registration, suspension and work permit appeals, agreed transfers, welcoming new signings, pitch size, season expectations, trade proposals, the end-of-season team meeting, and more. Your staff can also take over new signing presentations."
+            "press conferences, captain confirmation, injuries, code of conduct, collective bonuses, squad numbers, draws, competition registration, suspension and work permit appeals, agreed transfers, welcoming new signings, pitch size, season expectations, trade proposals, the end-of-season team meeting, and more. Your staff can also take over new signing presentations. It can also delay decisions on contracts set to expire."
           ],
           [
             "Registration and training camps",
-            "Keep the players of the saved selections your vacation uses on the squad list when FM's rules allow it. If needed, a clearly better player replaces a weaker one, or players are left out so FM accepts the list, and the report names the changes. Try to take the full senior squad to camp, with the assistant as backup."
+            "Keep the players of the saved selections your vacation uses on the squad list when FM's rules allow it. If needed, a clearly better player replaces a weaker one, or players are left out so FM accepts the list, and the report names the changes. Take your saved selections to training camp first, then the rest of the senior squad, with the assistant as backup."
           ],
           [
             "One key for the inbox",
@@ -400,7 +406,7 @@
           ],
           [
             "More inbox tasks",
-            "Let the mod answer your unveiling press conference, accept a new contract your club offers you, and decline Trial Day invitations."
+            "Let the mod answer your unveiling press conference, accept a new contract your club offers you, and decline Trial Day invitations and players who want to discuss their future."
           ],
           [
             "Problem reports",

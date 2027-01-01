@@ -19,9 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods: Plugins für Football Manager 27 (PC)",
-    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation und Laur Mods Localizations, BepInEx-6-Plugins für Football Manager 27 auf dem PC.",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation und Laur Mods Localizations, BepInEx-6-Plugins für Football Manager 27 auf dem PC. Für FM27 auf Windows-PCs (nicht Mac), über Steam, Xbox Game Pass oder den Microsoft Store.",
     "h1": "Weniger Klicks.",
     "lead": "Automatisiere Routineaufgaben, wähle deine beste Elf und triff auf cleverere Gegner mit fünf Mods direkt in FM27.",
+    "platforms": "Für FM27 auf Windows-PCs (nicht Mac), über Steam, Xbox Game Pass oder den Microsoft Store.",
+    "platforms_note": "Better AI funktioniert nur mit der Steam-Version.",
     "btn_patreon": "Auf Patreon beitreten",
     "btn_patreon_small": "€9.99/Monat",
     "btn_polar": "Mit Polar kaufen",
@@ -34,7 +36,7 @@
         "items": [
           [
             "Cleverere KI-Aufstellung",
-            "Bevorzugt fitte Stammspieler bei der Bestbesetzung und leichter Rotation, auch in Spielen zwischen KI-Teams."
+            "Bevorzugt fitte Stammspieler bei der Bestbesetzung und leichter Rotation, auch in Spielen zwischen KI-Teams. Talente können knappe Entscheidungen in Freundschaftsspielen für sich entscheiden, ebenso wenn FM in Ligaspielen und frühen Pokalrunden rotiert."
           ],
           [
             "KI-Rotation nach Fitness",
@@ -66,6 +68,10 @@
             "Alt+B zeigt im Einzelspielermodus, wie der Gegner bei Anpfiff aufgestellt war."
           ],
           [
+            "Spieleingriffe",
+            "Öffnen Sie im Einzelspielermodus Alt+B, um bei Ihren eigenen Spielern für ein Spiel Attribute, Taktische Eingespieltheit und Kondition anzuheben oder ihnen beliebige der 62 Spielereigenschaften aus FM zu geben. Erfordert FM 27.2.1."
+          ],
+          [
             "Hilfe zu Spieloptionen anzeigen",
             "Hier sehen Sie, was die einzelnen Schalter bewirken. Öffnen Sie im FM-Menü „Detailtiefe“ und wählen Sie „Alle Pflichtspiele“ für jeden Wettbewerb, den Sie in voller Detailtiefe simulieren möchten."
           ],
@@ -84,7 +90,7 @@
           ],
           [
             "KI-Vereine bieten ältere Spieler früher an",
-            "KI-Vereine verkaufen ältere Spieler eher, auch bei hoher aktueller Fähigkeit (CA). Im Januar und Juli können sie überzählige Feldspieler ab 30 auf die Transferliste setzen, wenn jüngere Spieler ihre Positionen abdecken. Standardmäßig aktiv."
+            "KI-Vereine verkaufen ältere Spieler eher, auch bei hoher aktueller Fähigkeit (CA). In den ersten zwei Januarwochen und den ganzen Juli über können sie überzählige Feldspieler ab 30 auf die Transferliste setzen, wenn jüngere Spieler ihre Positionen abdecken. Standardmäßig aktiv."
           ],
           [
             "Automatische Angebote über TransferRoom",
@@ -119,7 +125,7 @@
     "pricing_p": "Bei Patreon und Polar bekommst du dieselben Vorteile.",
     "requirements_h": "Voraussetzungen",
     "requirements_items": [
-      "Deine eigene Kopie von Football Manager 27 für den PC.",
+      "Deine eigene Kopie von Football Manager 27 für Windows-PCs (nicht Mac), über Steam, Xbox Game Pass oder den Microsoft Store. Better AI funktioniert nur mit der Steam-Version.",
       "BepInEx 6, im Spiel installiert.",
       "Mindestens alle 5 Tage eine Internetverbindung (siehe unten)."
     ],
@@ -210,7 +216,7 @@
           ],
           [
             "Positionsbasierte Spitznamen",
-            "Startspieler werden z. B. in \"DC Doe\" umbenannt, damit Sie Ihre Aufstellung auf einen Blick lesen können; jederzeit wiederherstellen oder entfernen."
+            "Startspieler werden z. B. in \"DC Doe\" umbenannt, damit Sie Ihre Aufstellung auf einen Blick lesen können; jederzeit wiederherstellen oder entfernen. Dazu können bis zu zwei weitere Positionen kommen, die die Taktik nutzt, z. B. \"WBR-DR-mr Doe\"."
           ],
           [
             "Beste Aufstellung vor dem Spiel",
@@ -233,7 +239,7 @@
           ],
           [
             "Trainingspläne",
-            "auf jede bearbeitbare Woche angewendet, für einen Kader oder die angehakten Kader, mit passender Vorgabe für erste Mannschaft, Jugend, B-Team, Reserve und Teilzeit-Kader. Lokale Trainingspläne sehen Sie auch bei aktivierter Cloud. Wählen Sie zum Import in FM „Lokal“."
+            "auf jede bearbeitbare Woche angewendet, für einen Kader oder die angehakten Kader, mit passender Vorgabe für erste Mannschaft, Jugend, B-Team, Reserve und Teilzeit-Kader."
           ],
           [
             "Mitgelieferte Community-Pläne",
@@ -274,7 +280,7 @@
           ],
           [
             "Verträge normalisieren",
-            "Verteilen Sie das jährliche Gehaltsbudget der ersten Mannschaft mit dem In-Game Editor nach Stärke. Zuvor wird der geladene Spielstand überschrieben."
+            "Verteilen Sie das jährliche Gehaltsbudget der ersten Mannschaft mit dem In-Game Editor nach Stärke. Zuvor wird der geladene Spielstand überschrieben; liegt er in einem Unterordner, entsteht stattdessen ein neuer Spielstand daneben."
           ],
           [
             "Aufgeräumte Ansichten",
@@ -372,11 +378,11 @@
           ],
           [
             "Routineaufgaben",
-            "Pressekonferenzen, Kapitänsbestätigung, Verletzungen, Strafenkatalog, Kollektivprämien, Rückennummern, Auslosungen, Wettbewerbsmeldung, Einsprüche gegen Sperren und Arbeitserlaubnisse, vereinbarte Transfers, Begrüßung neuer Spieler, Platzgröße, Saisonziele, Trade-Angebote, Saisonabschlusssitzung und mehr. Auf Wunsch übernehmen Ihre Mitarbeiter auch die Vorstellung neuer Spieler."
+            "Pressekonferenzen, Kapitänsbestätigung, Verletzungen, Strafenkatalog, Kollektivprämien, Rückennummern, Auslosungen, Wettbewerbsmeldung, Einsprüche gegen Sperren und Arbeitserlaubnisse, vereinbarte Transfers, Begrüßung neuer Spieler, Platzgröße, Saisonziele, Trade-Angebote, Saisonabschlusssitzung und mehr. Auf Wunsch übernehmen Ihre Mitarbeiter auch die Vorstellung neuer Spieler. Außerdem kann die Mod Entscheidungen über auslaufende Verträge vertagen."
           ],
           [
             "Meldung und Trainingslager",
-            "Die Spieler der gespeicherten Teamauswahlen, die Ihr Urlaub nutzt, bleiben in der Meldung, wenn die Regeln in FM das zulassen. Bei Bedarf ersetzt ein deutlich besserer Spieler einen schwächeren, oder Spieler werden weggelassen, damit FM die Meldung annimmt, und der Bericht nennt die Änderungen. Passt der Profikader nicht komplett ins Trainingslager, hilft der Co-Trainer bei der Auswahl."
+            "Die Spieler der gespeicherten Teamauswahlen, die Ihr Urlaub nutzt, bleiben in der Meldung, wenn die Regeln in FM das zulassen. Bei Bedarf ersetzt ein deutlich besserer Spieler einen schwächeren, oder Spieler werden weggelassen, damit FM die Meldung annimmt, und der Bericht nennt die Änderungen. Ins Trainingslager kommen zuerst Ihre gespeicherten Teamauswahlen, dann der restliche Profikader, bei Bedarf mit Hilfe des Co-Trainers."
           ],
           [
             "Eine Taste für den Posteingang",
@@ -400,7 +406,7 @@
           ],
           [
             "Weitere Posteingangsaufgaben",
-            "Lassen Sie die Mod die Fragen der Antritts-Pressekonferenz beantworten, einen neuen Vertrag annehmen, den Ihr Verein Ihnen anbietet, und Einladungen zum Sichtungstag ablehnen."
+            "Lassen Sie die Mod die Fragen der Antritts-Pressekonferenz beantworten, einen neuen Vertrag annehmen, den Ihr Verein Ihnen anbietet, sowie Einladungen zum Sichtungstag und Spieler ablehnen, die über ihre Zukunft sprechen wollen."
           ],
           [
             "Problemberichte",

@@ -19,9 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods : des plugins pour Football Manager 27 (PC)",
-    "description": "Laur's Mods : Better AI, First XI, Save My Time, Super Vacation et Laur Mods Localizations, des plugins BepInEx 6 pour Football Manager 27 sur PC.",
+    "description": "Laur's Mods : Better AI, First XI, Save My Time, Super Vacation et Laur Mods Localizations, des plugins BepInEx 6 pour Football Manager 27 sur PC. Pour FM27 sur PC Windows (pas sur Mac), via Steam, le Xbox Game Pass ou le Microsoft Store.",
     "h1": "Moins de clics.",
     "lead": "Automatisez les tâches répétitives, alignez votre meilleur onze et affrontez des adversaires plus malins avec cinq mods pour FM27.",
+    "platforms": "Pour FM27 sur PC Windows (pas sur Mac), via Steam, le Xbox Game Pass ou le Microsoft Store.",
+    "platforms_note": "Better AI fonctionne uniquement avec la version Steam.",
     "btn_patreon": "Rejoindre sur Patreon",
     "btn_patreon_small": "€9.99/mois",
     "btn_polar": "Acheter avec Polar",
@@ -34,7 +36,7 @@
         "items": [
           [
             "Compositions plus efficaces (IA)",
-            "Privilégie les titulaires en bonne condition dans le onze type ou en cas de légère rotation, même entre équipes de l’IA."
+            "Privilégie les titulaires en bonne condition dans le onze type ou en cas de légère rotation, même entre équipes de l’IA. Les jeunes prometteurs peuvent l’emporter dans les choix serrés en match amical, et quand FM fait tourner en championnat et aux premiers tours de coupe."
           ],
           [
             "Rotation de l’IA selon la condition physique",
@@ -66,6 +68,10 @@
             "En solo, Alt+B affiche le dispositif adverse au coup d’envoi."
           ],
           [
+            "Modificateurs du match",
+            "En solo, ouvrez Alt+B pour booster les attributs, la familiarité tactique et la condition de vos joueurs, ou leur donner l’une des 62 caractéristiques de joueur de FM, le temps d’un match. Nécessite FM 27.2.1."
+          ],
+          [
             "Afficher l’aide sur les matchs",
             "Consultez l’effet de chaque option. Ouvrez « Niveau de détail » dans le menu FM et choisissez « Tous les matchs à enjeu » pour chaque compétition à simuler en détail."
           ],
@@ -84,7 +90,7 @@
           ],
           [
             "Les clubs IA placent plus tôt les vétérans sur la liste des transferts",
-            "Les clubs IA sont plus enclins à vendre leurs vétérans, même ceux qui ont un niveau actuel (CA) élevé. En janvier et en juillet, ils peuvent placer sur la liste des transferts les joueurs de champ en surnombre de 30 ans ou plus si des joueurs plus jeunes peuvent les remplacer. Activé par défaut."
+            "Les clubs IA sont plus enclins à vendre leurs vétérans, même ceux qui ont un niveau actuel (CA) élevé. Pendant les deux premières semaines de janvier et tout au long de juillet, ils peuvent placer sur la liste des transferts les joueurs de champ en surnombre de 30 ans ou plus si des joueurs plus jeunes peuvent les remplacer. Activé par défaut."
           ],
           [
             "Offres automatiques via TransferRoom",
@@ -119,7 +125,7 @@
     "pricing_p": "Patreon et Polar donnent accès aux mêmes avantages.",
     "requirements_h": "Prérequis",
     "requirements_items": [
-      "Votre propre exemplaire de Football Manager 27 sur PC.",
+      "Votre propre exemplaire de Football Manager 27 sur PC Windows (pas sur Mac), via Steam, le Xbox Game Pass ou le Microsoft Store. Better AI fonctionne uniquement avec la version Steam.",
       "BepInEx 6 installé dans le jeu.",
       "Une connexion internet au moins une fois tous les 5 jours (voir ci-dessous)."
     ],
@@ -210,7 +216,7 @@
           ],
           [
             "Surnoms selon le poste",
-            "les titulaires sont renommés comme « DC Doe » pour lire votre composition d'un coup d'œil ; restaurez-les ou supprimez-les à tout moment."
+            "les titulaires sont renommés comme « DC Doe » pour lire votre composition d'un coup d'œil ; restaurez-les ou supprimez-les à tout moment. Ils peuvent aussi indiquer jusqu’à deux autres postes utilisés par la tactique, par exemple « WBR-DR-mr Doe »."
           ],
           [
             "Meilleure composition avant un match",
@@ -233,7 +239,7 @@
           ],
           [
             "Programmes d'entraînement",
-            "appliqués à chaque semaine modifiable, pour un effectif ou ceux que vous cochez, avec une valeur par défaut adaptée aux équipes premières, jeunes, B, réserves et à temps partiel. Vous pouvez consulter les programmes locaux même avec le cloud sélectionné. Pour les importer, choisissez Local dans FM."
+            "appliqués à chaque semaine modifiable, pour un effectif ou ceux que vous cochez, avec une valeur par défaut adaptée aux équipes premières, jeunes, B, réserves et à temps partiel."
           ],
           [
             "Programmes de la communauté inclus",
@@ -274,7 +280,7 @@
           ],
           [
             "Normaliser les contrats",
-            "Répartissez la masse salariale annuelle de l’équipe première selon le niveau des joueurs avec l’éditeur en jeu. La sauvegarde chargée est d’abord écrasée."
+            "Répartissez la masse salariale annuelle de l’équipe première selon le niveau des joueurs avec l’éditeur en jeu. La sauvegarde chargée est d’abord écrasée ; si elle se trouve dans un sous-dossier, une nouvelle sauvegarde est créée à côté."
           ],
           [
             "Vues en ordre",
@@ -372,11 +378,11 @@
           ],
           [
             "Tâches de routine",
-            "conférences de presse, confirmation des capitaines, blessures, code de conduite, primes collectives, numéros de maillot, tirages au sort, inscription aux compétitions, recours contre les suspensions et les permis de travail, transferts convenus, accueil des nouvelles recrues, taille du terrain, objectifs de la saison, propositions d’échange, réunion de fin de saison, et plus encore. Votre staff peut aussi se charger de la présentation des nouvelles recrues."
+            "conférences de presse, confirmation des capitaines, blessures, code de conduite, primes collectives, numéros de maillot, tirages au sort, inscription aux compétitions, recours contre les suspensions et les permis de travail, transferts convenus, accueil des nouvelles recrues, taille du terrain, objectifs de la saison, propositions d’échange, réunion de fin de saison, et plus encore. Votre staff peut aussi se charger de la présentation des nouvelles recrues. Le mod peut aussi reporter les décisions sur les contrats arrivant à expiration."
           ],
           [
             "Inscription et stage",
-            "Les joueurs des sélections sauvegardées utilisées pendant vos vacances sont gardés sur la liste quand les règles de FM le permettent. Au besoin, un joueur nettement meilleur en remplace un plus faible, ou des joueurs sont laissés de côté pour que FM accepte la liste, et le rapport indique les changements. Si l’équipe première ne peut pas partir au complet en stage, l’adjoint prend le relais."
+            "Les joueurs des sélections sauvegardées utilisées pendant vos vacances sont gardés sur la liste quand les règles de FM le permettent. Au besoin, un joueur nettement meilleur en remplace un plus faible, ou des joueurs sont laissés de côté pour que FM accepte la liste, et le rapport indique les changements. Pour le stage, vos sélections sauvegardées passent en premier, puis le reste de l’équipe première, avec l’adjoint en renfort."
           ],
           [
             "Une touche pour la boîte de réception",
@@ -400,7 +406,7 @@
           ],
           [
             "Autres tâches de la boîte de réception",
-            "Laissez le mod répondre à la conférence de presse de présentation, accepter un nouveau contrat que votre club vous propose et décliner les invitations aux journées de détection."
+            "Laissez le mod répondre à la conférence de presse de présentation, accepter un nouveau contrat que votre club vous propose et décliner les invitations aux journées de détection ainsi que les joueurs qui veulent discuter de leur avenir."
           ],
           [
             "Rapports de problème",

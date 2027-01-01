@@ -19,9 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods: pluginuri pentru Football Manager 27 (PC)",
-    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation și Laur Mods Localizations, pluginuri BepInEx 6 pentru Football Manager 27 pe PC.",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation și Laur Mods Localizations, pluginuri BepInEx 6 pentru Football Manager 27 pe PC. Pentru FM27 pe PC cu Windows (nu pe Mac), de pe Steam, din Xbox Game Pass sau din Microsoft Store.",
     "h1": "Mai puține sarcini.",
     "lead": "Automatizează sarcinile de rutină, alege cel mai bun unsprezece și înfruntă adversari mai isteți cu cinci moduri care rulează direct în FM27.",
+    "platforms": "Pentru FM27 pe PC cu Windows (nu pe Mac), de pe Steam, din Xbox Game Pass sau din Microsoft Store.",
+    "platforms_note": "Better AI funcționează doar cu versiunea de pe Steam.",
     "btn_patreon": "Alătură-te pe Patreon",
     "btn_patreon_small": "€9.99/lună",
     "btn_polar": "Cumpără cu Polar",
@@ -34,7 +36,7 @@
         "items": [
           [
             "AI alege mai bine echipa",
-            "Preferă titularii în formă când alege echipa de bază sau face puține schimbări, inclusiv în meciurile dintre echipele controlate de AI."
+            "Preferă titularii în formă când alege echipa de bază sau face puține schimbări, inclusiv în meciurile dintre echipele controlate de AI. Tinerii de perspectivă pot câștiga deciziile la limită în amicale și când FM face rotații în campionat și în primele tururi de cupă."
           ],
           [
             "Rotația AI după condiția fizică",
@@ -66,6 +68,10 @@
             "În modul pentru un singur jucător, Alt+B arată tactica adversarului la începutul meciului."
           ],
           [
+            "Modificatori de meci",
+            "În modul pentru un singur jucător, deschide Alt+B ca să crești atributele, familiaritatea tactică și condiția fizică a jucătorilor tăi sau să le dai oricare dintre cele 62 de Player Traits din FM, pentru un meci. Necesită FM 27.2.1."
+          ],
+          [
             "Arată ajutorul pentru meciuri",
             "Vezi ce face fiecare opțiune. Deschide „Detail Level” din meniul FM și alege „All Competitive Matches” pentru fiecare competiție pe care vrei să o simulezi în detaliu."
           ],
@@ -84,7 +90,7 @@
           ],
           [
             "Cluburile AI scot mai devreme la vânzare jucătorii în vârstă",
-            "Cluburile AI sunt mai dispuse să vândă veterani, chiar și pe cei cu abilitate actuală (CA) ridicată. În ianuarie și iulie pot pune pe lista de transferuri jucători de câmp de cel puțin 30 de ani de care nu mai au nevoie, dacă au soluții mai tinere pe acele posturi. Opțiunea este activă implicit."
+            "Cluburile AI sunt mai dispuse să vândă veterani, chiar și pe cei cu abilitate actuală (CA) ridicată. În primele două săptămâni din ianuarie și pe tot parcursul lunii iulie pot pune pe lista de transferuri jucători de câmp de cel puțin 30 de ani de care nu mai au nevoie, dacă au soluții mai tinere pe acele posturi. Opțiunea este activă implicit."
           ],
           [
             "Oferte automate prin TransferRoom",
@@ -119,7 +125,7 @@
     "pricing_p": "Ai aceleași beneficii pe Patreon și pe Polar.",
     "requirements_h": "Cerințe",
     "requirements_items": [
-      "Propria ta copie a Football Manager 27 pe PC.",
+      "Propria ta copie a Football Manager 27 pe PC cu Windows (nu pe Mac), de pe Steam, din Xbox Game Pass sau din Microsoft Store. Better AI funcționează doar cu versiunea de pe Steam.",
       "BepInEx 6 instalat în joc.",
       "O conexiune la internet cel puțin o dată la 5 zile (vezi mai jos)."
     ],
@@ -210,7 +216,7 @@
           ],
           [
             "Porecle bazate pe poziție",
-            "titularii sunt redenumiți ca „DC Doe”, ca să-ți citești echipa dintr-o privire; restabilește-le sau elimină-le oricând."
+            "titularii sunt redenumiți ca „DC Doe”, ca să-ți citești echipa dintr-o privire; restabilește-le sau elimină-le oricând. Pot arăta și până la alte două posturi folosite de tactică, de exemplu „WBR-DR-mr Doe”."
           ],
           [
             "Cea mai bună echipă înainte de meci",
@@ -233,7 +239,7 @@
           ],
           [
             "Programe de antrenament",
-            "aplicate fiecărei săptămâni editabile, pentru un lot sau pentru loturile bifate, cu o setare implicită potrivită pentru prima echipă, tineret, echipa B, rezerve și loturi part-time. Poți vedea programele locale și când ai selectat Cloud. Pentru import, alege Local în FM."
+            "aplicate fiecărei săptămâni editabile, pentru un lot sau pentru loturile bifate, cu o setare implicită potrivită pentru prima echipă, tineret, echipa B, rezerve și loturi part-time."
           ],
           [
             "Programe incluse din comunitate",
@@ -274,7 +280,7 @@
           ],
           [
             "Normalizează contractele",
-            "Cu In-Game Editor, împarți fondul anual de salarii al primei echipe în funcție de abilități. Mai întâi se suprascrie salvarea încărcată."
+            "Cu In-Game Editor, împarți fondul anual de salarii al primei echipe în funcție de abilități. Mai întâi se suprascrie salvarea încărcată; dacă se află într-un subfolder, se creează în schimb o salvare nouă lângă ea."
           ],
           [
             "Vizualizări ordonate",
@@ -372,11 +378,11 @@
           ],
           [
             "Sarcini de rutină",
-            "conferințe de presă, confirmarea căpitanilor, accidentări, cod de conduită, bonusuri colective, numere de tricou, trageri la sorți, înscrierea în competiții, contestații pentru suspendări și permise de muncă, transferuri convenite, bun venit pentru noii transferați, dimensiunea terenului, așteptările pentru sezon, propuneri de schimb, ședința de final de sezon și altele. Stafful tău poate prelua și prezentările noilor transferați."
+            "conferințe de presă, confirmarea căpitanilor, accidentări, cod de conduită, bonusuri colective, numere de tricou, trageri la sorți, înscrierea în competiții, contestații pentru suspendări și permise de muncă, transferuri convenite, bun venit pentru noii transferați, dimensiunea terenului, așteptările pentru sezon, propuneri de schimb, ședința de final de sezon și altele. Stafful tău poate prelua și prezentările noilor transferați. Poate și să amâne deciziile privind contractele care expiră."
           ],
           [
             "Înscrieri și cantonamente",
-            "Păstrează pe listă jucătorii din selecțiile salvate folosite în vacanța ta, când regulile FM permit. Dacă e nevoie, un jucător clar mai bun îl înlocuiește pe unul mai slab sau unii jucători sunt lăsați în afară, ca FM să accepte lista, iar raportul indică schimbările. Dacă nu poți lua tot lotul primei echipe în cantonament, secundul face selecția."
+            "Păstrează pe listă jucătorii din selecțiile salvate folosite în vacanța ta, când regulile FM permit. Dacă e nevoie, un jucător clar mai bun îl înlocuiește pe unul mai slab sau unii jucători sunt lăsați în afară, ca FM să accepte lista, iar raportul indică schimbările. În cantonament merg mai întâi selecțiile tale salvate, apoi restul primei echipe, cu ajutorul secundului."
           ],
           [
             "O tastă pentru inbox",
@@ -400,7 +406,7 @@
           ],
           [
             "Mai multe sarcini din inbox",
-            "Lasă modul să răspundă la conferința de presă de prezentare, să accepte un contract nou pe care clubul ți-l oferă ție și să refuze invitațiile la „Trial Day”."
+            "Lasă modul să răspundă la conferința de presă de prezentare, să accepte un contract nou pe care clubul ți-l oferă ție și să refuze invitațiile la „Trial Day” și jucătorii care vor să discute despre viitorul lor."
           ],
           [
             "Rapoarte de problemă",

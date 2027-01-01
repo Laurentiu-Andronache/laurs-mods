@@ -19,9 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods: plugins para Football Manager 27 (PC)",
-    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation y Laur Mods Localizations, plugins de BepInEx 6 para Football Manager 27 en PC.",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation y Laur Mods Localizations, plugins de BepInEx 6 para Football Manager 27 en PC. Para FM27 en PC con Windows (no Mac), de Steam, Xbox Game Pass o Microsoft Store.",
     "h1": "Menos papeleo.",
     "lead": "Automatiza tareas rutinarias, elige tu mejor once y enfréntate a rivales más listos con cinco mods para FM27.",
+    "platforms": "Para FM27 en PC con Windows (no Mac), de Steam, Xbox Game Pass o Microsoft Store.",
+    "platforms_note": "Better AI solo funciona con la versión de Steam.",
     "btn_patreon": "Unirse en Patreon",
     "btn_patreon_small": "€9.99/mes",
     "btn_polar": "Comprar con Polar",
@@ -34,7 +36,7 @@
         "items": [
           [
             "La IA elige mejor la alineación",
-            "Da prioridad a los titulares en buena forma en el once habitual y con rotaciones leves, también en partidos entre equipos de la IA."
+            "Da prioridad a los titulares en buena forma en el once habitual y con rotaciones leves, también en partidos entre equipos de la IA. Los jóvenes con proyección pueden ganar las decisiones ajustadas en amistosos y cuando FM rota en partidos de liga y primeras rondas de copa."
           ],
           [
             "La IA rota según la forma física",
@@ -66,6 +68,10 @@
             "En partidas de un jugador, Alt+B muestra cómo planteó el rival el inicio del partido."
           ],
           [
+            "Modificadores del partido",
+            "En partidas de un jugador, abre Alt+B para potenciar los atributos, la familiaridad táctica y la condición física de tus jugadores, o darles cualquiera de las 62 características de jugador de FM, durante un partido. Requiere FM 27.2.1."
+          ],
+          [
             "Mostrar ayuda de partido",
             "Consulta para qué sirve cada opción. Abre «Nivel de detalle» en el menú de FM y elige «Todos los partidos oficiales» para cada competición que quieras simular con todo detalle."
           ],
@@ -84,7 +90,7 @@
           ],
           [
             "La IA pone antes a los veteranos en la lista de transferibles",
-            "Los clubes de la IA están más dispuestos a vender a veteranos, incluso si tienen una calidad actual (CA) alta. En enero y julio pueden poner en venta a jugadores de campo prescindibles de 30 años o más si tienen recambios más jóvenes para sus puestos. Activado por defecto."
+            "Los clubes de la IA están más dispuestos a vender a veteranos, incluso si tienen una calidad actual (CA) alta. En las dos primeras semanas de enero y durante todo julio pueden poner en venta a jugadores de campo prescindibles de 30 años o más si tienen recambios más jóvenes para sus puestos. Activado por defecto."
           ],
           [
             "Ofertas automáticas por TransferRoom",
@@ -119,7 +125,7 @@
     "pricing_p": "Patreon y Polar ofrecen las mismas ventajas.",
     "requirements_h": "Requisitos",
     "requirements_items": [
-      "Tu propia copia de Football Manager 27 para PC.",
+      "Tu propia copia de Football Manager 27 para PC con Windows (no Mac), de Steam, Xbox Game Pass o Microsoft Store. Better AI solo funciona con la versión de Steam.",
       "BepInEx 6 instalado en el juego.",
       "Una conexión a internet al menos una vez cada 5 días (ver más abajo)."
     ],
@@ -210,7 +216,7 @@
           ],
           [
             "Apodos según la posición",
-            "los titulares pasan a llamarse, por ejemplo, \"DC Doe\" para que leas tu alineación de un vistazo; restáuralos o quítalos cuando quieras."
+            "los titulares pasan a llamarse, por ejemplo, \"DC Doe\" para que leas tu alineación de un vistazo; restáuralos o quítalos cuando quieras. También pueden mostrar hasta dos posiciones más que use la táctica, por ejemplo \"WBR-DR-mr Doe\"."
           ],
           [
             "Mejor alineación antes del partido",
@@ -233,7 +239,7 @@
           ],
           [
             "Programas de entrenamiento",
-            "aplicados a todas las semanas editables, para una plantilla o para las que marques, con un valor predeterminado adecuado para primeros equipos, juveniles, filiales, reservas y plantillas a tiempo parcial. Puedes consultar los programas locales incluso con la nube seleccionada. Para importarlos, elige Local en FM."
+            "aplicados a todas las semanas editables, para una plantilla o para las que marques, con un valor predeterminado adecuado para primeros equipos, juveniles, filiales, reservas y plantillas a tiempo parcial."
           ],
           [
             "Programas de la comunidad incluidos",
@@ -274,7 +280,7 @@
           ],
           [
             "Normalizar contratos",
-            "Reparte la masa salarial anual del primer equipo según la calidad de cada jugador con el Editor del juego. Antes se sobrescribe la partida cargada."
+            "Reparte la masa salarial anual del primer equipo según la calidad de cada jugador con el Editor del juego. Antes se sobrescribe la partida cargada; si está en una subcarpeta, se crea una partida nueva a su lado."
           ],
           [
             "Vistas ordenadas",
@@ -372,11 +378,11 @@
           ],
           [
             "Tareas rutinarias",
-            "ruedas de prensa, confirmación de capitanes, lesiones, código de conducta, primas colectivas, dorsales, sorteos, inscripción en competiciones, recursos por sanciones y permisos de trabajo, traspasos acordados, bienvenida a nuevos fichajes, tamaño del campo, expectativas de la temporada, propuestas de intercambio, reunión de equipo de fin de temporada y más. Tu cuerpo técnico también puede encargarse de las presentaciones de fichajes."
+            "ruedas de prensa, confirmación de capitanes, lesiones, código de conducta, primas colectivas, dorsales, sorteos, inscripción en competiciones, recursos por sanciones y permisos de trabajo, traspasos acordados, bienvenida a nuevos fichajes, tamaño del campo, expectativas de la temporada, propuestas de intercambio, reunión de equipo de fin de temporada y más. Tu cuerpo técnico también puede encargarse de las presentaciones de fichajes. También puede retrasar las decisiones sobre los contratos que van a expirar."
           ],
           [
             "Inscripción y concentración",
-            "Mantiene en la lista de inscritos a los jugadores de las selecciones guardadas que usan tus vacaciones, cuando las reglas de FM lo permiten. Si hace falta, un jugador claramente mejor sustituye a uno más flojo, o se deja fuera a jugadores para que FM acepte la lista, y el informe indica los cambios. Si no cabe todo el primer equipo en la concentración, el segundo entrenador elige la lista."
+            "Mantiene en la lista de inscritos a los jugadores de las selecciones guardadas que usan tus vacaciones, cuando las reglas de FM lo permiten. Si hace falta, un jugador claramente mejor sustituye a uno más flojo, o se deja fuera a jugadores para que FM acepte la lista, y el informe indica los cambios. A la concentración van primero tus selecciones guardadas y luego el resto del primer equipo, con ayuda del segundo entrenador."
           ],
           [
             "Una tecla para el buzón",
@@ -400,7 +406,7 @@
           ],
           [
             "Más tareas del buzón",
-            "Deja que el mod responda a la rueda de prensa de presentación, acepte un nuevo contrato que te ofrezca tu club y rechace las invitaciones a jornadas de pruebas."
+            "Deja que el mod responda a la rueda de prensa de presentación, acepte un nuevo contrato que te ofrezca tu club y rechace tanto las invitaciones a jornadas de pruebas como a los jugadores que quieren hablar de su futuro."
           ],
           [
             "Informes de problemas",

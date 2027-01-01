@@ -173,6 +173,10 @@ main.home { overflow-wrap: anywhere; }
   color: #d3ddde; max-width: 480px; width: 95%; font-size: clamp(1rem, 1.45vw, 1.2rem);
   margin: 0 0 30px; text-wrap: pretty; line-height: 1.5;
 }
+.hero .works-on {
+  max-width: 480px; margin: -12px 0 28px; padding-left: 14px; border-left: 3px solid currentColor;
+  color: #fff; font-size: clamp(.95rem, 1.2vw, 1.05rem); line-height: 1.45; text-wrap: pretty;
+}
 .buttons, .rates, .section-head, .social { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .btn {
   display: inline-flex; justify-content: center; align-items: center; gap: 12px; line-height: 1.25;

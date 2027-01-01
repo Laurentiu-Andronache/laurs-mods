@@ -386,6 +386,7 @@ def index_page(code):
         <div class="platform">{icon("monitor")} Football Manager 27 <span>PC</span></div>
         <h1>{esc(t["h1"])} <span>{esc(t["h1_accent"])}</span></h1>
         <p class="lead">{esc(t["lead"])}</p>
+        <p class="works-on"><strong>{esc(t["platforms"])}</strong> {esc(t["platforms_note"])}</p>
         <div class="buttons">
           <a class="btn primary" href="#pricing">{esc(t["join"])} {icon("arrow")}</a>
           <a class="btn secondary" id="video" href="https://www.youtube.com/watch?v={VIDEO_ID}" target="_blank" rel="noopener noreferrer">{icon("play")} {esc(t["video_link"])}</a>

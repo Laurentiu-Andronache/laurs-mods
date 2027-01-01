@@ -19,9 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods: Football Manager 27 (PC) için pluginler",
-    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation ve Laur Mods Localizations, PC'deki Football Manager 27 için BepInEx 6 pluginleri.",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation ve Laur Mods Localizations, PC'deki Football Manager 27 için BepInEx 6 pluginleri. Steam, Xbox Game Pass veya Microsoft Store'dan edinilen Windows PC sürümü FM27 içindir (Mac desteklenmez).",
     "h1": "Daha az iş.",
     "lead": "FM27 içinde çalışan beş modla rutin işleri otomatikleştirin, en iyi on birinizi seçin ve daha akıllı rakiplerle karşılaşın.",
+    "platforms": "Steam, Xbox Game Pass veya Microsoft Store'dan edinilen Windows PC sürümü FM27 içindir (Mac desteklenmez).",
+    "platforms_note": "Better AI yalnızca Steam sürümüyle çalışır.",
     "btn_patreon": "Patreon'da katıl",
     "btn_patreon_small": "€9.99/ay",
     "btn_polar": "Polar ile satın al",
@@ -34,7 +36,7 @@
         "items": [
           [
             "Daha akıllı takım seçimi (yapay zekâ)",
-            "As kadroda ve sınırlı rotasyonda kondisyonu iyi olan as oyunculara öncelik verir. Yapay zekâ takımlarının kendi aralarındaki maçlarda da geçerlidir."
+            "As kadroda ve sınırlı rotasyonda kondisyonu iyi olan as oyunculara öncelik verir. Yapay zekâ takımlarının kendi aralarındaki maçlarda da geçerlidir. Gelecek vadeden gençler, hazırlık maçlarında ve FM’in lig maçlarıyla kupanın ilk turlarında rotasyon yaptığı durumlarda başa baş forma yarışını kazanabilir."
           ],
           [
             "Kondisyona göre yapay zekâ rotasyonu",
@@ -66,6 +68,10 @@
             "Tek oyunculu kariyerlerde Alt+B ile rakibin maça nasıl başladığını görebilirsiniz."
           ],
           [
+            "Maç değişiklikleri",
+            "Tek oyunculu kariyerde Alt+B’yi açarak kendi oyuncularınızın niteliklerini, taktik aşinalığını ve kondisyonunu bir maçlığına yükseltebilir veya onlara FM’deki 62 oyun karakteristiğinden istediklerinizi verebilirsiniz. FM 27.2.1 gerekir."
+          ],
+          [
             "Maç yardımını göster",
             "Her seçeneğin ne işe yaradığını görün. Ayrıntılı simüle etmek istediğiniz her organizasyon için FM menüsünde “Detay Seviyesi”ni açın ve “Bütün Resmî Maçlar”ı seçin."
           ],
@@ -84,7 +90,7 @@
           ],
           [
             "Yapay zekâ kulüpleri yaşlı oyuncuları daha erken satışa çıkarır",
-            "Yapay zekâ kulüpleri, mevcut yeteneği (CA) yüksek olanlar dâhil, yaşlı oyuncuları satmaya daha istekli. Ocak ve temmuz aylarında mevkilerinde daha genç alternatifler varsa 30 yaş ve üzerindeki ihtiyaç fazlası saha oyuncularını transfer listesine koyabilirler. Varsayılan olarak açıktır."
+            "Yapay zekâ kulüpleri, mevcut yeteneği (CA) yüksek olanlar dâhil, yaşlı oyuncuları satmaya daha istekli. Ocak ayının ilk iki haftasında ve temmuz boyunca mevkilerinde daha genç alternatifler varsa 30 yaş ve üzerindeki ihtiyaç fazlası saha oyuncularını transfer listesine koyabilirler. Varsayılan olarak açıktır."
           ],
           [
             "Otomatik TransferRoom teklifleri",
@@ -119,7 +125,7 @@
     "pricing_p": "Patreon ve Polar aynı avantajları sunar.",
     "requirements_h": "Gereksinimler",
     "requirements_items": [
-      "PC'de kendi Football Manager 27 kopyanız.",
+      "Steam, Xbox Game Pass veya Microsoft Store'dan edinilmiş, Windows PC için kendi Football Manager 27 kopyanız (Mac desteklenmez). Better AI yalnızca Steam sürümüyle çalışır.",
       "Oyuna kurulmuş BepInEx 6.",
       "En az 5 günde bir internet bağlantısı (aşağıya bakın)."
     ],
@@ -210,7 +216,7 @@
           ],
           [
             "Mevkiye göre lakaplar",
-            "ilk 11 oyuncuları \"DC Doe\" gibi yeniden adlandırılır, böylece kadronuzu bir bakışta okursunuz; istediğiniz zaman geri yükleyin veya kaldırın."
+            "ilk 11 oyuncuları \"DC Doe\" gibi yeniden adlandırılır, böylece kadronuzu bir bakışta okursunuz; istediğiniz zaman geri yükleyin veya kaldırın. Taktikte kullanılan en fazla iki başka mevki de görünebilir, örneğin \"WBR-DR-mr Doe\"."
           ],
           [
             "Maç öncesi en iyi kadro",
@@ -233,7 +239,7 @@
           ],
           [
             "Antrenman programları",
-            "düzenlenebilir her haftaya, tek bir kadroya veya işaretlediğiniz kadrolara uygulanır; A takım, altyapı, B takım, rezerv ve yarı zamanlı kadrolar için uygun varsayılanlarla. Bulut seçiliyken de yerel programları görebilirsiniz. İçe aktarmak için FM’de yerel depolamayı seçin."
+            "düzenlenebilir her haftaya, tek bir kadroya veya işaretlediğiniz kadrolara uygulanır; A takım, altyapı, B takım, rezerv ve yarı zamanlı kadrolar için uygun varsayılanlarla."
           ],
           [
             "Hazır topluluk programları",
@@ -274,7 +280,7 @@
           ],
           [
             "Sözleşmeleri normalleştir",
-            "Oyun İçi Editör ile A takımın yıllık maaş bütçesini yeteneğe göre dağıtın. Önce açık kariyerin kayıt dosyasının üzerine yazılır."
+            "Oyun İçi Editör ile A takımın yıllık maaş bütçesini yeteneğe göre dağıtın. Önce açık kariyerin kayıt dosyasının üzerine yazılır; alt klasördeki bir kariyerde ise bunun yerine yanına yeni bir kayıt oluşturulur."
           ],
           [
             "Düzenli görünümler",
@@ -372,11 +378,11 @@
           ],
           [
             "Rutin işler",
-            "basın toplantıları, kaptan onayı, sakatlıklar, davranış kuralları, toplu primler, forma numaraları, kura çekimleri, müsabaka kaydı, ceza ve çalışma izni itirazları, anlaşılan transferler, yeni transferleri karşılama, saha boyutu, sezon beklentileri, takas teklifleri, sezon sonu takım toplantısı ve daha fazlası. Yeni transferlerin tanıtımını da personelinize bırakabilirsiniz."
+            "basın toplantıları, kaptan onayı, sakatlıklar, davranış kuralları, toplu primler, forma numaraları, kura çekimleri, müsabaka kaydı, ceza ve çalışma izni itirazları, anlaşılan transferler, yeni transferleri karşılama, saha boyutu, sezon beklentileri, takas teklifleri, sezon sonu takım toplantısı ve daha fazlası. Yeni transferlerin tanıtımını da personelinize bırakabilirsiniz. Sözleşmesi sona erecekler için kararları da bekletebilir."
           ],
           [
             "Kadro kaydı ve kamp",
-            "FM kuralları izin verdiğinde tatilinizin kullandığı kayıtlı takım seçimlerindeki oyuncuları listede tutar. Gerekirse belirgin biçimde daha iyi bir oyuncu daha zayıf olanın yerini alır veya FM listeyi kabul etsin diye oyuncular dışarıda bırakılır ve rapor değişiklikleri belirtir. A takımın tamamı kampa gidemiyorsa kadroyu yardımcı antrenör seçer."
+            "FM kuralları izin verdiğinde tatilinizin kullandığı kayıtlı takım seçimlerindeki oyuncuları listede tutar. Gerekirse belirgin biçimde daha iyi bir oyuncu daha zayıf olanın yerini alır veya FM listeyi kabul etsin diye oyuncular dışarıda bırakılır ve rapor değişiklikleri belirtir. Kampa önce kayıtlı takım seçimlerinizdeki oyuncular, ardından A takımın geri kalanı gider; gerekirse yardımcı antrenör devreye girer."
           ],
           [
             "Gelen kutusu için tek tuş",
@@ -400,7 +406,7 @@
           ],
           [
             "Daha fazla gelen kutusu görevi",
-            "Tanıtım basın toplantısındaki soruları yanıtlamayı, kulübünüzün size sunduğu yeni sözleşmeyi kabul etmeyi ve deneme günü davetlerini reddetmeyi moda bırakın."
+            "Tanıtım basın toplantısındaki soruları yanıtlamayı, kulübünüzün size sunduğu yeni sözleşmeyi kabul etmeyi deneme günü davetlerini ve geleceğini görüşmek isteyen oyuncuları reddetmeyi moda bırakın."
           ],
           [
             "Sorun raporları",

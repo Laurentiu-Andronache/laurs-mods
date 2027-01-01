@@ -19,9 +19,11 @@
   },
   "index": {
     "title": "Laur's Mods: plugins para Football Manager 27 (PC)",
-    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation e Laur Mods Localizations, plugins BepInEx 6 para Football Manager 27 no PC.",
+    "description": "Laur's Mods: Better AI, First XI, Save My Time, Super Vacation e Laur Mods Localizations, plugins BepInEx 6 para Football Manager 27 no PC. Para o FM27 no PC com Windows (não no Mac), da Steam, do Xbox Game Pass ou da Microsoft Store.",
     "h1": "Menos tarefas.",
     "lead": "Automatize tarefas de rotina, escale seu melhor time e enfrente adversários mais espertos com cinco mods para o FM27.",
+    "platforms": "Para o FM27 no PC com Windows (não no Mac), da Steam, do Xbox Game Pass ou da Microsoft Store.",
+    "platforms_note": "O Better AI funciona somente com a versão da Steam.",
     "btn_patreon": "Assinar no Patreon",
     "btn_patreon_small": "€9.99/mês",
     "btn_polar": "Comprar com a Polar",
@@ -34,7 +36,7 @@
         "items": [
           [
             "Escalações mais inteligentes da IA",
-            "Prioriza titulares em boas condições na escalação principal e quando há poucas trocas, inclusive em partidas entre equipes da IA."
+            "Prioriza titulares em boas condições na escalação principal e quando há poucas trocas, inclusive em partidas entre equipes da IA. Jovens promissores podem levar a melhor em disputas apertadas nos amistosos e quando o FM faz rodízio em jogos de liga e nas primeiras fases das copas."
           ],
           [
             "IA alterna conforme a condição física",
@@ -66,6 +68,10 @@
             "No modo individual, Alt+B mostra como o adversário começou a partida."
           ],
           [
+            "Modificadores da partida",
+            "No modo individual, abra Alt+B para turbinar os atributos, a familiaridade tática e a condição física dos seus jogadores, ou dar a eles qualquer uma das 62 Características do Jogador do FM, por uma partida. Requer o FM 27.2.1."
+          ],
+          [
             "Mostrar ajuda sobre partidas",
             "Veja o que cada opção faz. Abra “Nível de Detalhe” no menu do FM e escolha “Todos os Jogos Oficiais” para cada competição que você quiser simular em detalhe."
           ],
@@ -84,7 +90,7 @@
           ],
           [
             "Clubes da IA colocam veteranos à venda mais cedo",
-            "Os clubes da IA ficam mais dispostos a vender veteranos, mesmo aqueles com capacidade atual (CA) alta. Em janeiro e julho, podem colocar à venda jogadores de linha excedentes a partir dos 30 anos se houver substitutos mais jovens para suas posições. Ativado por padrão."
+            "Os clubes da IA ficam mais dispostos a vender veteranos, mesmo aqueles com capacidade atual (CA) alta. Nas duas primeiras semanas de janeiro e durante todo o mês de julho, podem colocar à venda jogadores de linha excedentes a partir dos 30 anos se houver substitutos mais jovens para suas posições. Ativado por padrão."
           ],
           [
             "Ofertas automáticas pelo TransferRoom",
@@ -119,7 +125,7 @@
     "pricing_p": "Patreon e Polar oferecem os mesmos benefícios.",
     "requirements_h": "Requisitos",
     "requirements_items": [
-      "Sua própria cópia do Football Manager 27 para PC.",
+      "Sua própria cópia do Football Manager 27 para PC com Windows (não para Mac), da Steam, do Xbox Game Pass ou da Microsoft Store. O Better AI funciona somente com a versão da Steam.",
       "BepInEx 6 instalado no jogo.",
       "Uma conexão com a internet pelo menos uma vez a cada 5 dias (veja abaixo)."
     ],
@@ -210,7 +216,7 @@
           ],
           [
             "Apelidos por posição",
-            "os titulares são renomeados como \"DC Doe\" para você ler sua escalação num relance; restaure ou remova quando quiser."
+            "os titulares são renomeados como \"DC Doe\" para você ler sua escalação num relance; restaure ou remova quando quiser. Eles também podem mostrar até duas outras posições usadas pela tática, por exemplo \"WBR-DR-mr Doe\"."
           ],
           [
             "Melhor escalação antes da partida",
@@ -233,7 +239,7 @@
           ],
           [
             "Agendas de treino",
-            "aplicadas a todas as semanas editáveis, para um elenco ou para os que você marcar, com um padrão adequado para times principais, base, B, reservas e elencos de meio período. Mesmo com a nuvem selecionada, você pode consultar os treinos locais. Para importá-los, escolha Local no FM."
+            "aplicadas a todas as semanas editáveis, para um elenco ou para os que você marcar, com um padrão adequado para times principais, base, B, reservas e elencos de meio período."
           ],
           [
             "Agendas da comunidade incluídas",
@@ -274,7 +280,7 @@
           ],
           [
             "Normalizar contratos",
-            "Distribua a folha salarial anual do time principal por capacidade com o Editor de Jogo. Antes disso, o jogo sobrescreve o arquivo da carreira carregada."
+            "Distribua a folha salarial anual do time principal por capacidade com o Editor de Jogo. Antes disso, o jogo sobrescreve o arquivo da carreira carregada; se ela estiver em uma subpasta, é criado um novo arquivo ao lado."
           ],
           [
             "Visualizações organizadas",
@@ -372,11 +378,11 @@
           ],
           [
             "Tarefas de rotina",
-            "coletivas de imprensa, confirmação dos capitães, lesões, código de conduta, bônus coletivos, números de camisa, sorteios, inscrição em competições, recursos de suspensão e de autorização de trabalho, transferências acordadas, boas-vindas aos novos contratados, tamanho do campo, expectativas da temporada, propostas de troca, reunião de fim de temporada e mais. Sua comissão também pode cuidar das apresentações de reforços."
+            "coletivas de imprensa, confirmação dos capitães, lesões, código de conduta, bônus coletivos, números de camisa, sorteios, inscrição em competições, recursos de suspensão e de autorização de trabalho, transferências acordadas, boas-vindas aos novos contratados, tamanho do campo, expectativas da temporada, propostas de troca, reunião de fim de temporada e mais. Sua comissão também pode cuidar das apresentações de reforços. Também pode adiar as decisões sobre contratos prestes a expirar."
           ],
           [
             "Inscrições e pré-temporada",
-            "Mantém na lista de inscritos os jogadores das seleções salvas usadas nas suas férias, quando as regras do FM permitem. Se preciso, um jogador claramente melhor substitui um mais fraco, ou jogadores ficam de fora para o FM aceitar a lista, e o relatório indica as mudanças. Se não der para levar todo o elenco principal ao período de treinos, o auxiliar escolhe os jogadores."
+            "Mantém na lista de inscritos os jogadores das seleções salvas usadas nas suas férias, quando as regras do FM permitem. Se preciso, um jogador claramente melhor substitui um mais fraco, ou jogadores ficam de fora para o FM aceitar a lista, e o relatório indica as mudanças. Para o período de treinos vão primeiro suas seleções salvas, depois o restante do elenco principal, com apoio do auxiliar."
           ],
           [
             "Uma tecla para a caixa de entrada",
@@ -400,7 +406,7 @@
           ],
           [
             "Mais tarefas da caixa de entrada",
-            "Deixe o mod responder à coletiva de apresentação, aceitar um novo contrato que o clube oferecer a você e recusar convites para dias de testes."
+            "Deixe o mod responder à coletiva de apresentação, aceitar um novo contrato que o clube oferecer a você e recusar convites para dias de testes e jogadores que querem conversar sobre o futuro."
           ],
           [
             "Relatórios de problemas",
