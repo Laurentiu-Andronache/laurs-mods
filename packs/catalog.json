@@ -141,7 +141,10 @@
   },
   {
     "country": "Czechia",
-    "bytes": 171893874
+    "version": "v1.0",
+    "bytes": 171893874,
+    "updated": "2027-01-02",
+    "url": "https://www.patreon.com/LaurMods/posts/fm27-czechia-v1-180171124"
   },
   {
     "country": "Indonesia",
